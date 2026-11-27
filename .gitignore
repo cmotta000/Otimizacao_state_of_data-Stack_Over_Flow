@@ -218,3 +218,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- Projeto State of Data x Stack Overflow ----
+.DS_Store
+.claude/settings.local.json
+data/_golden/
+data/scratch/
+# venv local
+OtimizacaoAplicada/
