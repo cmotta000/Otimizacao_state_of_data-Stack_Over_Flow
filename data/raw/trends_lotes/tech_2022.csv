@@ -1,0 +1,109 @@
+estado,termo,indice,ano,grupo
+Acre,Python,57,2022,tech
+Alagoas,Python,65,2022,tech
+Amapá,Python,59,2022,tech
+Amazonas,Python,64,2022,tech
+Bahia,Python,60,2022,tech
+Ceará,Python,59,2022,tech
+Distrito Federal,Python,57,2022,tech
+Espírito Santo,Python,51,2022,tech
+Goiás,Python,52,2022,tech
+Maranhão,Python,60,2022,tech
+Mato Grosso,Python,50,2022,tech
+Mato Grosso do Sul,Python,54,2022,tech
+Minas Gerais,Python,51,2022,tech
+Paraná,Python,51,2022,tech
+Paraíba,Python,72,2022,tech
+Pará,Python,61,2022,tech
+Pernambuco,Python,64,2022,tech
+Piauí,Python,71,2022,tech
+Rio Grande do Norte,Python,70,2022,tech
+Rio Grande do Sul,Python,56,2022,tech
+Rio de Janeiro,Python,55,2022,tech
+Rondônia,Python,51,2022,tech
+Roraima,Python,58,2022,tech
+Santa Catarina,Python,57,2022,tech
+Sergipe,Python,64,2022,tech
+São Paulo,Python,51,2022,tech
+Tocantins,Python,52,2022,tech
+Acre,SQL,24,2022,tech
+Alagoas,SQL,20,2022,tech
+Amapá,SQL,21,2022,tech
+Amazonas,SQL,18,2022,tech
+Bahia,SQL,23,2022,tech
+Ceará,SQL,24,2022,tech
+Distrito Federal,SQL,26,2022,tech
+Espírito Santo,SQL,28,2022,tech
+Goiás,SQL,28,2022,tech
+Maranhão,SQL,19,2022,tech
+Mato Grosso,SQL,26,2022,tech
+Mato Grosso do Sul,SQL,27,2022,tech
+Minas Gerais,SQL,28,2022,tech
+Paraná,SQL,28,2022,tech
+Paraíba,SQL,18,2022,tech
+Pará,SQL,18,2022,tech
+Pernambuco,SQL,22,2022,tech
+Piauí,SQL,15,2022,tech
+Rio Grande do Norte,SQL,18,2022,tech
+Rio Grande do Sul,SQL,29,2022,tech
+Rio de Janeiro,SQL,25,2022,tech
+Rondônia,SQL,29,2022,tech
+Roraima,SQL,21,2022,tech
+Santa Catarina,SQL,29,2022,tech
+Sergipe,SQL,23,2022,tech
+São Paulo,SQL,30,2022,tech
+Tocantins,SQL,32,2022,tech
+Acre,Power BI,16,2022,tech
+Alagoas,Power BI,13,2022,tech
+Amapá,Power BI,15,2022,tech
+Amazonas,Power BI,16,2022,tech
+Bahia,Power BI,15,2022,tech
+Ceará,Power BI,16,2022,tech
+Distrito Federal,Power BI,16,2022,tech
+Espírito Santo,Power BI,20,2022,tech
+Goiás,Power BI,18,2022,tech
+Maranhão,Power BI,19,2022,tech
+Mato Grosso,Power BI,22,2022,tech
+Mato Grosso do Sul,Power BI,18,2022,tech
+Minas Gerais,Power BI,20,2022,tech
+Paraná,Power BI,20,2022,tech
+Paraíba,Power BI,9,2022,tech
+Pará,Power BI,18,2022,tech
+Pernambuco,Power BI,13,2022,tech
+Piauí,Power BI,11,2022,tech
+Rio Grande do Norte,Power BI,11,2022,tech
+Rio Grande do Sul,Power BI,14,2022,tech
+Rio de Janeiro,Power BI,19,2022,tech
+Rondônia,Power BI,17,2022,tech
+Roraima,Power BI,17,2022,tech
+Santa Catarina,Power BI,13,2022,tech
+Sergipe,Power BI,12,2022,tech
+São Paulo,Power BI,18,2022,tech
+Tocantins,Power BI,14,2022,tech
+Acre,curso de dados,3,2022,tech
+Alagoas,curso de dados,2,2022,tech
+Amapá,curso de dados,5,2022,tech
+Amazonas,curso de dados,2,2022,tech
+Bahia,curso de dados,2,2022,tech
+Ceará,curso de dados,1,2022,tech
+Distrito Federal,curso de dados,1,2022,tech
+Espírito Santo,curso de dados,1,2022,tech
+Goiás,curso de dados,2,2022,tech
+Maranhão,curso de dados,2,2022,tech
+Mato Grosso,curso de dados,2,2022,tech
+Mato Grosso do Sul,curso de dados,1,2022,tech
+Minas Gerais,curso de dados,1,2022,tech
+Paraná,curso de dados,1,2022,tech
+Paraíba,curso de dados,1,2022,tech
+Pará,curso de dados,3,2022,tech
+Pernambuco,curso de dados,1,2022,tech
+Piauí,curso de dados,3,2022,tech
+Rio Grande do Norte,curso de dados,1,2022,tech
+Rio Grande do Sul,curso de dados,1,2022,tech
+Rio de Janeiro,curso de dados,1,2022,tech
+Rondônia,curso de dados,3,2022,tech
+Roraima,curso de dados,4,2022,tech
+Santa Catarina,curso de dados,1,2022,tech
+Sergipe,curso de dados,1,2022,tech
+São Paulo,curso de dados,1,2022,tech
+Tocantins,curso de dados,2,2022,tech

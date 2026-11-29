@@ -1,0 +1,136 @@
+estado,termo,indice,ano,grupo
+Acre,Python,2,2022,cultura
+Alagoas,Python,7,2022,cultura
+Amapá,Python,2,2022,cultura
+Amazonas,Python,5,2022,cultura
+Bahia,Python,3,2022,cultura
+Ceará,Python,5,2022,cultura
+Distrito Federal,Python,14,2022,cultura
+Espírito Santo,Python,6,2022,cultura
+Goiás,Python,4,2022,cultura
+Maranhão,Python,3,2022,cultura
+Mato Grosso,Python,2,2022,cultura
+Mato Grosso do Sul,Python,4,2022,cultura
+Minas Gerais,Python,6,2022,cultura
+Paraná,Python,7,2022,cultura
+Paraíba,Python,8,2022,cultura
+Pará,Python,3,2022,cultura
+Pernambuco,Python,11,2022,cultura
+Piauí,Python,4,2022,cultura
+Rio Grande do Norte,Python,7,2022,cultura
+Rio Grande do Sul,Python,6,2022,cultura
+Rio de Janeiro,Python,8,2022,cultura
+Rondônia,Python,2,2022,cultura
+Roraima,Python,2,2022,cultura
+Santa Catarina,Python,9,2022,cultura
+Sergipe,Python,8,2022,cultura
+São Paulo,Python,9,2022,cultura
+Tocantins,Python,2,2022,cultura
+Acre,Brasileirão,78,2022,cultura
+Alagoas,Brasileirão,70,2022,cultura
+Amapá,Brasileirão,80,2022,cultura
+Amazonas,Brasileirão,76,2022,cultura
+Bahia,Brasileirão,80,2022,cultura
+Ceará,Brasileirão,80,2022,cultura
+Distrito Federal,Brasileirão,59,2022,cultura
+Espírito Santo,Brasileirão,66,2022,cultura
+Goiás,Brasileirão,74,2022,cultura
+Maranhão,Brasileirão,80,2022,cultura
+Mato Grosso,Brasileirão,76,2022,cultura
+Mato Grosso do Sul,Brasileirão,68,2022,cultura
+Minas Gerais,Brasileirão,65,2022,cultura
+Paraná,Brasileirão,63,2022,cultura
+Paraíba,Brasileirão,73,2022,cultura
+Pará,Brasileirão,76,2022,cultura
+Pernambuco,Brasileirão,61,2022,cultura
+Piauí,Brasileirão,81,2022,cultura
+Rio Grande do Norte,Brasileirão,75,2022,cultura
+Rio Grande do Sul,Brasileirão,66,2022,cultura
+Rio de Janeiro,Brasileirão,66,2022,cultura
+Rondônia,Brasileirão,81,2022,cultura
+Roraima,Brasileirão,78,2022,cultura
+Santa Catarina,Brasileirão,63,2022,cultura
+Sergipe,Brasileirão,66,2022,cultura
+São Paulo,Brasileirão,63,2022,cultura
+Tocantins,Brasileirão,80,2022,cultura
+Acre,Spotify,12,2022,cultura
+Alagoas,Spotify,13,2022,cultura
+Amapá,Spotify,9,2022,cultura
+Amazonas,Spotify,12,2022,cultura
+Bahia,Spotify,10,2022,cultura
+Ceará,Spotify,9,2022,cultura
+Distrito Federal,Spotify,19,2022,cultura
+Espírito Santo,Spotify,16,2022,cultura
+Goiás,Spotify,11,2022,cultura
+Maranhão,Spotify,8,2022,cultura
+Mato Grosso,Spotify,11,2022,cultura
+Mato Grosso do Sul,Spotify,14,2022,cultura
+Minas Gerais,Spotify,14,2022,cultura
+Paraná,Spotify,18,2022,cultura
+Paraíba,Spotify,11,2022,cultura
+Pará,Spotify,10,2022,cultura
+Pernambuco,Spotify,16,2022,cultura
+Piauí,Spotify,9,2022,cultura
+Rio Grande do Norte,Spotify,11,2022,cultura
+Rio Grande do Sul,Spotify,17,2022,cultura
+Rio de Janeiro,Spotify,16,2022,cultura
+Rondônia,Spotify,9,2022,cultura
+Roraima,Spotify,11,2022,cultura
+Santa Catarina,Spotify,17,2022,cultura
+Sergipe,Spotify,15,2022,cultura
+São Paulo,Spotify,17,2022,cultura
+Tocantins,Spotify,9,2022,cultura
+Acre,sertanejo,3,2022,cultura
+Alagoas,sertanejo,2,2022,cultura
+Amapá,sertanejo,2,2022,cultura
+Amazonas,sertanejo,1,2022,cultura
+Bahia,sertanejo,2,2022,cultura
+Ceará,sertanejo,1,2022,cultura
+Distrito Federal,sertanejo,3,2022,cultura
+Espírito Santo,sertanejo,4,2022,cultura
+Goiás,sertanejo,5,2022,cultura
+Maranhão,sertanejo,2,2022,cultura
+Mato Grosso,sertanejo,5,2022,cultura
+Mato Grosso do Sul,sertanejo,7,2022,cultura
+Minas Gerais,sertanejo,6,2022,cultura
+Paraná,sertanejo,5,2022,cultura
+Paraíba,sertanejo,3,2022,cultura
+Pará,sertanejo,3,2022,cultura
+Pernambuco,sertanejo,3,2022,cultura
+Piauí,sertanejo,1,2022,cultura
+Rio Grande do Norte,sertanejo,2,2022,cultura
+Rio Grande do Sul,sertanejo,4,2022,cultura
+Rio de Janeiro,sertanejo,2,2022,cultura
+Rondônia,sertanejo,4,2022,cultura
+Roraima,sertanejo,3,2022,cultura
+Santa Catarina,sertanejo,5,2022,cultura
+Sergipe,sertanejo,2,2022,cultura
+São Paulo,sertanejo,4,2022,cultura
+Tocantins,sertanejo,3,2022,cultura
+Acre,funk,5,2022,cultura
+Alagoas,funk,8,2022,cultura
+Amapá,funk,7,2022,cultura
+Amazonas,funk,6,2022,cultura
+Bahia,funk,5,2022,cultura
+Ceará,funk,5,2022,cultura
+Distrito Federal,funk,5,2022,cultura
+Espírito Santo,funk,8,2022,cultura
+Goiás,funk,6,2022,cultura
+Maranhão,funk,7,2022,cultura
+Mato Grosso,funk,6,2022,cultura
+Mato Grosso do Sul,funk,7,2022,cultura
+Minas Gerais,funk,9,2022,cultura
+Paraná,funk,7,2022,cultura
+Paraíba,funk,5,2022,cultura
+Pará,funk,8,2022,cultura
+Pernambuco,funk,9,2022,cultura
+Piauí,funk,5,2022,cultura
+Rio Grande do Norte,funk,5,2022,cultura
+Rio Grande do Sul,funk,7,2022,cultura
+Rio de Janeiro,funk,8,2022,cultura
+Rondônia,funk,4,2022,cultura
+Roraima,funk,6,2022,cultura
+Santa Catarina,funk,6,2022,cultura
+Sergipe,funk,9,2022,cultura
+São Paulo,funk,7,2022,cultura
+Tocantins,funk,6,2022,cultura
