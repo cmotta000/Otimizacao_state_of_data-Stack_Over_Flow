@@ -232,3 +232,7 @@ data/raw/stack_overflow/**/*.csv
 data/raw/stack_overflow/**/*.zip
 data/raw/stack_overflow/*.csv
 data/raw/stack_overflow/*.zip
+
+# Base limpa intermediária: gerada pela ETL 10 do Regex.ipynb e lida pelo Enriquecimento.ipynb (não versionar)
+data/clean/state_of_data_trends/state_of_data_trends_limpo.csv
+data/clean/state_of_data_trends/schema_limpo.json
