@@ -16,19 +16,26 @@ data/
 │   │   ├── lotes/                # 15 consultas UF × ano (tech, mercado, cultura)
 │   │   ├── v2/                   # séries por UF (serie_XX.csv) e nível entre UFs (nivel_*.csv)
 │   │   └── trends_uf_ano_raw.csv
-│   └── stack_overflow/           # CSVs da pesquisa do Stack Overflow (ver README da pasta)
+│   └── stack_overflow/           # so_{ano}.csv + schema_{ano}.csv, 2021–2025 (não versionados, ver README da pasta)
 ├── clean/
 │   ├── google_trends/trends_uf_ano_v2.csv
-│   └── stack_overflow/           # saída tratada do Stack Overflow
+│   ├── state_of_data_trends/     # State of Data enriquecido + Google Trends (merge por UF × ano)
+│   └── stack_overflow/
+│       ├── so_ano_escolaridade.csv   # 25 linhas: ano × escolaridade (chave do merge da P2)
+│       ├── so_funil_filtros.csv      # respondentes por etapa dos filtros (metodologia)
+│       └── cambio_usd_brl_anual.csv  # câmbio médio usado na conversão USD → R$
 ├── harmonized/                   # State of Data harmonizado entre edições
 └── state_of_data.csv             # State of Data consolidado
 
 notebooks/
 ├── state_of_data/
 │   ├── stade_of_data.ipynb       # exploração / consolidação
-│   └── silver/Regex.ipynb        # camada silver: limpeza, nulos, colunas das perguntas de negócio
+│   └── silver/
+│       ├── Transform.ipynb       # camada silver: limpeza, nulos, colunas das perguntas de negócio
+│       └── Enriquecimento.ipynb  # enriquecimento + merge com o Google Trends
 ├── google_trends/extracao.ipynb  # extração via pytrends + tabela UF × ano
-└── stack_overflow/               # notebooks do Stack Overflow
+└── stack_overflow/
+    └── stack_overflow_etl.ipynb  # download, filtros, escolaridade, salário em R$ e agregação ano × escolaridade
 ```
 
 ## Convenção de caminhos (importante)
