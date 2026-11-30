@@ -20,6 +20,8 @@ data/
 ├── clean/
 │   ├── google_trends/trends_uf_ano_v2.csv
 │   ├── state_of_data_trends/     # State of Data enriquecido + Google Trends (merge por UF × ano)
+│   ├── p2_ano_escolaridade.csv   # P2: State of Data × Stack Overflow por ano × escolaridade, com o prêmio
+│   ├── state_of_data_integrado.csv # 1 linha por respondente + referência salarial do Stack Overflow
 │   └── stack_overflow/
 │       ├── so_ano_escolaridade.csv   # 25 linhas: ano × escolaridade (chave do merge da P2)
 │       ├── so_funil_filtros.csv      # respondentes por etapa dos filtros (metodologia)
@@ -35,7 +37,7 @@ notebooks/
 │       └── Enriquecimento.ipynb  # enriquecimento + merge com o Google Trends
 ├── google_trends/extracao.ipynb  # extração via pytrends + tabela UF × ano
 └── stack_overflow/
-    └── stack_overflow_etl.ipynb  # download, filtros, escolaridade, salário em R$ e agregação ano × escolaridade
+    └── stack_overflow_etl.ipynb  # download, filtros, salário em R$, agregação ano × escolaridade e merge da P2 (seção 5)
 ```
 
 ## Convenção de caminhos (importante)

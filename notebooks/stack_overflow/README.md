@@ -55,3 +55,16 @@ Regras para a P2:
 4. **Dependência:** o notebook lê o `deflator_ipca` de `data/clean/state_of_data_trends/state_of_data_trends_enriquecido.csv`. Rode o `Enriquecimento.ipynb` antes.
 
 O Stack Overflow não tem UF nem senioridade, então o cruzamento é nacional e só por ano + escolaridade.
+
+## Merge da P2 (seção 5 do notebook)
+
+A seção 5 junta as duas bases pela chave `ano` + `escolaridade` e grava:
+
+| Arquivo | Conteúdo |
+|---|---|
+| `data/clean/p2_ano_escolaridade.csv` | 25 linhas. Mediana interpolada real do State of Data (`sod_salario_mediano_real`), mediana real do SO, `amostra_confiavel` (≥ 30 salários dos dois lados) e `premio_dados_vs_tech` |
+| `data/clean/state_of_data_integrado.csv` | 1 linha por respondente do State of Data, com `so_salario_mediano_real` e `gap_salario_vs_so` |
+| `figuras/p2_dados_vs_tech.png` | Barras de 2025 e linha do prêmio por ano |
+
+Leia a seção 5.7 antes de citar o prêmio. Ele sai negativo na maioria dos cruzamentos, e boa parte disso é diferença de perfil (estagiários e Júnior no State of Data, devs mais experientes no SO), não da área.
+
