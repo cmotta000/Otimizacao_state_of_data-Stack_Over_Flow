@@ -20,12 +20,13 @@ data/
 ├── clean/
 │   ├── google_trends/trends_uf_ano_v2.csv
 │   ├── state_of_data_trends/     # State of Data enriquecido + Google Trends (merge por UF × ano)
-│   ├── p2_ano_escolaridade.csv   # P2: State of Data × Stack Overflow por ano × escolaridade, com o prêmio
+│   ├── p2_ano_escolaridade.csv   # P2: State of Data × Stack Overflow por ano × escolaridade, prêmio bruto e ajustado
+│   ├── p2_escolaridade_experiencia.csv # P2: prêmio por escolaridade × faixa de experiência (2021–2025)
 │   ├── state_of_data_integrado.csv # 1 linha por respondente + referência salarial do Stack Overflow
 │   └── stack_overflow/
 │       ├── so_ano_escolaridade.csv   # 25 linhas: ano × escolaridade (chave do merge da P2)
 │       ├── so_funil_filtros.csv      # respondentes por etapa dos filtros (metodologia)
-│       └── parametros_salario.csv    # câmbio (mai–jun), deflator IPCA e piso usados no salário
+│       └── parametros_salario.csv    # deflator IPCA e piso usados no salário
 ├── harmonized/                   # State of Data harmonizado entre edições
 └── state_of_data.csv             # State of Data consolidado
 
