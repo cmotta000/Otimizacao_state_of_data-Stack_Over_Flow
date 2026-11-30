@@ -226,3 +226,9 @@ data/_golden/
 data/scratch/
 # venv local
 OtimizacaoAplicada/
+
+# Stack Overflow Survey: CSVs brutos passam de 100 MB (limite do GitHub); cada um baixa localmente
+data/raw/stack_overflow/**/*.csv
+data/raw/stack_overflow/**/*.zip
+data/raw/stack_overflow/*.csv
+data/raw/stack_overflow/*.zip
