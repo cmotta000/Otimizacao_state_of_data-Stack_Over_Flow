@@ -23,7 +23,7 @@ data/
 │   └── stack_overflow/
 │       ├── so_ano_escolaridade.csv   # 25 linhas: ano × escolaridade (chave do merge da P2)
 │       ├── so_funil_filtros.csv      # respondentes por etapa dos filtros (metodologia)
-│       └── cambio_usd_brl_anual.csv  # câmbio médio usado na conversão USD → R$
+│       └── parametros_salario.csv    # câmbio (mai–jun), deflator IPCA e piso usados no salário
 ├── harmonized/                   # State of Data harmonizado entre edições
 └── state_of_data.csv             # State of Data consolidado
 

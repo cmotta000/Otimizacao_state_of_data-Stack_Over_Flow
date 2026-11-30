@@ -32,17 +32,26 @@ As saídas em `data/clean/stack_overflow/` são pequenas (alguns KB) e ficam ver
 | Coluna | Descrição |
 |---|---|
 | `so_n` | respondentes (Brasil, trabalhando, com escolaridade) |
-| `so_n_salario` | quantos desses têm salário válido, ou seja, em quantas pessoas a mediana se baseia |
-| `so_salario_mediano_brl` | mediana em R$/mês: `ConvertedCompYearly × câmbio médio do ano ÷ 13,33` |
+| `so_n_salario` | quantos desses têm salário válido (só assalariados, acima de meio salário mínimo, dentro de p1–p99), ou seja, em quantas pessoas a mediana se baseia |
+| `so_salario_mediano_brl` | mediana **nominal** em R$/mês: `ConvertedCompYearly × câmbio de maio–junho ÷ 13,33`. Compare com `salario_medio` do State of Data |
+| `so_salario_mediano_real_brl` | mediana **real** em R$ de 2025/mês: a nominal × `deflator_ipca` do State of Data. Compare com `salario_medio_real` |
 | `so_pct_usa_ia` | % que usa IA (NaN em 2021–2022, quando a pergunta não existia) |
 | `so_pct_remoto` | % em trabalho totalmente remoto (NaN em 2021) |
 | `so_pct_python` | % que usa Python |
 | `so_pct_perfil_dados` | % com cargo de dados. **Não compare 2021–2022 com 2023–2025**: o `DevType` passou de várias opções para uma só |
-| `so_amostra_confiavel` | `so_n >= 30` |
+| `so_amostra_confiavel` | `so_n >= 30`: vale para os percentuais |
+| `so_salario_confiavel` | `so_n_salario >= 30`: vale para as medianas de salário (é a flag da P2) |
 
 ## Para o merge com o State of Data
 
 A `escolaridade_padrao` do State of Data não usa estas 5 chaves. Monte a chave a partir de `nivel_de_ensino`.
 A tabela de equivalência está no fim do notebook.
+
+Regras para a P2:
+
+1. **Mesma unidade:** `so_salario_mediano_real_brl` com `salario_medio_real`, ou `so_salario_mediano_brl` com `salario_medio`. Nunca misture: em 2021 a diferença entre real e nominal é de 21%.
+2. **Mesmo público:** no State of Data, filtre `salario_valido == True` (sem empreendedores). Aqui o salário é só de assalariados (`Employed`), pela mesma lógica.
+3. **Amostra:** use `so_salario_confiavel` (doutorado 2024 e 2025 e sem_graduacao 2025 ficam com `False`).
+4. **Dependência:** o notebook lê o `deflator_ipca` de `data/clean/state_of_data_trends/state_of_data_trends_enriquecido.csv`. Rode o `Enriquecimento.ipynb` antes.
 
 O Stack Overflow não tem UF nem senioridade, então o cruzamento é nacional e só por ano + escolaridade.
