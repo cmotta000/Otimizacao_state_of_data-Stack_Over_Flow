@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Painel_carreira"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7027ef81-ef59-41f6-a155-4d5aaf712b2e"
+  }
+}

@@ -1,0 +1,104 @@
+table p2_profissao_nivel
+	lineageTag: 37ac8092-b659-4436-91a1-d6db32850d60
+
+	measure 'P2 Prêmio' = AVERAGE('p2_profissao_nivel'[premio])
+		formatString: +0%;-0%;0%
+		lineageTag: b050f53b-3fdd-4d38-ac39-4e51d7f3e25c
+
+	measure 'Profissional de dados' = AVERAGE('p2_profissao_nivel'[salario_dados])
+		formatString: #,##0
+		lineageTag: b4d9d015-ff27-4820-b47b-a0a6080e4703
+
+	measure 'Dev de mesmo perfil' = AVERAGE('p2_profissao_nivel'[dev_reponderado])
+		formatString: #,##0
+		lineageTag: 1de04934-5dcf-4d07-ae73-e15ee3d175bc
+
+	column nivel
+		dataType: string
+		lineageTag: 6b4a6360-b5c5-4135-8d95-386da382f848
+		summarizeBy: none
+		sourceColumn: nivel
+		sortByColumn: ordem_nivel
+
+		annotation SummarizationSetBy = User
+
+	column profissao
+		dataType: string
+		lineageTag: 21f70720-83ab-4bbd-aa4d-8dd45315bcb5
+		summarizeBy: none
+		sourceColumn: profissao
+
+		annotation SummarizationSetBy = User
+
+	column pessoas_dados
+		dataType: int64
+		formatString: 0
+		lineageTag: e8ccd4fa-aa98-4606-8922-c9f00c18b947
+		summarizeBy: none
+		sourceColumn: pessoas_dados
+
+		annotation SummarizationSetBy = User
+
+	column devs
+		dataType: int64
+		formatString: 0
+		lineageTag: 85f80853-979f-4e27-a156-dd5000f70e39
+		summarizeBy: none
+		sourceColumn: devs
+
+		annotation SummarizationSetBy = User
+
+	column salario_dados
+		dataType: double
+		lineageTag: 91b39230-a7e8-4c58-8112-4e158fe1ec60
+		summarizeBy: none
+		sourceColumn: salario_dados
+
+		annotation SummarizationSetBy = User
+
+	column dev_reponderado
+		dataType: double
+		lineageTag: 56a40225-3122-4c79-845a-9bb5ab1b33d2
+		summarizeBy: none
+		sourceColumn: dev_reponderado
+
+		annotation SummarizationSetBy = User
+
+	column premio
+		dataType: double
+		lineageTag: 8cd68249-51cf-44f6-9443-f9a37efc23cc
+		summarizeBy: none
+		sourceColumn: premio
+
+		annotation SummarizationSetBy = User
+
+	column premio_sem_dados_no_so
+		dataType: double
+		lineageTag: d89408ac-6d9e-4ad5-8e80-c4cfc154633e
+		summarizeBy: none
+		sourceColumn: premio_sem_dados_no_so
+
+		annotation SummarizationSetBy = User
+
+	column ordem_nivel
+		dataType: int64
+		formatString: 0
+		lineageTag: 73196252-cea7-403a-aca2-8546e6326c82
+		summarizeBy: none
+		sourceColumn: ordem_nivel
+
+		annotation SummarizationSetBy = User
+
+	partition p2_profissao_nivel = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaPainel & "p2_profissao_nivel.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    Vazios = Table.ReplaceValue(Cabecalho, "", null, Replacer.ReplaceValue, Table.ColumnNames(Cabecalho)),
+				    Tipos = Table.TransformColumnTypes(Vazios, {{"nivel", type text}, {"profissao", type text}, {"pessoas_dados", Int64.Type}, {"devs", Int64.Type}, {"salario_dados", type number}, {"dev_reponderado", type number}, {"premio", type number}, {"premio_sem_dados_no_so", type number}, {"ordem_nivel", Int64.Type}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

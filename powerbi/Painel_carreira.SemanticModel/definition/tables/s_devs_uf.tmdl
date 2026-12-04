@@ -1,0 +1,99 @@
+table s_devs_uf
+	lineageTag: 2dacf4e6-29e8-4724-93c9-45228b2d35ed
+
+	measure 'Jovens devs admitidos 2025' = SUM('s_devs_uf'[jovens_dev_2025])
+		formatString: #,##0
+		lineageTag: 5ba682f9-9848-4d53-a707-dfef5757687b
+
+	measure 'Variação jovens devs 2021-2025' = AVERAGE('s_devs_uf'[crescimento_jovens_dev])
+		formatString: +0%;-0%;0%
+		lineageTag: 2f1d20e1-ce2f-4066-a3e5-8d03a51f9f78
+
+	measure 'Salário de admissão dev 2025' = AVERAGE('s_devs_uf'[salario_admissao_jovem_dev_2025])
+		formatString: #,##0
+		lineageTag: 9ed3a02c-44e6-45bb-8a48-eef49f500aed
+
+	measure 'Saldo de vagas dev 2025' = SUM('s_devs_uf'[saldo_dev_2025])
+		formatString: +#,##0;-#,##0;0
+		lineageTag: 0d73aa68-5ef9-41bc-a3f5-7016afd30585
+
+	column uf
+		dataType: string
+		lineageTag: 9278e080-bca7-4d5f-b680-e65c24568ebb
+		summarizeBy: none
+		sourceColumn: uf
+
+		annotation SummarizationSetBy = User
+
+	column regiao
+		dataType: string
+		lineageTag: 78353efe-31b8-40b8-9cbe-a90aba179149
+		summarizeBy: none
+		sourceColumn: regiao
+
+		annotation SummarizationSetBy = User
+
+	column admissoes_dev_2025
+		dataType: int64
+		formatString: 0
+		lineageTag: eede5579-c140-4081-8550-99615c49d34d
+		summarizeBy: none
+		sourceColumn: admissoes_dev_2025
+
+		annotation SummarizationSetBy = User
+
+	column crescimento_dev_2021_2025
+		dataType: double
+		lineageTag: 99aa94f3-0a0d-4ef3-8421-16c2b92cc71b
+		summarizeBy: none
+		sourceColumn: crescimento_dev_2021_2025
+
+		annotation SummarizationSetBy = User
+
+	column saldo_dev_2025
+		dataType: int64
+		formatString: 0
+		lineageTag: 4e93e1d0-9e74-4f09-b1de-0c29e014d466
+		summarizeBy: none
+		sourceColumn: saldo_dev_2025
+
+		annotation SummarizationSetBy = User
+
+	column jovens_dev_2025
+		dataType: int64
+		formatString: 0
+		lineageTag: e44a6670-1524-4d14-8f92-e249231106f1
+		summarizeBy: none
+		sourceColumn: jovens_dev_2025
+
+		annotation SummarizationSetBy = User
+
+	column crescimento_jovens_dev
+		dataType: double
+		lineageTag: 4d03e3d6-27f6-4949-90f0-0531d16b50d1
+		summarizeBy: none
+		sourceColumn: crescimento_jovens_dev
+
+		annotation SummarizationSetBy = User
+
+	column salario_admissao_jovem_dev_2025
+		dataType: double
+		lineageTag: 78d6a8e9-4bf4-40ba-b821-dcb453724f72
+		summarizeBy: none
+		sourceColumn: salario_admissao_jovem_dev_2025
+
+		annotation SummarizationSetBy = User
+
+	partition s_devs_uf = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaPainel & "s_devs_uf.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    Vazios = Table.ReplaceValue(Cabecalho, "", null, Replacer.ReplaceValue, Table.ColumnNames(Cabecalho)),
+				    Tipos = Table.TransformColumnTypes(Vazios, {{"uf", type text}, {"regiao", type text}, {"admissoes_dev_2025", Int64.Type}, {"crescimento_dev_2021_2025", type number}, {"saldo_dev_2025", Int64.Type}, {"jovens_dev_2025", Int64.Type}, {"crescimento_jovens_dev", type number}, {"salario_admissao_jovem_dev_2025", type number}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

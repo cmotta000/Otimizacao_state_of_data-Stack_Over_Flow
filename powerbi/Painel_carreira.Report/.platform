@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Painel_carreira"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "f8e77d2e-80d1-4685-95e1-18e613f01a91"
+  }
+}

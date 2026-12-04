@@ -1,0 +1,104 @@
+table p2_escolaridade
+	lineageTag: ccddf328-aef6-4294-af10-e4d027964237
+
+	measure 'P2 Prêmio por escolaridade' = AVERAGE('p2_escolaridade'[premio])
+		formatString: +0%;-0%;0%
+		lineageTag: 0d6906b3-6200-45ba-9f96-850e8a891f60
+
+	measure 'P2 Prêmio geral' = CALCULATE(AVERAGE('p2_escolaridade'[premio]), 'p2_escolaridade'[grupo] = "Todas as escolaridades")
+		formatString: +0.0%;-0.0%
+		lineageTag: 00e1a4a3-e78f-4afd-b454-410c05bf7e76
+
+	measure 'P2 Salário de dados' = CALCULATE(AVERAGE('p2_escolaridade'[salario_dados]), 'p2_escolaridade'[grupo] = "Todas as escolaridades")
+		formatString: #,##0
+		lineageTag: b0b7e7a2-fdbe-421d-a5db-079a5ca2c3fd
+
+	measure 'P2 Salário do dev reponderado' = CALCULATE(AVERAGE('p2_escolaridade'[dev_reponderado]), 'p2_escolaridade'[grupo] = "Todas as escolaridades")
+		formatString: #,##0
+		lineageTag: f1c524a7-1651-4de9-a197-0cfc87c3f0de
+
+	measure 'P2 Prêmio sem devs de dados' = CALCULATE(AVERAGE('p2_escolaridade'[premio_sem_dados_no_so]), 'p2_escolaridade'[grupo] = "Todas as escolaridades")
+		formatString: +0.0%;-0.0%
+		lineageTag: 66785032-966d-4e8f-9b55-e109da830c70
+
+	column grupo
+		dataType: string
+		lineageTag: 90221a53-c313-42fc-b3c0-44b5a4d87b29
+		summarizeBy: none
+		sourceColumn: grupo
+		sortByColumn: ordem
+
+		annotation SummarizationSetBy = User
+
+	column pessoas_dados
+		dataType: int64
+		formatString: 0
+		lineageTag: 441180af-e1f2-40b7-93bc-a698dab3c8c9
+		summarizeBy: none
+		sourceColumn: pessoas_dados
+
+		annotation SummarizationSetBy = User
+
+	column devs
+		dataType: int64
+		formatString: 0
+		lineageTag: ce8d7497-2b2a-4dcd-896e-f4d331df0c50
+		summarizeBy: none
+		sourceColumn: devs
+
+		annotation SummarizationSetBy = User
+
+	column salario_dados
+		dataType: double
+		lineageTag: ade5f4b2-14f2-4847-b08a-239792be5f9c
+		summarizeBy: none
+		sourceColumn: salario_dados
+
+		annotation SummarizationSetBy = User
+
+	column dev_reponderado
+		dataType: double
+		lineageTag: 8aada01d-1372-4f04-b617-7a72d9517a78
+		summarizeBy: none
+		sourceColumn: dev_reponderado
+
+		annotation SummarizationSetBy = User
+
+	column premio
+		dataType: double
+		lineageTag: 0bf34813-42c9-4ea5-9f68-e03003248982
+		summarizeBy: none
+		sourceColumn: premio
+
+		annotation SummarizationSetBy = User
+
+	column premio_sem_dados_no_so
+		dataType: double
+		lineageTag: 6adad0a1-2ce4-4a04-b052-5a3efe5d4a47
+		summarizeBy: none
+		sourceColumn: premio_sem_dados_no_so
+
+		annotation SummarizationSetBy = User
+
+	column ordem
+		dataType: int64
+		formatString: 0
+		lineageTag: 55f0d32a-4ae2-44f9-94ed-bbd2be803c16
+		summarizeBy: none
+		sourceColumn: ordem
+
+		annotation SummarizationSetBy = User
+
+	partition p2_escolaridade = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaPainel & "p2_escolaridade.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    Vazios = Table.ReplaceValue(Cabecalho, "", null, Replacer.ReplaceValue, Table.ColumnNames(Cabecalho)),
+				    Tipos = Table.TransformColumnTypes(Vazios, {{"grupo", type text}, {"pessoas_dados", Int64.Type}, {"devs", Int64.Type}, {"salario_dados", type number}, {"dev_reponderado", type number}, {"premio", type number}, {"premio_sem_dados_no_so", type number}, {"ordem", Int64.Type}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

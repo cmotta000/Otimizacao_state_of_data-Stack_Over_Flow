@@ -1,0 +1,15 @@
+{
+ "p1_salario_por_escolaridade": 82,
+ "p1_senioridade_por_escolaridade": 76,
+ "p1_premio_mesmo_nivel": 82,
+ "p2_premio_por_escolaridade": 72,
+ "p2_premio_por_profissao": 76,
+ "p2_dev_vs_tres_profissoes": 92,
+ "p3_admissoes_brasil": 72,
+ "p3_indice_oportunidade_uf": 118,
+ "p3_demanda_concorrencia": 108,
+ "s_formacao_junior": 80,
+ "s_cargo_junior": 80,
+ "s_estado_junior": 108,
+ "s_estado_dev": 108
+}

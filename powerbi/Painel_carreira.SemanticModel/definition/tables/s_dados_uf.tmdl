@@ -1,0 +1,122 @@
+table s_dados_uf
+	lineageTag: 2188af33-b5a6-4faf-acab-fcba623f3c68
+
+	measure 'Jovens admitidos 2025' = SUM('s_dados_uf'[jovens_admitidos_2025])
+		formatString: #,##0
+		lineageTag: ebdeca7a-2b44-4898-a583-b87de5ac3a9f
+
+	measure 'Variação jovens 2021-2025' = AVERAGE('s_dados_uf'[crescimento_jovens_2021_2025])
+		formatString: +0%;-0%;0%
+		lineageTag: 6eac0f27-0a37-47ff-a5a1-b7b5f76a5143
+
+	measure 'Júnior de dados (SoD)' = AVERAGE('s_dados_uf'[salario_junior])
+		formatString: #,##0
+		lineageTag: 157cd97c-7887-4c67-8ef4-4482970959c7
+
+	measure 'Admissão de jovens 2025' = AVERAGE('s_dados_uf'[salario_admissao_jovem_2025])
+		formatString: #,##0
+		lineageTag: ddfdf2b7-ea47-481c-be79-4dbf8a15c916
+
+	measure 'Índice P3' = AVERAGE('s_dados_uf'[indice_oportunidade_p3])
+		formatString: 0.00
+		lineageTag: 234ad555-8d8d-40ca-a1e8-17a6beba4473
+
+	measure 'Índice P3 2025' = AVERAGE('s_dados_uf'[indice_oportunidade_p3_2025])
+		formatString: 0.00
+		lineageTag: 854ad0ea-3477-4fd4-bfa5-16da574e941b
+
+	column uf
+		dataType: string
+		lineageTag: c018973a-3136-4210-a5da-5fbe18326375
+		summarizeBy: none
+		sourceColumn: uf
+
+		annotation SummarizationSetBy = User
+
+	column regiao
+		dataType: string
+		lineageTag: 75ccc071-3653-433c-8bce-acd4d9e1fbfe
+		summarizeBy: none
+		sourceColumn: regiao
+
+		annotation SummarizationSetBy = User
+
+	column juniores_sod
+		dataType: int64
+		formatString: 0
+		lineageTag: 40fffecb-e07f-4ab2-8efc-69923a40c314
+		summarizeBy: none
+		sourceColumn: juniores_sod
+
+		annotation SummarizationSetBy = User
+
+	column salario_junior
+		dataType: double
+		lineageTag: 98ab814d-5e08-4667-bb21-1fb1a9246bfa
+		summarizeBy: none
+		sourceColumn: salario_junior
+
+		annotation SummarizationSetBy = User
+
+	column pct_junior_remoto
+		dataType: double
+		lineageTag: eef1d887-86e0-469c-a1ba-cff7f9c508b5
+		summarizeBy: none
+		sourceColumn: pct_junior_remoto
+
+		annotation SummarizationSetBy = User
+
+	column jovens_admitidos_2025
+		dataType: int64
+		formatString: 0
+		lineageTag: c68a3d7b-5963-42e4-982b-e0a9670e97fd
+		summarizeBy: none
+		sourceColumn: jovens_admitidos_2025
+
+		annotation SummarizationSetBy = User
+
+	column crescimento_jovens_2021_2025
+		dataType: double
+		lineageTag: eee46dd5-d4a2-4fd4-b8c0-4debe402b82b
+		summarizeBy: none
+		sourceColumn: crescimento_jovens_2021_2025
+
+		annotation SummarizationSetBy = User
+
+	column salario_admissao_jovem_2025
+		dataType: double
+		lineageTag: f6b5716b-b7eb-49a3-8481-fa78b9a3e7e9
+		summarizeBy: none
+		sourceColumn: salario_admissao_jovem_2025
+
+		annotation SummarizationSetBy = User
+
+	column indice_oportunidade_p3
+		dataType: double
+		lineageTag: a81731d0-189c-4fd8-bff7-65b74777b77a
+		summarizeBy: none
+		sourceColumn: indice_oportunidade_p3
+
+		annotation SummarizationSetBy = User
+
+	column indice_oportunidade_p3_2025
+		dataType: double
+		lineageTag: ec389b95-1516-4ad9-93eb-6f57d5374394
+		summarizeBy: none
+		sourceColumn: indice_oportunidade_p3_2025
+
+		annotation SummarizationSetBy = User
+
+	partition s_dados_uf = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaPainel & "s_dados_uf.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    Vazios = Table.ReplaceValue(Cabecalho, "", null, Replacer.ReplaceValue, Table.ColumnNames(Cabecalho)),
+				    Tipos = Table.TransformColumnTypes(Vazios, {{"uf", type text}, {"regiao", type text}, {"juniores_sod", Int64.Type}, {"salario_junior", type number}, {"pct_junior_remoto", type number}, {"jovens_admitidos_2025", Int64.Type}, {"crescimento_jovens_2021_2025", type number}, {"salario_admissao_jovem_2025", type number}, {"indice_oportunidade_p3", type number}, {"indice_oportunidade_p3_2025", type number}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

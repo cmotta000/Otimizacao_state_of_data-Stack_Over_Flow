@@ -1,0 +1,3134 @@
+uf,ano,cbo,admissoes,desligamentos,familia
+AC,2021,142515,0,2,Gerência de TI
+AC,2021,142520,3,2,Gerência de TI
+AC,2021,142530,2,2,Gerência de TI
+AC,2021,142535,1,0,Gerência de TI
+AC,2021,212210,2,2,Engenharia de computação
+AC,2021,212310,1,0,"Administração de TI (banco de dados, redes, segurança)"
+AC,2021,212315,2,4,"Administração de TI (banco de dados, redes, segurança)"
+AC,2021,212405,7,10,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AC,2021,212410,5,4,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AC,2021,212420,14,12,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AC,2021,212425,1,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AC,2021,317110,6,10,Programadores
+AC,2021,317120,1,0,Programadores
+AC,2022,142505,2,1,Gerência de TI
+AC,2022,142515,0,1,Gerência de TI
+AC,2022,142520,1,2,Gerência de TI
+AC,2022,142530,5,1,Gerência de TI
+AC,2022,142535,1,3,Gerência de TI
+AC,2022,212305,0,3,"Administração de TI (banco de dados, redes, segurança)"
+AC,2022,212310,3,1,"Administração de TI (banco de dados, redes, segurança)"
+AC,2022,212315,2,0,"Administração de TI (banco de dados, redes, segurança)"
+AC,2022,212320,1,0,"Administração de TI (banco de dados, redes, segurança)"
+AC,2022,212405,13,6,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AC,2022,212410,9,7,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AC,2022,212415,0,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AC,2022,212420,22,24,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AC,2022,212425,0,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AC,2022,212430,1,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AC,2022,317105,1,0,Programadores
+AC,2022,317110,11,8,Programadores
+AC,2022,317120,2,2,Programadores
+AC,2023,142505,0,1,Gerência de TI
+AC,2023,142520,0,4,Gerência de TI
+AC,2023,142530,4,4,Gerência de TI
+AC,2023,142535,7,1,Gerência de TI
+AC,2023,212215,0,1,Engenharia de computação
+AC,2023,212310,1,1,"Administração de TI (banco de dados, redes, segurança)"
+AC,2023,212315,0,1,"Administração de TI (banco de dados, redes, segurança)"
+AC,2023,212320,0,1,"Administração de TI (banco de dados, redes, segurança)"
+AC,2023,212405,22,8,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AC,2023,212410,12,11,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AC,2023,212420,13,14,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AC,2023,212430,0,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AC,2023,317105,15,2,Programadores
+AC,2023,317110,11,4,Programadores
+AC,2023,317120,2,2,Programadores
+AC,2024,142505,2,0,Gerência de TI
+AC,2024,142510,1,0,Gerência de TI
+AC,2024,142515,1,2,Gerência de TI
+AC,2024,142530,5,6,Gerência de TI
+AC,2024,211205,2,0,Estatística e ciência de dados
+AC,2024,212305,2,0,"Administração de TI (banco de dados, redes, segurança)"
+AC,2024,212310,0,4,"Administração de TI (banco de dados, redes, segurança)"
+AC,2024,212315,5,1,"Administração de TI (banco de dados, redes, segurança)"
+AC,2024,212320,0,1,"Administração de TI (banco de dados, redes, segurança)"
+AC,2024,212405,27,16,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AC,2024,212410,7,10,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AC,2024,212420,11,15,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AC,2024,317105,8,10,Programadores
+AC,2024,317110,33,15,Programadores
+AC,2025,142505,0,1,Gerência de TI
+AC,2025,142515,1,1,Gerência de TI
+AC,2025,142520,1,1,Gerência de TI
+AC,2025,142530,8,8,Gerência de TI
+AC,2025,142535,7,2,Gerência de TI
+AC,2025,212205,1,0,Engenharia de computação
+AC,2025,212215,0,1,Engenharia de computação
+AC,2025,212305,3,1,"Administração de TI (banco de dados, redes, segurança)"
+AC,2025,212310,1,0,"Administração de TI (banco de dados, redes, segurança)"
+AC,2025,212315,0,4,"Administração de TI (banco de dados, redes, segurança)"
+AC,2025,212320,1,0,"Administração de TI (banco de dados, redes, segurança)"
+AC,2025,212405,7,13,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AC,2025,212410,11,10,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AC,2025,212420,24,22,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AC,2025,317105,15,19,Programadores
+AC,2025,317110,53,36,Programadores
+AL,2021,142505,4,0,Gerência de TI
+AL,2021,142510,5,7,Gerência de TI
+AL,2021,142515,3,3,Gerência de TI
+AL,2021,142520,7,11,Gerência de TI
+AL,2021,142530,7,16,Gerência de TI
+AL,2021,142535,1,1,Gerência de TI
+AL,2021,212205,0,1,Engenharia de computação
+AL,2021,212215,1,0,Engenharia de computação
+AL,2021,212305,2,1,"Administração de TI (banco de dados, redes, segurança)"
+AL,2021,212310,18,7,"Administração de TI (banco de dados, redes, segurança)"
+AL,2021,212315,6,6,"Administração de TI (banco de dados, redes, segurança)"
+AL,2021,212320,0,1,"Administração de TI (banco de dados, redes, segurança)"
+AL,2021,212405,123,117,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AL,2021,212410,42,27,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AL,2021,212415,16,27,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AL,2021,212420,86,60,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AL,2021,317105,21,26,Programadores
+AL,2021,317110,116,87,Programadores
+AL,2021,317120,1,4,Programadores
+AL,2022,142505,3,2,Gerência de TI
+AL,2022,142510,4,3,Gerência de TI
+AL,2022,142515,0,1,Gerência de TI
+AL,2022,142520,7,5,Gerência de TI
+AL,2022,142530,8,9,Gerência de TI
+AL,2022,142535,0,1,Gerência de TI
+AL,2022,211205,1,1,Estatística e ciência de dados
+AL,2022,212210,4,0,Engenharia de computação
+AL,2022,212215,2,1,Engenharia de computação
+AL,2022,212305,3,2,"Administração de TI (banco de dados, redes, segurança)"
+AL,2022,212310,7,10,"Administração de TI (banco de dados, redes, segurança)"
+AL,2022,212315,5,5,"Administração de TI (banco de dados, redes, segurança)"
+AL,2022,212320,1,0,"Administração de TI (banco de dados, redes, segurança)"
+AL,2022,212405,134,156,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AL,2022,212410,74,58,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AL,2022,212415,14,14,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AL,2022,212420,92,82,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AL,2022,212430,1,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AL,2022,317105,13,11,Programadores
+AL,2022,317110,125,88,Programadores
+AL,2022,317120,8,1,Programadores
+AL,2023,142505,4,10,Gerência de TI
+AL,2023,142510,3,3,Gerência de TI
+AL,2023,142515,0,3,Gerência de TI
+AL,2023,142520,8,8,Gerência de TI
+AL,2023,142530,12,12,Gerência de TI
+AL,2023,142535,3,1,Gerência de TI
+AL,2023,212205,6,1,Engenharia de computação
+AL,2023,212210,2,1,Engenharia de computação
+AL,2023,212215,0,1,Engenharia de computação
+AL,2023,212305,4,1,"Administração de TI (banco de dados, redes, segurança)"
+AL,2023,212310,10,14,"Administração de TI (banco de dados, redes, segurança)"
+AL,2023,212315,8,6,"Administração de TI (banco de dados, redes, segurança)"
+AL,2023,212320,3,1,"Administração de TI (banco de dados, redes, segurança)"
+AL,2023,212405,68,120,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AL,2023,212410,38,42,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AL,2023,212415,10,9,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AL,2023,212420,69,86,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AL,2023,212425,0,2,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AL,2023,212430,2,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AL,2023,317105,7,12,Programadores
+AL,2023,317110,88,102,Programadores
+AL,2023,317120,24,6,Programadores
+AL,2024,142505,9,7,Gerência de TI
+AL,2024,142510,5,6,Gerência de TI
+AL,2024,142515,4,2,Gerência de TI
+AL,2024,142520,9,14,Gerência de TI
+AL,2024,142525,1,0,Gerência de TI
+AL,2024,142530,4,11,Gerência de TI
+AL,2024,142535,6,2,Gerência de TI
+AL,2024,211220,4,2,Estatística e ciência de dados
+AL,2024,212205,0,2,Engenharia de computação
+AL,2024,212210,1,2,Engenharia de computação
+AL,2024,212305,0,4,"Administração de TI (banco de dados, redes, segurança)"
+AL,2024,212310,12,11,"Administração de TI (banco de dados, redes, segurança)"
+AL,2024,212315,3,5,"Administração de TI (banco de dados, redes, segurança)"
+AL,2024,212320,6,4,"Administração de TI (banco de dados, redes, segurança)"
+AL,2024,212405,68,66,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AL,2024,212410,47,59,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AL,2024,212415,21,8,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AL,2024,212420,63,80,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AL,2024,212425,1,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AL,2024,212430,2,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AL,2024,317105,11,10,Programadores
+AL,2024,317110,115,92,Programadores
+AL,2024,317120,7,10,Programadores
+AL,2025,142505,9,4,Gerência de TI
+AL,2025,142510,4,5,Gerência de TI
+AL,2025,142515,1,1,Gerência de TI
+AL,2025,142520,5,7,Gerência de TI
+AL,2025,142525,1,1,Gerência de TI
+AL,2025,142530,5,15,Gerência de TI
+AL,2025,142535,2,2,Gerência de TI
+AL,2025,211210,3,1,Estatística e ciência de dados
+AL,2025,211220,2,3,Estatística e ciência de dados
+AL,2025,212205,0,1,Engenharia de computação
+AL,2025,212210,0,1,Engenharia de computação
+AL,2025,212215,1,0,Engenharia de computação
+AL,2025,212305,5,5,"Administração de TI (banco de dados, redes, segurança)"
+AL,2025,212310,10,9,"Administração de TI (banco de dados, redes, segurança)"
+AL,2025,212315,1,5,"Administração de TI (banco de dados, redes, segurança)"
+AL,2025,212320,3,4,"Administração de TI (banco de dados, redes, segurança)"
+AL,2025,212405,75,76,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AL,2025,212410,53,52,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AL,2025,212415,11,13,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AL,2025,212420,89,79,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AL,2025,212425,1,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AL,2025,212430,0,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AL,2025,317105,13,10,Programadores
+AL,2025,317110,108,97,Programadores
+AL,2025,317120,8,24,Programadores
+AM,2021,142505,11,4,Gerência de TI
+AM,2021,142510,9,8,Gerência de TI
+AM,2021,142515,4,8,Gerência de TI
+AM,2021,142520,38,21,Gerência de TI
+AM,2021,142525,4,0,Gerência de TI
+AM,2021,142530,9,25,Gerência de TI
+AM,2021,142535,7,11,Gerência de TI
+AM,2021,211205,2,2,Estatística e ciência de dados
+AM,2021,211215,0,1,Estatística e ciência de dados
+AM,2021,212205,25,14,Engenharia de computação
+AM,2021,212210,5,4,Engenharia de computação
+AM,2021,212215,91,37,Engenharia de computação
+AM,2021,212305,14,16,"Administração de TI (banco de dados, redes, segurança)"
+AM,2021,212310,12,7,"Administração de TI (banco de dados, redes, segurança)"
+AM,2021,212315,34,19,"Administração de TI (banco de dados, redes, segurança)"
+AM,2021,212320,7,11,"Administração de TI (banco de dados, redes, segurança)"
+AM,2021,212405,655,459,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2021,212410,88,65,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2021,212415,56,49,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2021,212420,255,207,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2021,317105,6,3,Programadores
+AM,2021,317110,345,260,Programadores
+AM,2021,317120,7,3,Programadores
+AM,2022,142505,10,4,Gerência de TI
+AM,2022,142510,19,10,Gerência de TI
+AM,2022,142515,5,4,Gerência de TI
+AM,2022,142520,53,44,Gerência de TI
+AM,2022,142525,0,2,Gerência de TI
+AM,2022,142530,12,10,Gerência de TI
+AM,2022,142535,9,6,Gerência de TI
+AM,2022,211205,4,2,Estatística e ciência de dados
+AM,2022,211210,1,0,Estatística e ciência de dados
+AM,2022,212205,70,23,Engenharia de computação
+AM,2022,212210,9,6,Engenharia de computação
+AM,2022,212215,77,52,Engenharia de computação
+AM,2022,212305,7,3,"Administração de TI (banco de dados, redes, segurança)"
+AM,2022,212310,15,14,"Administração de TI (banco de dados, redes, segurança)"
+AM,2022,212315,18,21,"Administração de TI (banco de dados, redes, segurança)"
+AM,2022,212320,5,4,"Administração de TI (banco de dados, redes, segurança)"
+AM,2022,212405,663,412,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2022,212410,85,63,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2022,212415,15,22,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2022,212420,197,191,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2022,212425,4,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2022,212430,9,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2022,317105,13,8,Programadores
+AM,2022,317110,327,199,Programadores
+AM,2022,317120,13,11,Programadores
+AM,2023,142505,10,11,Gerência de TI
+AM,2023,142510,10,12,Gerência de TI
+AM,2023,142515,8,4,Gerência de TI
+AM,2023,142520,37,43,Gerência de TI
+AM,2023,142525,1,1,Gerência de TI
+AM,2023,142530,14,18,Gerência de TI
+AM,2023,142535,8,9,Gerência de TI
+AM,2023,211205,10,6,Estatística e ciência de dados
+AM,2023,211210,1,1,Estatística e ciência de dados
+AM,2023,211220,0,1,Estatística e ciência de dados
+AM,2023,212205,45,26,Engenharia de computação
+AM,2023,212210,11,8,Engenharia de computação
+AM,2023,212215,48,44,Engenharia de computação
+AM,2023,212305,14,11,"Administração de TI (banco de dados, redes, segurança)"
+AM,2023,212310,29,14,"Administração de TI (banco de dados, redes, segurança)"
+AM,2023,212315,19,28,"Administração de TI (banco de dados, redes, segurança)"
+AM,2023,212320,11,9,"Administração de TI (banco de dados, redes, segurança)"
+AM,2023,212405,466,365,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2023,212410,88,75,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2023,212415,26,20,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2023,212420,187,194,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2023,212425,0,2,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2023,212430,17,13,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2023,317105,8,5,Programadores
+AM,2023,317110,300,259,Programadores
+AM,2023,317120,4,9,Programadores
+AM,2024,142505,12,16,Gerência de TI
+AM,2024,142510,11,8,Gerência de TI
+AM,2024,142515,8,14,Gerência de TI
+AM,2024,142520,30,37,Gerência de TI
+AM,2024,142525,4,0,Gerência de TI
+AM,2024,142530,11,17,Gerência de TI
+AM,2024,142535,10,13,Gerência de TI
+AM,2024,211205,6,7,Estatística e ciência de dados
+AM,2024,211220,7,3,Estatística e ciência de dados
+AM,2024,212205,27,19,Engenharia de computação
+AM,2024,212210,8,7,Engenharia de computação
+AM,2024,212215,30,57,Engenharia de computação
+AM,2024,212305,13,8,"Administração de TI (banco de dados, redes, segurança)"
+AM,2024,212310,22,26,"Administração de TI (banco de dados, redes, segurança)"
+AM,2024,212315,34,30,"Administração de TI (banco de dados, redes, segurança)"
+AM,2024,212320,8,6,"Administração de TI (banco de dados, redes, segurança)"
+AM,2024,212405,459,659,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2024,212410,78,72,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2024,212415,48,28,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2024,212420,183,185,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2024,212425,3,2,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2024,212430,14,15,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2024,317105,6,5,Programadores
+AM,2024,317110,397,205,Programadores
+AM,2024,317120,5,5,Programadores
+AM,2025,142505,13,13,Gerência de TI
+AM,2025,142510,3,18,Gerência de TI
+AM,2025,142515,4,8,Gerência de TI
+AM,2025,142520,30,32,Gerência de TI
+AM,2025,142525,2,1,Gerência de TI
+AM,2025,142530,12,13,Gerência de TI
+AM,2025,142535,6,5,Gerência de TI
+AM,2025,211205,3,4,Estatística e ciência de dados
+AM,2025,211220,21,6,Estatística e ciência de dados
+AM,2025,212205,33,32,Engenharia de computação
+AM,2025,212210,5,14,Engenharia de computação
+AM,2025,212215,27,13,Engenharia de computação
+AM,2025,212305,12,16,"Administração de TI (banco de dados, redes, segurança)"
+AM,2025,212310,13,22,"Administração de TI (banco de dados, redes, segurança)"
+AM,2025,212315,15,30,"Administração de TI (banco de dados, redes, segurança)"
+AM,2025,212320,4,4,"Administração de TI (banco de dados, redes, segurança)"
+AM,2025,212405,431,434,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2025,212410,133,87,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2025,212415,27,37,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2025,212420,188,172,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2025,212425,12,5,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2025,212430,40,40,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AM,2025,317105,5,8,Programadores
+AM,2025,317110,318,252,Programadores
+AM,2025,317120,5,7,Programadores
+AP,2021,142515,0,1,Gerência de TI
+AP,2021,142520,1,3,Gerência de TI
+AP,2021,142530,4,3,Gerência de TI
+AP,2021,142535,1,0,Gerência de TI
+AP,2021,212305,3,0,"Administração de TI (banco de dados, redes, segurança)"
+AP,2021,212310,1,1,"Administração de TI (banco de dados, redes, segurança)"
+AP,2021,212315,2,1,"Administração de TI (banco de dados, redes, segurança)"
+AP,2021,212405,21,12,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AP,2021,212410,4,9,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AP,2021,212415,0,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AP,2021,212420,14,10,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AP,2021,317105,2,3,Programadores
+AP,2021,317110,14,16,Programadores
+AP,2021,317120,1,0,Programadores
+AP,2022,142505,1,2,Gerência de TI
+AP,2022,142515,1,1,Gerência de TI
+AP,2022,142520,5,1,Gerência de TI
+AP,2022,142530,4,5,Gerência de TI
+AP,2022,142535,3,0,Gerência de TI
+AP,2022,212305,0,2,"Administração de TI (banco de dados, redes, segurança)"
+AP,2022,212310,9,6,"Administração de TI (banco de dados, redes, segurança)"
+AP,2022,212315,4,3,"Administração de TI (banco de dados, redes, segurança)"
+AP,2022,212405,7,13,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AP,2022,212410,12,7,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AP,2022,212420,22,15,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AP,2022,212430,1,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AP,2022,317110,14,10,Programadores
+AP,2022,317120,1,1,Programadores
+AP,2023,142505,1,4,Gerência de TI
+AP,2023,142515,1,1,Gerência de TI
+AP,2023,142520,3,2,Gerência de TI
+AP,2023,142525,1,0,Gerência de TI
+AP,2023,142530,0,6,Gerência de TI
+AP,2023,142535,0,2,Gerência de TI
+AP,2023,211205,1,0,Estatística e ciência de dados
+AP,2023,212305,5,4,"Administração de TI (banco de dados, redes, segurança)"
+AP,2023,212310,1,2,"Administração de TI (banco de dados, redes, segurança)"
+AP,2023,212315,0,2,"Administração de TI (banco de dados, redes, segurança)"
+AP,2023,212405,18,14,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AP,2023,212410,14,19,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AP,2023,212415,1,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AP,2023,212420,11,15,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AP,2023,212430,0,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AP,2023,317105,1,4,Programadores
+AP,2023,317110,7,11,Programadores
+AP,2023,317120,4,2,Programadores
+AP,2024,142505,0,1,Gerência de TI
+AP,2024,142510,1,0,Gerência de TI
+AP,2024,142515,2,1,Gerência de TI
+AP,2024,142520,6,3,Gerência de TI
+AP,2024,142530,1,7,Gerência de TI
+AP,2024,142535,2,3,Gerência de TI
+AP,2024,212305,2,2,"Administração de TI (banco de dados, redes, segurança)"
+AP,2024,212310,0,4,"Administração de TI (banco de dados, redes, segurança)"
+AP,2024,212315,0,1,"Administração de TI (banco de dados, redes, segurança)"
+AP,2024,212405,20,14,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AP,2024,212410,12,22,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AP,2024,212415,1,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AP,2024,212420,34,14,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AP,2024,317105,2,0,Programadores
+AP,2024,317110,23,10,Programadores
+AP,2025,142510,1,0,Gerência de TI
+AP,2025,142515,1,1,Gerência de TI
+AP,2025,142520,3,4,Gerência de TI
+AP,2025,142530,1,2,Gerência de TI
+AP,2025,212215,2,1,Engenharia de computação
+AP,2025,212305,3,4,"Administração de TI (banco de dados, redes, segurança)"
+AP,2025,212310,2,1,"Administração de TI (banco de dados, redes, segurança)"
+AP,2025,212315,1,0,"Administração de TI (banco de dados, redes, segurança)"
+AP,2025,212405,13,21,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AP,2025,212410,16,22,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AP,2025,212420,31,20,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AP,2025,212425,2,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AP,2025,212430,0,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+AP,2025,317105,0,1,Programadores
+AP,2025,317110,31,12,Programadores
+BA,2021,142505,23,26,Gerência de TI
+BA,2021,142510,24,21,Gerência de TI
+BA,2021,142515,16,21,Gerência de TI
+BA,2021,142520,56,47,Gerência de TI
+BA,2021,142525,3,38,Gerência de TI
+BA,2021,142530,44,33,Gerência de TI
+BA,2021,142535,220,58,Gerência de TI
+BA,2021,211205,5,4,Estatística e ciência de dados
+BA,2021,211210,2,0,Estatística e ciência de dados
+BA,2021,212205,82,19,Engenharia de computação
+BA,2021,212210,1,1,Engenharia de computação
+BA,2021,212215,44,10,Engenharia de computação
+BA,2021,212305,20,22,"Administração de TI (banco de dados, redes, segurança)"
+BA,2021,212310,25,23,"Administração de TI (banco de dados, redes, segurança)"
+BA,2021,212315,39,36,"Administração de TI (banco de dados, redes, segurança)"
+BA,2021,212320,22,8,"Administração de TI (banco de dados, redes, segurança)"
+BA,2021,212405,2148,1694,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2021,212410,286,327,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2021,212415,50,66,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2021,212420,642,582,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2021,212425,4,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2021,212430,9,3,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2021,317105,77,43,Programadores
+BA,2021,317110,486,512,Programadores
+BA,2021,317120,10,25,Programadores
+BA,2022,142505,37,30,Gerência de TI
+BA,2022,142510,31,19,Gerência de TI
+BA,2022,142515,54,16,Gerência de TI
+BA,2022,142520,72,67,Gerência de TI
+BA,2022,142525,6,30,Gerência de TI
+BA,2022,142530,56,44,Gerência de TI
+BA,2022,142535,28,13,Gerência de TI
+BA,2022,211205,11,12,Estatística e ciência de dados
+BA,2022,211210,2,0,Estatística e ciência de dados
+BA,2022,212205,47,35,Engenharia de computação
+BA,2022,212215,59,38,Engenharia de computação
+BA,2022,212305,24,20,"Administração de TI (banco de dados, redes, segurança)"
+BA,2022,212310,20,22,"Administração de TI (banco de dados, redes, segurança)"
+BA,2022,212315,44,32,"Administração de TI (banco de dados, redes, segurança)"
+BA,2022,212320,24,12,"Administração de TI (banco de dados, redes, segurança)"
+BA,2022,212405,1479,1307,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2022,212410,277,210,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2022,212415,44,38,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2022,212420,592,462,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2022,212425,20,7,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2022,212430,24,11,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2022,317105,59,64,Programadores
+BA,2022,317110,541,430,Programadores
+BA,2022,317120,11,13,Programadores
+BA,2023,142505,26,35,Gerência de TI
+BA,2023,142510,15,17,Gerência de TI
+BA,2023,142515,33,31,Gerência de TI
+BA,2023,142520,58,69,Gerência de TI
+BA,2023,142525,3,7,Gerência de TI
+BA,2023,142530,49,63,Gerência de TI
+BA,2023,142535,31,30,Gerência de TI
+BA,2023,211205,9,9,Estatística e ciência de dados
+BA,2023,211210,1,1,Estatística e ciência de dados
+BA,2023,212205,62,25,Engenharia de computação
+BA,2023,212215,61,38,Engenharia de computação
+BA,2023,212305,61,20,"Administração de TI (banco de dados, redes, segurança)"
+BA,2023,212310,14,22,"Administração de TI (banco de dados, redes, segurança)"
+BA,2023,212315,22,36,"Administração de TI (banco de dados, redes, segurança)"
+BA,2023,212320,28,20,"Administração de TI (banco de dados, redes, segurança)"
+BA,2023,212405,896,805,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2023,212410,339,273,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2023,212415,42,29,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2023,212420,607,476,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2023,212425,43,12,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2023,212430,22,26,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2023,317105,48,49,Programadores
+BA,2023,317110,449,331,Programadores
+BA,2023,317120,9,12,Programadores
+BA,2024,142505,33,29,Gerência de TI
+BA,2024,142510,20,24,Gerência de TI
+BA,2024,142515,25,30,Gerência de TI
+BA,2024,142520,51,58,Gerência de TI
+BA,2024,142525,1,1,Gerência de TI
+BA,2024,142530,43,58,Gerência de TI
+BA,2024,142535,23,27,Gerência de TI
+BA,2024,211205,11,7,Estatística e ciência de dados
+BA,2024,211220,8,3,Estatística e ciência de dados
+BA,2024,212205,72,44,Engenharia de computação
+BA,2024,212210,1,0,Engenharia de computação
+BA,2024,212215,62,42,Engenharia de computação
+BA,2024,212305,59,42,"Administração de TI (banco de dados, redes, segurança)"
+BA,2024,212310,21,18,"Administração de TI (banco de dados, redes, segurança)"
+BA,2024,212315,42,27,"Administração de TI (banco de dados, redes, segurança)"
+BA,2024,212320,40,25,"Administração de TI (banco de dados, redes, segurança)"
+BA,2024,212405,867,904,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2024,212410,291,248,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2024,212415,43,37,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2024,212420,535,504,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2024,212425,25,33,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2024,212430,27,27,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2024,317105,46,41,Programadores
+BA,2024,317110,505,388,Programadores
+BA,2024,317120,12,12,Programadores
+BA,2025,142505,35,44,Gerência de TI
+BA,2025,142510,32,41,Gerência de TI
+BA,2025,142515,21,40,Gerência de TI
+BA,2025,142520,38,63,Gerência de TI
+BA,2025,142525,2,2,Gerência de TI
+BA,2025,142530,35,61,Gerência de TI
+BA,2025,142535,22,40,Gerência de TI
+BA,2025,211205,14,10,Estatística e ciência de dados
+BA,2025,211210,4,2,Estatística e ciência de dados
+BA,2025,211220,16,5,Estatística e ciência de dados
+BA,2025,212205,82,56,Engenharia de computação
+BA,2025,212210,0,1,Engenharia de computação
+BA,2025,212215,169,100,Engenharia de computação
+BA,2025,212305,21,72,"Administração de TI (banco de dados, redes, segurança)"
+BA,2025,212310,19,28,"Administração de TI (banco de dados, redes, segurança)"
+BA,2025,212315,52,31,"Administração de TI (banco de dados, redes, segurança)"
+BA,2025,212320,50,31,"Administração de TI (banco de dados, redes, segurança)"
+BA,2025,212405,842,924,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2025,212410,276,281,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2025,212415,61,44,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2025,212420,590,562,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2025,212425,42,40,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2025,212430,18,17,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+BA,2025,317105,46,47,Programadores
+BA,2025,317110,537,444,Programadores
+BA,2025,317120,6,9,Programadores
+CE,2021,142505,24,23,Gerência de TI
+CE,2021,142510,39,25,Gerência de TI
+CE,2021,142515,28,24,Gerência de TI
+CE,2021,142520,112,57,Gerência de TI
+CE,2021,142525,4,2,Gerência de TI
+CE,2021,142530,49,50,Gerência de TI
+CE,2021,142535,7,11,Gerência de TI
+CE,2021,211205,19,13,Estatística e ciência de dados
+CE,2021,211210,4,5,Estatística e ciência de dados
+CE,2021,211215,0,0,Estatística e ciência de dados
+CE,2021,212205,45,30,Engenharia de computação
+CE,2021,212210,12,25,Engenharia de computação
+CE,2021,212215,24,8,Engenharia de computação
+CE,2021,212305,46,28,"Administração de TI (banco de dados, redes, segurança)"
+CE,2021,212310,45,42,"Administração de TI (banco de dados, redes, segurança)"
+CE,2021,212315,64,94,"Administração de TI (banco de dados, redes, segurança)"
+CE,2021,212320,83,40,"Administração de TI (banco de dados, redes, segurança)"
+CE,2021,212405,1701,1383,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2021,212410,454,262,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2021,212415,185,92,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2021,212420,871,792,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2021,212425,7,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2021,212430,5,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2021,317105,108,81,Programadores
+CE,2021,317110,1144,1015,Programadores
+CE,2021,317120,89,130,Programadores
+CE,2022,142505,25,19,Gerência de TI
+CE,2022,142510,25,35,Gerência de TI
+CE,2022,142515,18,33,Gerência de TI
+CE,2022,142520,137,95,Gerência de TI
+CE,2022,142525,2,2,Gerência de TI
+CE,2022,142530,42,43,Gerência de TI
+CE,2022,142535,29,6,Gerência de TI
+CE,2022,211205,9,13,Estatística e ciência de dados
+CE,2022,211210,1,1,Estatística e ciência de dados
+CE,2022,212205,34,21,Engenharia de computação
+CE,2022,212210,7,5,Engenharia de computação
+CE,2022,212215,17,18,Engenharia de computação
+CE,2022,212305,27,28,"Administração de TI (banco de dados, redes, segurança)"
+CE,2022,212310,38,42,"Administração de TI (banco de dados, redes, segurança)"
+CE,2022,212315,45,56,"Administração de TI (banco de dados, redes, segurança)"
+CE,2022,212320,67,41,"Administração de TI (banco de dados, redes, segurança)"
+CE,2022,212405,1327,1160,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2022,212410,317,291,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2022,212415,105,80,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2022,212420,746,737,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2022,212425,6,5,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2022,212430,19,11,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2022,317105,71,81,Programadores
+CE,2022,317110,924,868,Programadores
+CE,2022,317120,26,69,Programadores
+CE,2023,142505,29,36,Gerência de TI
+CE,2023,142510,25,39,Gerência de TI
+CE,2023,142515,20,19,Gerência de TI
+CE,2023,142520,102,125,Gerência de TI
+CE,2023,142525,3,6,Gerência de TI
+CE,2023,142530,25,58,Gerência de TI
+CE,2023,142535,72,57,Gerência de TI
+CE,2023,211205,10,12,Estatística e ciência de dados
+CE,2023,211210,1,0,Estatística e ciência de dados
+CE,2023,211220,2,0,Estatística e ciência de dados
+CE,2023,212205,42,30,Engenharia de computação
+CE,2023,212210,1,8,Engenharia de computação
+CE,2023,212215,5,11,Engenharia de computação
+CE,2023,212305,51,45,"Administração de TI (banco de dados, redes, segurança)"
+CE,2023,212310,25,26,"Administração de TI (banco de dados, redes, segurança)"
+CE,2023,212315,23,33,"Administração de TI (banco de dados, redes, segurança)"
+CE,2023,212320,49,41,"Administração de TI (banco de dados, redes, segurança)"
+CE,2023,212405,961,1063,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2023,212410,308,364,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2023,212415,66,74,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2023,212420,628,684,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2023,212425,19,12,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2023,212430,23,22,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2023,317105,29,48,Programadores
+CE,2023,317110,607,573,Programadores
+CE,2023,317120,10,43,Programadores
+CE,2024,142505,26,48,Gerência de TI
+CE,2024,142510,27,34,Gerência de TI
+CE,2024,142515,10,36,Gerência de TI
+CE,2024,142520,138,108,Gerência de TI
+CE,2024,142525,3,3,Gerência de TI
+CE,2024,142530,27,45,Gerência de TI
+CE,2024,142535,14,58,Gerência de TI
+CE,2024,211205,6,6,Estatística e ciência de dados
+CE,2024,211210,1,1,Estatística e ciência de dados
+CE,2024,211215,1,0,Estatística e ciência de dados
+CE,2024,211220,9,18,Estatística e ciência de dados
+CE,2024,212205,45,22,Engenharia de computação
+CE,2024,212210,2,3,Engenharia de computação
+CE,2024,212215,18,11,Engenharia de computação
+CE,2024,212305,57,30,"Administração de TI (banco de dados, redes, segurança)"
+CE,2024,212310,35,37,"Administração de TI (banco de dados, redes, segurança)"
+CE,2024,212315,20,21,"Administração de TI (banco de dados, redes, segurança)"
+CE,2024,212320,44,75,"Administração de TI (banco de dados, redes, segurança)"
+CE,2024,212405,1094,1148,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2024,212410,337,321,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2024,212415,46,47,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2024,212420,487,516,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2024,212425,11,7,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2024,212430,49,41,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2024,317105,36,29,Programadores
+CE,2024,317110,656,562,Programadores
+CE,2024,317120,17,35,Programadores
+CE,2025,142505,30,42,Gerência de TI
+CE,2025,142510,29,41,Gerência de TI
+CE,2025,142515,21,18,Gerência de TI
+CE,2025,142520,128,156,Gerência de TI
+CE,2025,142525,5,4,Gerência de TI
+CE,2025,142530,60,56,Gerência de TI
+CE,2025,142535,15,6,Gerência de TI
+CE,2025,211205,15,13,Estatística e ciência de dados
+CE,2025,211210,4,2,Estatística e ciência de dados
+CE,2025,211215,1,1,Estatística e ciência de dados
+CE,2025,211220,15,7,Estatística e ciência de dados
+CE,2025,212205,44,22,Engenharia de computação
+CE,2025,212210,0,4,Engenharia de computação
+CE,2025,212215,56,38,Engenharia de computação
+CE,2025,212305,65,37,"Administração de TI (banco de dados, redes, segurança)"
+CE,2025,212310,43,43,"Administração de TI (banco de dados, redes, segurança)"
+CE,2025,212315,27,21,"Administração de TI (banco de dados, redes, segurança)"
+CE,2025,212320,73,80,"Administração de TI (banco de dados, redes, segurança)"
+CE,2025,212405,962,950,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2025,212410,334,377,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2025,212415,66,51,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2025,212420,616,537,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2025,212425,89,12,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2025,212430,45,29,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+CE,2025,317105,19,49,Programadores
+CE,2025,317110,737,656,Programadores
+CE,2025,317120,34,27,Programadores
+DF,2021,142505,28,25,Gerência de TI
+DF,2021,142510,54,67,Gerência de TI
+DF,2021,142515,26,26,Gerência de TI
+DF,2021,142520,241,180,Gerência de TI
+DF,2021,142525,0,3,Gerência de TI
+DF,2021,142530,21,26,Gerência de TI
+DF,2021,142535,50,42,Gerência de TI
+DF,2021,211205,15,9,Estatística e ciência de dados
+DF,2021,211215,1,1,Estatística e ciência de dados
+DF,2021,212205,159,73,Engenharia de computação
+DF,2021,212210,0,1,Engenharia de computação
+DF,2021,212215,90,52,Engenharia de computação
+DF,2021,212305,247,231,"Administração de TI (banco de dados, redes, segurança)"
+DF,2021,212310,41,70,"Administração de TI (banco de dados, redes, segurança)"
+DF,2021,212315,83,102,"Administração de TI (banco de dados, redes, segurança)"
+DF,2021,212320,126,75,"Administração de TI (banco de dados, redes, segurança)"
+DF,2021,212405,3697,3576,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2021,212410,479,417,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2021,212415,156,89,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2021,212420,1043,1079,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2021,212425,34,13,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2021,212430,50,10,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2021,317105,42,47,Programadores
+DF,2021,317110,1595,1231,Programadores
+DF,2021,317120,15,18,Programadores
+DF,2022,142505,103,75,Gerência de TI
+DF,2022,142510,45,36,Gerência de TI
+DF,2022,142515,34,25,Gerência de TI
+DF,2022,142520,292,202,Gerência de TI
+DF,2022,142525,5,1,Gerência de TI
+DF,2022,142530,60,47,Gerência de TI
+DF,2022,142535,73,55,Gerência de TI
+DF,2022,211205,20,18,Estatística e ciência de dados
+DF,2022,211210,2,0,Estatística e ciência de dados
+DF,2022,212205,100,55,Engenharia de computação
+DF,2022,212210,28,12,Engenharia de computação
+DF,2022,212215,80,55,Engenharia de computação
+DF,2022,212305,268,200,"Administração de TI (banco de dados, redes, segurança)"
+DF,2022,212310,73,106,"Administração de TI (banco de dados, redes, segurança)"
+DF,2022,212315,122,82,"Administração de TI (banco de dados, redes, segurança)"
+DF,2022,212320,159,99,"Administração de TI (banco de dados, redes, segurança)"
+DF,2022,212405,3786,2728,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2022,212410,593,604,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2022,212415,84,132,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2022,212420,1401,1104,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2022,212425,124,30,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2022,212430,164,46,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2022,317105,39,34,Programadores
+DF,2022,317110,1470,1117,Programadores
+DF,2022,317120,9,11,Programadores
+DF,2023,142505,65,80,Gerência de TI
+DF,2023,142510,53,32,Gerência de TI
+DF,2023,142515,39,34,Gerência de TI
+DF,2023,142520,309,229,Gerência de TI
+DF,2023,142525,7,5,Gerência de TI
+DF,2023,142530,32,43,Gerência de TI
+DF,2023,142535,100,83,Gerência de TI
+DF,2023,211205,18,15,Estatística e ciência de dados
+DF,2023,211210,2,4,Estatística e ciência de dados
+DF,2023,211220,5,0,Estatística e ciência de dados
+DF,2023,212205,74,173,Engenharia de computação
+DF,2023,212210,5,16,Engenharia de computação
+DF,2023,212215,127,91,Engenharia de computação
+DF,2023,212305,244,137,"Administração de TI (banco de dados, redes, segurança)"
+DF,2023,212310,44,60,"Administração de TI (banco de dados, redes, segurança)"
+DF,2023,212315,117,77,"Administração de TI (banco de dados, redes, segurança)"
+DF,2023,212320,209,130,"Administração de TI (banco de dados, redes, segurança)"
+DF,2023,212405,3559,2377,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2023,212410,528,467,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2023,212415,50,60,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2023,212420,928,827,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2023,212425,165,109,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2023,212430,260,143,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2023,317105,21,27,Programadores
+DF,2023,317110,997,784,Programadores
+DF,2023,317120,20,9,Programadores
+DF,2024,142505,50,47,Gerência de TI
+DF,2024,142510,48,49,Gerência de TI
+DF,2024,142515,31,44,Gerência de TI
+DF,2024,142520,271,234,Gerência de TI
+DF,2024,142525,12,10,Gerência de TI
+DF,2024,142530,57,54,Gerência de TI
+DF,2024,142535,49,87,Gerência de TI
+DF,2024,211205,88,25,Estatística e ciência de dados
+DF,2024,211210,1,0,Estatística e ciência de dados
+DF,2024,211220,20,7,Estatística e ciência de dados
+DF,2024,212205,57,47,Engenharia de computação
+DF,2024,212210,2,3,Engenharia de computação
+DF,2024,212215,76,62,Engenharia de computação
+DF,2024,212305,234,174,"Administração de TI (banco de dados, redes, segurança)"
+DF,2024,212310,21,47,"Administração de TI (banco de dados, redes, segurança)"
+DF,2024,212315,100,49,"Administração de TI (banco de dados, redes, segurança)"
+DF,2024,212320,226,139,"Administração de TI (banco de dados, redes, segurança)"
+DF,2024,212405,3111,2702,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2024,212410,482,539,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2024,212415,41,47,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2024,212420,1226,758,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2024,212425,123,97,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2024,212430,279,171,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2024,317105,21,24,Programadores
+DF,2024,317110,987,776,Programadores
+DF,2024,317120,4,9,Programadores
+DF,2025,142505,48,43,Gerência de TI
+DF,2025,142510,33,48,Gerência de TI
+DF,2025,142515,36,48,Gerência de TI
+DF,2025,142520,317,310,Gerência de TI
+DF,2025,142525,14,9,Gerência de TI
+DF,2025,142530,58,54,Gerência de TI
+DF,2025,142535,313,143,Gerência de TI
+DF,2025,211205,45,25,Estatística e ciência de dados
+DF,2025,211210,1,1,Estatística e ciência de dados
+DF,2025,211220,37,29,Estatística e ciência de dados
+DF,2025,212205,60,52,Engenharia de computação
+DF,2025,212210,3,4,Engenharia de computação
+DF,2025,212215,75,120,Engenharia de computação
+DF,2025,212305,175,201,"Administração de TI (banco de dados, redes, segurança)"
+DF,2025,212310,32,42,"Administração de TI (banco de dados, redes, segurança)"
+DF,2025,212315,100,87,"Administração de TI (banco de dados, redes, segurança)"
+DF,2025,212320,210,161,"Administração de TI (banco de dados, redes, segurança)"
+DF,2025,212405,2934,3082,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2025,212410,518,456,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2025,212415,61,65,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2025,212420,1007,930,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2025,212425,125,121,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2025,212430,332,259,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+DF,2025,317105,15,20,Programadores
+DF,2025,317110,985,749,Programadores
+DF,2025,317120,15,14,Programadores
+ES,2021,142505,19,13,Gerência de TI
+ES,2021,142510,20,14,Gerência de TI
+ES,2021,142515,20,13,Gerência de TI
+ES,2021,142520,49,39,Gerência de TI
+ES,2021,142525,5,2,Gerência de TI
+ES,2021,142530,45,25,Gerência de TI
+ES,2021,142535,28,19,Gerência de TI
+ES,2021,211205,5,8,Estatística e ciência de dados
+ES,2021,211210,2,4,Estatística e ciência de dados
+ES,2021,211215,1,0,Estatística e ciência de dados
+ES,2021,212205,4,6,Engenharia de computação
+ES,2021,212215,3,1,Engenharia de computação
+ES,2021,212305,21,16,"Administração de TI (banco de dados, redes, segurança)"
+ES,2021,212310,26,35,"Administração de TI (banco de dados, redes, segurança)"
+ES,2021,212315,30,25,"Administração de TI (banco de dados, redes, segurança)"
+ES,2021,212320,202,70,"Administração de TI (banco de dados, redes, segurança)"
+ES,2021,212405,1199,935,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2021,212410,188,129,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2021,212415,49,28,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2021,212420,633,428,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2021,212425,5,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2021,212430,6,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2021,317105,38,25,Programadores
+ES,2021,317110,477,494,Programadores
+ES,2021,317120,16,9,Programadores
+ES,2022,142505,9,14,Gerência de TI
+ES,2022,142510,17,12,Gerência de TI
+ES,2022,142515,9,18,Gerência de TI
+ES,2022,142520,51,61,Gerência de TI
+ES,2022,142525,5,3,Gerência de TI
+ES,2022,142530,24,27,Gerência de TI
+ES,2022,142535,38,19,Gerência de TI
+ES,2022,211205,6,4,Estatística e ciência de dados
+ES,2022,211210,1,0,Estatística e ciência de dados
+ES,2022,212205,6,4,Engenharia de computação
+ES,2022,212210,1,0,Engenharia de computação
+ES,2022,212215,7,8,Engenharia de computação
+ES,2022,212305,25,19,"Administração de TI (banco de dados, redes, segurança)"
+ES,2022,212310,36,24,"Administração de TI (banco de dados, redes, segurança)"
+ES,2022,212315,36,31,"Administração de TI (banco de dados, redes, segurança)"
+ES,2022,212320,112,177,"Administração de TI (banco de dados, redes, segurança)"
+ES,2022,212405,1058,958,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2022,212410,266,176,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2022,212415,44,26,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2022,212420,599,444,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2022,212425,26,6,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2022,212430,35,10,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2022,317105,33,31,Programadores
+ES,2022,317110,412,365,Programadores
+ES,2022,317120,4,4,Programadores
+ES,2023,142505,17,19,Gerência de TI
+ES,2023,142510,22,24,Gerência de TI
+ES,2023,142515,8,15,Gerência de TI
+ES,2023,142520,77,55,Gerência de TI
+ES,2023,142525,7,8,Gerência de TI
+ES,2023,142530,28,41,Gerência de TI
+ES,2023,142535,26,32,Gerência de TI
+ES,2023,211205,5,5,Estatística e ciência de dados
+ES,2023,211220,5,0,Estatística e ciência de dados
+ES,2023,212205,7,3,Engenharia de computação
+ES,2023,212215,49,10,Engenharia de computação
+ES,2023,212305,14,13,"Administração de TI (banco de dados, redes, segurança)"
+ES,2023,212310,29,27,"Administração de TI (banco de dados, redes, segurança)"
+ES,2023,212315,28,24,"Administração de TI (banco de dados, redes, segurança)"
+ES,2023,212320,113,110,"Administração de TI (banco de dados, redes, segurança)"
+ES,2023,212405,864,667,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2023,212410,195,215,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2023,212415,75,60,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2023,212420,458,382,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2023,212425,14,13,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2023,212430,38,23,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2023,317105,27,18,Programadores
+ES,2023,317110,378,258,Programadores
+ES,2023,317120,3,1,Programadores
+ES,2024,142505,20,27,Gerência de TI
+ES,2024,142510,13,10,Gerência de TI
+ES,2024,142515,6,10,Gerência de TI
+ES,2024,142520,57,73,Gerência de TI
+ES,2024,142525,7,8,Gerência de TI
+ES,2024,142530,28,54,Gerência de TI
+ES,2024,142535,33,24,Gerência de TI
+ES,2024,211205,2,6,Estatística e ciência de dados
+ES,2024,211210,1,3,Estatística e ciência de dados
+ES,2024,211220,12,3,Estatística e ciência de dados
+ES,2024,212205,11,4,Engenharia de computação
+ES,2024,212215,20,14,Engenharia de computação
+ES,2024,212305,21,16,"Administração de TI (banco de dados, redes, segurança)"
+ES,2024,212310,39,29,"Administração de TI (banco de dados, redes, segurança)"
+ES,2024,212315,25,45,"Administração de TI (banco de dados, redes, segurança)"
+ES,2024,212320,78,83,"Administração de TI (banco de dados, redes, segurança)"
+ES,2024,212405,793,728,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2024,212410,297,252,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2024,212415,40,44,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2024,212420,501,411,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2024,212425,20,18,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2024,212430,22,29,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2024,317105,28,30,Programadores
+ES,2024,317110,440,357,Programadores
+ES,2024,317120,2,3,Programadores
+ES,2025,142505,23,25,Gerência de TI
+ES,2025,142510,16,33,Gerência de TI
+ES,2025,142515,14,24,Gerência de TI
+ES,2025,142520,51,67,Gerência de TI
+ES,2025,142525,6,14,Gerência de TI
+ES,2025,142530,36,63,Gerência de TI
+ES,2025,142535,29,36,Gerência de TI
+ES,2025,211205,5,4,Estatística e ciência de dados
+ES,2025,211210,2,0,Estatística e ciência de dados
+ES,2025,211215,0,1,Estatística e ciência de dados
+ES,2025,211220,20,23,Estatística e ciência de dados
+ES,2025,212205,15,10,Engenharia de computação
+ES,2025,212210,0,1,Engenharia de computação
+ES,2025,212215,5,10,Engenharia de computação
+ES,2025,212305,30,27,"Administração de TI (banco de dados, redes, segurança)"
+ES,2025,212310,33,56,"Administração de TI (banco de dados, redes, segurança)"
+ES,2025,212315,29,25,"Administração de TI (banco de dados, redes, segurança)"
+ES,2025,212320,68,89,"Administração de TI (banco de dados, redes, segurança)"
+ES,2025,212405,991,777,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2025,212410,244,224,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2025,212415,66,52,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2025,212420,430,469,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2025,212425,26,24,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2025,212430,21,26,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+ES,2025,317105,21,25,Programadores
+ES,2025,317110,485,442,Programadores
+ES,2025,317120,3,4,Programadores
+GO,2021,142505,24,25,Gerência de TI
+GO,2021,142510,36,38,Gerência de TI
+GO,2021,142515,24,31,Gerência de TI
+GO,2021,142520,99,71,Gerência de TI
+GO,2021,142525,3,8,Gerência de TI
+GO,2021,142530,45,49,Gerência de TI
+GO,2021,142535,28,39,Gerência de TI
+GO,2021,211205,8,2,Estatística e ciência de dados
+GO,2021,211210,3,2,Estatística e ciência de dados
+GO,2021,212205,13,12,Engenharia de computação
+GO,2021,212210,0,3,Engenharia de computação
+GO,2021,212215,6,7,Engenharia de computação
+GO,2021,212305,49,37,"Administração de TI (banco de dados, redes, segurança)"
+GO,2021,212310,52,46,"Administração de TI (banco de dados, redes, segurança)"
+GO,2021,212315,74,78,"Administração de TI (banco de dados, redes, segurança)"
+GO,2021,212320,19,14,"Administração de TI (banco de dados, redes, segurança)"
+GO,2021,212405,878,769,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2021,212410,302,214,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2021,212415,54,61,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2021,212420,930,748,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2021,212425,10,7,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2021,212430,10,7,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2021,317105,51,44,Programadores
+GO,2021,317110,676,542,Programadores
+GO,2021,317120,15,14,Programadores
+GO,2022,142505,34,26,Gerência de TI
+GO,2022,142510,37,37,Gerência de TI
+GO,2022,142515,20,24,Gerência de TI
+GO,2022,142520,108,75,Gerência de TI
+GO,2022,142525,3,11,Gerência de TI
+GO,2022,142530,37,53,Gerência de TI
+GO,2022,142535,30,34,Gerência de TI
+GO,2022,211205,8,6,Estatística e ciência de dados
+GO,2022,211210,6,4,Estatística e ciência de dados
+GO,2022,212205,10,9,Engenharia de computação
+GO,2022,212210,5,4,Engenharia de computação
+GO,2022,212215,7,5,Engenharia de computação
+GO,2022,212305,45,46,"Administração de TI (banco de dados, redes, segurança)"
+GO,2022,212310,37,59,"Administração de TI (banco de dados, redes, segurança)"
+GO,2022,212315,44,55,"Administração de TI (banco de dados, redes, segurança)"
+GO,2022,212320,29,25,"Administração de TI (banco de dados, redes, segurança)"
+GO,2022,212405,828,707,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2022,212410,308,240,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2022,212415,49,42,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2022,212420,805,752,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2022,212425,12,12,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2022,212430,31,19,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2022,317105,32,36,Programadores
+GO,2022,317110,539,510,Programadores
+GO,2022,317120,15,11,Programadores
+GO,2023,142505,37,36,Gerência de TI
+GO,2023,142510,17,21,Gerência de TI
+GO,2023,142515,20,30,Gerência de TI
+GO,2023,142520,83,107,Gerência de TI
+GO,2023,142525,2,2,Gerência de TI
+GO,2023,142530,38,39,Gerência de TI
+GO,2023,142535,34,30,Gerência de TI
+GO,2023,211205,8,4,Estatística e ciência de dados
+GO,2023,211210,2,1,Estatística e ciência de dados
+GO,2023,211220,2,0,Estatística e ciência de dados
+GO,2023,212205,16,7,Engenharia de computação
+GO,2023,212215,6,8,Engenharia de computação
+GO,2023,212305,65,42,"Administração de TI (banco de dados, redes, segurança)"
+GO,2023,212310,61,49,"Administração de TI (banco de dados, redes, segurança)"
+GO,2023,212315,60,54,"Administração de TI (banco de dados, redes, segurança)"
+GO,2023,212320,17,11,"Administração de TI (banco de dados, redes, segurança)"
+GO,2023,212405,668,654,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2023,212410,310,273,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2023,212415,64,48,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2023,212420,632,573,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2023,212425,9,4,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2023,212430,42,25,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2023,317105,33,30,Programadores
+GO,2023,317110,468,376,Programadores
+GO,2023,317120,18,12,Programadores
+GO,2024,142505,28,28,Gerência de TI
+GO,2024,142510,12,20,Gerência de TI
+GO,2024,142515,12,35,Gerência de TI
+GO,2024,142520,86,105,Gerência de TI
+GO,2024,142525,4,2,Gerência de TI
+GO,2024,142530,34,65,Gerência de TI
+GO,2024,142535,24,29,Gerência de TI
+GO,2024,211205,4,13,Estatística e ciência de dados
+GO,2024,211210,2,3,Estatística e ciência de dados
+GO,2024,211215,2,2,Estatística e ciência de dados
+GO,2024,211220,9,4,Estatística e ciência de dados
+GO,2024,212205,16,9,Engenharia de computação
+GO,2024,212210,1,1,Engenharia de computação
+GO,2024,212215,13,10,Engenharia de computação
+GO,2024,212305,84,49,"Administração de TI (banco de dados, redes, segurança)"
+GO,2024,212310,24,43,"Administração de TI (banco de dados, redes, segurança)"
+GO,2024,212315,40,63,"Administração de TI (banco de dados, redes, segurança)"
+GO,2024,212320,19,13,"Administração de TI (banco de dados, redes, segurança)"
+GO,2024,212405,725,692,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2024,212410,286,297,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2024,212415,69,75,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2024,212420,639,609,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2024,212425,11,10,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2024,212430,44,33,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2024,317105,50,36,Programadores
+GO,2024,317110,590,492,Programadores
+GO,2024,317120,16,20,Programadores
+GO,2025,142505,31,50,Gerência de TI
+GO,2025,142510,22,30,Gerência de TI
+GO,2025,142515,30,38,Gerência de TI
+GO,2025,142520,74,99,Gerência de TI
+GO,2025,142525,1,6,Gerência de TI
+GO,2025,142530,46,83,Gerência de TI
+GO,2025,142535,34,26,Gerência de TI
+GO,2025,211205,8,5,Estatística e ciência de dados
+GO,2025,211210,5,2,Estatística e ciência de dados
+GO,2025,211215,1,0,Estatística e ciência de dados
+GO,2025,211220,20,8,Estatística e ciência de dados
+GO,2025,212205,12,24,Engenharia de computação
+GO,2025,212210,0,2,Engenharia de computação
+GO,2025,212215,17,15,Engenharia de computação
+GO,2025,212305,57,68,"Administração de TI (banco de dados, redes, segurança)"
+GO,2025,212310,25,29,"Administração de TI (banco de dados, redes, segurança)"
+GO,2025,212315,56,53,"Administração de TI (banco de dados, redes, segurança)"
+GO,2025,212320,20,21,"Administração de TI (banco de dados, redes, segurança)"
+GO,2025,212405,740,779,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2025,212410,257,281,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2025,212415,67,67,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2025,212420,765,683,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2025,212425,7,9,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2025,212430,52,62,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+GO,2025,317105,52,48,Programadores
+GO,2025,317110,535,573,Programadores
+GO,2025,317120,20,24,Programadores
+MA,2021,142505,6,2,Gerência de TI
+MA,2021,142510,3,4,Gerência de TI
+MA,2021,142515,2,3,Gerência de TI
+MA,2021,142520,10,10,Gerência de TI
+MA,2021,142525,0,1,Gerência de TI
+MA,2021,142530,11,11,Gerência de TI
+MA,2021,142535,12,5,Gerência de TI
+MA,2021,211205,1,1,Estatística e ciência de dados
+MA,2021,212305,3,3,"Administração de TI (banco de dados, redes, segurança)"
+MA,2021,212310,7,7,"Administração de TI (banco de dados, redes, segurança)"
+MA,2021,212315,17,10,"Administração de TI (banco de dados, redes, segurança)"
+MA,2021,212320,11,8,"Administração de TI (banco de dados, redes, segurança)"
+MA,2021,212405,124,112,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2021,212410,46,33,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2021,212415,9,7,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2021,212420,94,63,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2021,212430,1,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2021,317105,24,9,Programadores
+MA,2021,317110,120,148,Programadores
+MA,2021,317120,1,1,Programadores
+MA,2022,142505,7,9,Gerência de TI
+MA,2022,142510,4,7,Gerência de TI
+MA,2022,142515,8,3,Gerência de TI
+MA,2022,142520,7,8,Gerência de TI
+MA,2022,142525,2,1,Gerência de TI
+MA,2022,142530,9,5,Gerência de TI
+MA,2022,142535,6,9,Gerência de TI
+MA,2022,211205,21,1,Estatística e ciência de dados
+MA,2022,212205,1,2,Engenharia de computação
+MA,2022,212215,0,1,Engenharia de computação
+MA,2022,212305,9,5,"Administração de TI (banco de dados, redes, segurança)"
+MA,2022,212310,6,10,"Administração de TI (banco de dados, redes, segurança)"
+MA,2022,212315,12,14,"Administração de TI (banco de dados, redes, segurança)"
+MA,2022,212320,6,6,"Administração de TI (banco de dados, redes, segurança)"
+MA,2022,212405,131,101,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2022,212410,63,38,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2022,212415,3,6,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2022,212420,79,69,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2022,212425,1,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2022,212430,7,4,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2022,317105,36,14,Programadores
+MA,2022,317110,170,115,Programadores
+MA,2022,317120,7,2,Programadores
+MA,2023,142505,7,4,Gerência de TI
+MA,2023,142510,2,4,Gerência de TI
+MA,2023,142515,2,7,Gerência de TI
+MA,2023,142520,12,12,Gerência de TI
+MA,2023,142530,11,15,Gerência de TI
+MA,2023,142535,2,4,Gerência de TI
+MA,2023,211205,8,2,Estatística e ciência de dados
+MA,2023,212205,1,0,Engenharia de computação
+MA,2023,212305,9,6,"Administração de TI (banco de dados, redes, segurança)"
+MA,2023,212310,10,9,"Administração de TI (banco de dados, redes, segurança)"
+MA,2023,212315,14,13,"Administração de TI (banco de dados, redes, segurança)"
+MA,2023,212320,2,4,"Administração de TI (banco de dados, redes, segurança)"
+MA,2023,212405,107,89,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2023,212410,69,61,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2023,212415,6,8,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2023,212420,108,100,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2023,212430,1,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2023,317105,11,18,Programadores
+MA,2023,317110,93,73,Programadores
+MA,2023,317120,2,4,Programadores
+MA,2024,142505,15,9,Gerência de TI
+MA,2024,142510,2,1,Gerência de TI
+MA,2024,142515,8,6,Gerência de TI
+MA,2024,142520,10,15,Gerência de TI
+MA,2024,142525,1,0,Gerência de TI
+MA,2024,142530,8,11,Gerência de TI
+MA,2024,142535,8,1,Gerência de TI
+MA,2024,211205,7,4,Estatística e ciência de dados
+MA,2024,211220,0,1,Estatística e ciência de dados
+MA,2024,212215,0,1,Engenharia de computação
+MA,2024,212305,14,9,"Administração de TI (banco de dados, redes, segurança)"
+MA,2024,212310,8,9,"Administração de TI (banco de dados, redes, segurança)"
+MA,2024,212315,19,18,"Administração de TI (banco de dados, redes, segurança)"
+MA,2024,212320,2,4,"Administração de TI (banco de dados, redes, segurança)"
+MA,2024,212405,106,99,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2024,212410,55,61,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2024,212415,11,12,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2024,212420,78,79,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2024,212425,1,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2024,212430,3,3,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2024,317105,19,15,Programadores
+MA,2024,317110,133,110,Programadores
+MA,2024,317120,2,2,Programadores
+MA,2025,142505,10,16,Gerência de TI
+MA,2025,142510,5,9,Gerência de TI
+MA,2025,142515,2,4,Gerência de TI
+MA,2025,142520,11,13,Gerência de TI
+MA,2025,142525,1,2,Gerência de TI
+MA,2025,142530,14,15,Gerência de TI
+MA,2025,142535,1,6,Gerência de TI
+MA,2025,211205,3,4,Estatística e ciência de dados
+MA,2025,211210,1,0,Estatística e ciência de dados
+MA,2025,211220,6,3,Estatística e ciência de dados
+MA,2025,212215,2,2,Engenharia de computação
+MA,2025,212305,7,12,"Administração de TI (banco de dados, redes, segurança)"
+MA,2025,212310,9,11,"Administração de TI (banco de dados, redes, segurança)"
+MA,2025,212315,17,26,"Administração de TI (banco de dados, redes, segurança)"
+MA,2025,212320,3,2,"Administração de TI (banco de dados, redes, segurança)"
+MA,2025,212405,117,127,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2025,212410,52,61,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2025,212415,22,15,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2025,212420,84,99,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2025,212425,1,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2025,212430,3,2,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MA,2025,317105,4,11,Programadores
+MA,2025,317110,173,152,Programadores
+MA,2025,317120,6,5,Programadores
+MG,2021,142505,106,91,Gerência de TI
+MG,2021,142510,288,173,Gerência de TI
+MG,2021,142515,76,108,Gerência de TI
+MG,2021,142520,830,524,Gerência de TI
+MG,2021,142525,37,20,Gerência de TI
+MG,2021,142530,157,147,Gerência de TI
+MG,2021,142535,88,83,Gerência de TI
+MG,2021,211205,43,29,Estatística e ciência de dados
+MG,2021,211210,6,3,Estatística e ciência de dados
+MG,2021,212205,373,138,Engenharia de computação
+MG,2021,212210,110,96,Engenharia de computação
+MG,2021,212215,207,111,Engenharia de computação
+MG,2021,212305,204,146,"Administração de TI (banco de dados, redes, segurança)"
+MG,2021,212310,177,140,"Administração de TI (banco de dados, redes, segurança)"
+MG,2021,212315,249,192,"Administração de TI (banco de dados, redes, segurança)"
+MG,2021,212320,241,94,"Administração de TI (banco de dados, redes, segurança)"
+MG,2021,212405,10213,7238,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2021,212410,1697,1216,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2021,212415,513,431,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2021,212420,3450,3002,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2021,212425,25,11,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2021,212430,54,16,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2021,317105,328,243,Programadores
+MG,2021,317110,4071,2867,Programadores
+MG,2021,317120,88,62,Programadores
+MG,2022,142505,88,102,Gerência de TI
+MG,2022,142510,201,190,Gerência de TI
+MG,2022,142515,64,78,Gerência de TI
+MG,2022,142520,609,527,Gerência de TI
+MG,2022,142525,9,8,Gerência de TI
+MG,2022,142530,141,163,Gerência de TI
+MG,2022,142535,75,68,Gerência de TI
+MG,2022,211205,63,38,Estatística e ciência de dados
+MG,2022,211210,10,6,Estatística e ciência de dados
+MG,2022,211215,0,1,Estatística e ciência de dados
+MG,2022,212205,277,191,Engenharia de computação
+MG,2022,212210,69,75,Engenharia de computação
+MG,2022,212215,186,140,Engenharia de computação
+MG,2022,212305,218,162,"Administração de TI (banco de dados, redes, segurança)"
+MG,2022,212310,170,133,"Administração de TI (banco de dados, redes, segurança)"
+MG,2022,212315,257,235,"Administração de TI (banco de dados, redes, segurança)"
+MG,2022,212320,248,148,"Administração de TI (banco de dados, redes, segurança)"
+MG,2022,212405,7694,6387,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2022,212410,1401,1233,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2022,212415,384,426,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2022,212420,3213,2850,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2022,212425,70,22,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2022,212430,152,45,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2022,317105,261,233,Programadores
+MG,2022,317110,3611,2826,Programadores
+MG,2022,317120,69,70,Programadores
+MG,2023,142505,107,107,Gerência de TI
+MG,2023,142510,166,217,Gerência de TI
+MG,2023,142515,83,75,Gerência de TI
+MG,2023,142520,410,499,Gerência de TI
+MG,2023,142525,15,15,Gerência de TI
+MG,2023,142530,122,169,Gerência de TI
+MG,2023,142535,47,75,Gerência de TI
+MG,2023,211205,50,49,Estatística e ciência de dados
+MG,2023,211210,6,4,Estatística e ciência de dados
+MG,2023,211215,1,0,Estatística e ciência de dados
+MG,2023,211220,27,12,Estatística e ciência de dados
+MG,2023,212205,170,121,Engenharia de computação
+MG,2023,212210,25,57,Engenharia de computação
+MG,2023,212215,135,117,Engenharia de computação
+MG,2023,212305,184,163,"Administração de TI (banco de dados, redes, segurança)"
+MG,2023,212310,122,148,"Administração de TI (banco de dados, redes, segurança)"
+MG,2023,212315,222,261,"Administração de TI (banco de dados, redes, segurança)"
+MG,2023,212320,155,167,"Administração de TI (banco de dados, redes, segurança)"
+MG,2023,212405,5385,5458,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2023,212410,1108,1288,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2023,212415,285,304,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2023,212420,2949,2440,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2023,212425,93,59,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2023,212430,214,178,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2023,317105,205,203,Programadores
+MG,2023,317110,2418,2264,Programadores
+MG,2023,317120,55,41,Programadores
+MG,2024,142505,96,131,Gerência de TI
+MG,2024,142510,174,241,Gerência de TI
+MG,2024,142515,77,133,Gerência de TI
+MG,2024,142520,465,539,Gerência de TI
+MG,2024,142525,15,19,Gerência de TI
+MG,2024,142530,136,204,Gerência de TI
+MG,2024,142535,65,60,Gerência de TI
+MG,2024,211205,48,54,Estatística e ciência de dados
+MG,2024,211210,7,10,Estatística e ciência de dados
+MG,2024,211215,2,2,Estatística e ciência de dados
+MG,2024,211220,111,59,Estatística e ciência de dados
+MG,2024,212205,319,155,Engenharia de computação
+MG,2024,212210,29,41,Engenharia de computação
+MG,2024,212215,238,175,Engenharia de computação
+MG,2024,212305,202,177,"Administração de TI (banco de dados, redes, segurança)"
+MG,2024,212310,126,140,"Administração de TI (banco de dados, redes, segurança)"
+MG,2024,212315,156,223,"Administração de TI (banco de dados, redes, segurança)"
+MG,2024,212320,175,197,"Administração de TI (banco de dados, redes, segurança)"
+MG,2024,212405,6111,5595,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2024,212410,1222,1254,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2024,212415,411,349,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2024,212420,2843,2603,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2024,212425,86,111,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2024,212430,368,304,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2024,317105,156,221,Programadores
+MG,2024,317110,2610,2320,Programadores
+MG,2024,317120,53,56,Programadores
+MG,2025,142505,96,128,Gerência de TI
+MG,2025,142510,144,265,Gerência de TI
+MG,2025,142515,96,166,Gerência de TI
+MG,2025,142520,531,624,Gerência de TI
+MG,2025,142525,21,21,Gerência de TI
+MG,2025,142530,131,202,Gerência de TI
+MG,2025,142535,67,71,Gerência de TI
+MG,2025,211205,50,53,Estatística e ciência de dados
+MG,2025,211210,16,10,Estatística e ciência de dados
+MG,2025,211215,2,1,Estatística e ciência de dados
+MG,2025,211220,128,101,Estatística e ciência de dados
+MG,2025,212205,268,191,Engenharia de computação
+MG,2025,212210,32,24,Engenharia de computação
+MG,2025,212215,254,172,Engenharia de computação
+MG,2025,212305,180,185,"Administração de TI (banco de dados, redes, segurança)"
+MG,2025,212310,103,151,"Administração de TI (banco de dados, redes, segurança)"
+MG,2025,212315,138,179,"Administração de TI (banco de dados, redes, segurança)"
+MG,2025,212320,225,227,"Administração de TI (banco de dados, redes, segurança)"
+MG,2025,212405,6521,6092,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2025,212410,1292,1231,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2025,212415,536,425,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2025,212420,3185,2772,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2025,212425,139,124,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2025,212430,300,360,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MG,2025,317105,156,141,Programadores
+MG,2025,317110,2507,2322,Programadores
+MG,2025,317120,41,61,Programadores
+MS,2021,142505,3,8,Gerência de TI
+MS,2021,142510,10,10,Gerência de TI
+MS,2021,142515,3,5,Gerência de TI
+MS,2021,142520,14,8,Gerência de TI
+MS,2021,142525,2,2,Gerência de TI
+MS,2021,142530,8,12,Gerência de TI
+MS,2021,142535,8,1,Gerência de TI
+MS,2021,211205,4,1,Estatística e ciência de dados
+MS,2021,212205,5,3,Engenharia de computação
+MS,2021,212215,4,0,Engenharia de computação
+MS,2021,212305,4,7,"Administração de TI (banco de dados, redes, segurança)"
+MS,2021,212310,11,7,"Administração de TI (banco de dados, redes, segurança)"
+MS,2021,212315,18,18,"Administração de TI (banco de dados, redes, segurança)"
+MS,2021,212320,5,5,"Administração de TI (banco de dados, redes, segurança)"
+MS,2021,212405,347,346,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2021,212410,107,79,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2021,212415,11,12,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2021,212420,284,272,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2021,212425,5,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2021,317105,12,11,Programadores
+MS,2021,317110,280,253,Programadores
+MS,2021,317120,3,6,Programadores
+MS,2022,142505,3,4,Gerência de TI
+MS,2022,142510,3,9,Gerência de TI
+MS,2022,142515,4,4,Gerência de TI
+MS,2022,142520,12,20,Gerência de TI
+MS,2022,142530,13,11,Gerência de TI
+MS,2022,211205,2,1,Estatística e ciência de dados
+MS,2022,212205,2,4,Engenharia de computação
+MS,2022,212210,1,0,Engenharia de computação
+MS,2022,212215,2,1,Engenharia de computação
+MS,2022,212305,4,7,"Administração de TI (banco de dados, redes, segurança)"
+MS,2022,212310,9,12,"Administração de TI (banco de dados, redes, segurança)"
+MS,2022,212315,24,17,"Administração de TI (banco de dados, redes, segurança)"
+MS,2022,212320,3,1,"Administração de TI (banco de dados, redes, segurança)"
+MS,2022,212405,318,257,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2022,212410,78,65,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2022,212415,16,6,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2022,212420,266,255,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2022,212425,5,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2022,212430,5,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2022,317105,9,9,Programadores
+MS,2022,317110,245,237,Programadores
+MS,2022,317120,2,3,Programadores
+MS,2023,142505,8,11,Gerência de TI
+MS,2023,142510,12,17,Gerência de TI
+MS,2023,142515,3,7,Gerência de TI
+MS,2023,142520,10,12,Gerência de TI
+MS,2023,142525,0,1,Gerência de TI
+MS,2023,142530,8,13,Gerência de TI
+MS,2023,142535,1,2,Gerência de TI
+MS,2023,211205,2,0,Estatística e ciência de dados
+MS,2023,212205,1,1,Engenharia de computação
+MS,2023,212210,1,1,Engenharia de computação
+MS,2023,212215,2,3,Engenharia de computação
+MS,2023,212305,10,4,"Administração de TI (banco de dados, redes, segurança)"
+MS,2023,212310,54,25,"Administração de TI (banco de dados, redes, segurança)"
+MS,2023,212315,19,18,"Administração de TI (banco de dados, redes, segurança)"
+MS,2023,212320,3,3,"Administração de TI (banco de dados, redes, segurança)"
+MS,2023,212405,237,234,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2023,212410,87,80,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2023,212415,16,10,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2023,212420,299,251,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2023,212425,0,26,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2023,212430,6,3,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2023,317105,18,11,Programadores
+MS,2023,317110,174,134,Programadores
+MS,2023,317120,8,7,Programadores
+MS,2024,142505,8,6,Gerência de TI
+MS,2024,142510,9,8,Gerência de TI
+MS,2024,142515,9,7,Gerência de TI
+MS,2024,142520,16,24,Gerência de TI
+MS,2024,142525,1,2,Gerência de TI
+MS,2024,142530,7,11,Gerência de TI
+MS,2024,142535,4,1,Gerência de TI
+MS,2024,211205,4,6,Estatística e ciência de dados
+MS,2024,211220,9,2,Estatística e ciência de dados
+MS,2024,212205,1,1,Engenharia de computação
+MS,2024,212215,11,1,Engenharia de computação
+MS,2024,212305,6,7,"Administração de TI (banco de dados, redes, segurança)"
+MS,2024,212310,9,27,"Administração de TI (banco de dados, redes, segurança)"
+MS,2024,212315,22,25,"Administração de TI (banco de dados, redes, segurança)"
+MS,2024,212320,7,2,"Administração de TI (banco de dados, redes, segurança)"
+MS,2024,212405,248,251,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2024,212410,82,73,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2024,212415,19,25,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2024,212420,247,220,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2024,212425,2,13,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2024,212430,13,7,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2024,317105,18,16,Programadores
+MS,2024,317110,257,156,Programadores
+MS,2024,317120,7,9,Programadores
+MS,2025,142505,8,16,Gerência de TI
+MS,2025,142510,3,3,Gerência de TI
+MS,2025,142515,6,14,Gerência de TI
+MS,2025,142520,11,19,Gerência de TI
+MS,2025,142525,1,1,Gerência de TI
+MS,2025,142530,13,21,Gerência de TI
+MS,2025,142535,11,12,Gerência de TI
+MS,2025,211205,0,2,Estatística e ciência de dados
+MS,2025,211210,0,2,Estatística e ciência de dados
+MS,2025,211220,11,8,Estatística e ciência de dados
+MS,2025,212205,2,3,Engenharia de computação
+MS,2025,212215,2,1,Engenharia de computação
+MS,2025,212305,8,7,"Administração de TI (banco de dados, redes, segurança)"
+MS,2025,212310,26,20,"Administração de TI (banco de dados, redes, segurança)"
+MS,2025,212315,13,25,"Administração de TI (banco de dados, redes, segurança)"
+MS,2025,212320,4,8,"Administração de TI (banco de dados, redes, segurança)"
+MS,2025,212405,265,270,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2025,212410,65,69,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2025,212415,24,18,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2025,212420,260,244,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2025,212425,0,13,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2025,212430,14,9,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MS,2025,317105,16,14,Programadores
+MS,2025,317110,202,230,Programadores
+MS,2025,317120,3,6,Programadores
+MT,2021,142505,13,20,Gerência de TI
+MT,2021,142510,3,6,Gerência de TI
+MT,2021,142515,20,17,Gerência de TI
+MT,2021,142520,22,14,Gerência de TI
+MT,2021,142525,2,0,Gerência de TI
+MT,2021,142530,29,25,Gerência de TI
+MT,2021,142535,15,13,Gerência de TI
+MT,2021,211210,0,1,Estatística e ciência de dados
+MT,2021,212205,2,1,Engenharia de computação
+MT,2021,212215,3,4,Engenharia de computação
+MT,2021,212305,13,10,"Administração de TI (banco de dados, redes, segurança)"
+MT,2021,212310,20,17,"Administração de TI (banco de dados, redes, segurança)"
+MT,2021,212315,13,13,"Administração de TI (banco de dados, redes, segurança)"
+MT,2021,212320,7,11,"Administração de TI (banco de dados, redes, segurança)"
+MT,2021,212405,553,422,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2021,212410,158,107,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2021,212415,77,60,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2021,212420,379,334,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2021,212425,3,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2021,212430,3,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2021,317105,29,23,Programadores
+MT,2021,317110,175,197,Programadores
+MT,2021,317120,4,4,Programadores
+MT,2022,142505,14,14,Gerência de TI
+MT,2022,142510,6,5,Gerência de TI
+MT,2022,142515,14,16,Gerência de TI
+MT,2022,142520,13,14,Gerência de TI
+MT,2022,142525,2,1,Gerência de TI
+MT,2022,142530,19,22,Gerência de TI
+MT,2022,142535,7,7,Gerência de TI
+MT,2022,211205,8,1,Estatística e ciência de dados
+MT,2022,211210,2,2,Estatística e ciência de dados
+MT,2022,212205,2,1,Engenharia de computação
+MT,2022,212215,2,4,Engenharia de computação
+MT,2022,212305,9,10,"Administração de TI (banco de dados, redes, segurança)"
+MT,2022,212310,23,39,"Administração de TI (banco de dados, redes, segurança)"
+MT,2022,212315,19,13,"Administração de TI (banco de dados, redes, segurança)"
+MT,2022,212320,9,1,"Administração de TI (banco de dados, redes, segurança)"
+MT,2022,212405,467,409,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2022,212410,195,139,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2022,212415,55,34,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2022,212420,431,340,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2022,212425,3,2,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2022,212430,14,3,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2022,317105,32,32,Programadores
+MT,2022,317110,161,141,Programadores
+MT,2022,317120,4,2,Programadores
+MT,2023,142505,13,19,Gerência de TI
+MT,2023,142510,11,15,Gerência de TI
+MT,2023,142515,18,19,Gerência de TI
+MT,2023,142520,38,40,Gerência de TI
+MT,2023,142525,3,1,Gerência de TI
+MT,2023,142530,18,42,Gerência de TI
+MT,2023,142535,6,4,Gerência de TI
+MT,2023,211205,4,4,Estatística e ciência de dados
+MT,2023,211220,1,0,Estatística e ciência de dados
+MT,2023,212205,0,1,Engenharia de computação
+MT,2023,212215,1,1,Engenharia de computação
+MT,2023,212305,13,13,"Administração de TI (banco de dados, redes, segurança)"
+MT,2023,212310,17,18,"Administração de TI (banco de dados, redes, segurança)"
+MT,2023,212315,30,19,"Administração de TI (banco de dados, redes, segurança)"
+MT,2023,212320,10,2,"Administração de TI (banco de dados, redes, segurança)"
+MT,2023,212405,334,344,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2023,212410,177,149,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2023,212415,58,46,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2023,212420,419,394,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2023,212425,2,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2023,212430,17,10,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2023,317105,19,20,Programadores
+MT,2023,317110,142,135,Programadores
+MT,2023,317120,6,2,Programadores
+MT,2024,142505,18,18,Gerência de TI
+MT,2024,142510,12,12,Gerência de TI
+MT,2024,142515,11,26,Gerência de TI
+MT,2024,142520,25,47,Gerência de TI
+MT,2024,142525,0,1,Gerência de TI
+MT,2024,142530,19,42,Gerência de TI
+MT,2024,142535,9,6,Gerência de TI
+MT,2024,211205,5,6,Estatística e ciência de dados
+MT,2024,211210,1,0,Estatística e ciência de dados
+MT,2024,211220,4,5,Estatística e ciência de dados
+MT,2024,212210,1,1,Engenharia de computação
+MT,2024,212215,3,1,Engenharia de computação
+MT,2024,212305,16,17,"Administração de TI (banco de dados, redes, segurança)"
+MT,2024,212310,17,28,"Administração de TI (banco de dados, redes, segurança)"
+MT,2024,212315,12,30,"Administração de TI (banco de dados, redes, segurança)"
+MT,2024,212320,11,13,"Administração de TI (banco de dados, redes, segurança)"
+MT,2024,212405,364,369,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2024,212410,195,175,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2024,212415,53,56,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2024,212420,402,380,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2024,212425,3,5,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2024,212430,10,20,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2024,317105,28,25,Programadores
+MT,2024,317110,225,190,Programadores
+MT,2024,317120,6,9,Programadores
+MT,2025,142505,18,24,Gerência de TI
+MT,2025,142510,7,17,Gerência de TI
+MT,2025,142515,12,12,Gerência de TI
+MT,2025,142520,24,31,Gerência de TI
+MT,2025,142525,2,5,Gerência de TI
+MT,2025,142530,30,33,Gerência de TI
+MT,2025,142535,7,11,Gerência de TI
+MT,2025,211205,3,3,Estatística e ciência de dados
+MT,2025,211210,0,1,Estatística e ciência de dados
+MT,2025,211220,12,6,Estatística e ciência de dados
+MT,2025,212205,2,0,Engenharia de computação
+MT,2025,212210,0,1,Engenharia de computação
+MT,2025,212215,1,1,Engenharia de computação
+MT,2025,212305,11,14,"Administração de TI (banco de dados, redes, segurança)"
+MT,2025,212310,9,20,"Administração de TI (banco de dados, redes, segurança)"
+MT,2025,212315,24,22,"Administração de TI (banco de dados, redes, segurança)"
+MT,2025,212320,18,14,"Administração de TI (banco de dados, redes, segurança)"
+MT,2025,212405,407,371,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2025,212410,174,198,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2025,212415,50,41,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2025,212420,649,413,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2025,212425,3,4,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2025,212430,12,15,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+MT,2025,317105,19,19,Programadores
+MT,2025,317110,233,189,Programadores
+MT,2025,317120,11,4,Programadores
+PA,2021,142505,24,12,Gerência de TI
+PA,2021,142510,4,3,Gerência de TI
+PA,2021,142515,9,6,Gerência de TI
+PA,2021,142520,27,22,Gerência de TI
+PA,2021,142525,2,1,Gerência de TI
+PA,2021,142530,16,13,Gerência de TI
+PA,2021,142535,15,8,Gerência de TI
+PA,2021,211205,4,3,Estatística e ciência de dados
+PA,2021,211210,1,0,Estatística e ciência de dados
+PA,2021,212205,6,9,Engenharia de computação
+PA,2021,212210,2,0,Engenharia de computação
+PA,2021,212215,1,2,Engenharia de computação
+PA,2021,212305,16,12,"Administração de TI (banco de dados, redes, segurança)"
+PA,2021,212310,73,39,"Administração de TI (banco de dados, redes, segurança)"
+PA,2021,212315,29,17,"Administração de TI (banco de dados, redes, segurança)"
+PA,2021,212320,2,0,"Administração de TI (banco de dados, redes, segurança)"
+PA,2021,212405,292,244,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2021,212410,138,102,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2021,212415,34,18,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2021,212420,229,189,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2021,212425,2,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2021,212430,4,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2021,317105,9,14,Programadores
+PA,2021,317110,179,127,Programadores
+PA,2021,317120,20,18,Programadores
+PA,2022,142505,20,16,Gerência de TI
+PA,2022,142510,5,6,Gerência de TI
+PA,2022,142515,7,12,Gerência de TI
+PA,2022,142520,25,19,Gerência de TI
+PA,2022,142525,1,2,Gerência de TI
+PA,2022,142530,16,16,Gerência de TI
+PA,2022,142535,8,12,Gerência de TI
+PA,2022,211205,22,13,Estatística e ciência de dados
+PA,2022,212205,0,3,Engenharia de computação
+PA,2022,212210,1,1,Engenharia de computação
+PA,2022,212305,13,12,"Administração de TI (banco de dados, redes, segurança)"
+PA,2022,212310,25,35,"Administração de TI (banco de dados, redes, segurança)"
+PA,2022,212315,14,20,"Administração de TI (banco de dados, redes, segurança)"
+PA,2022,212320,6,4,"Administração de TI (banco de dados, redes, segurança)"
+PA,2022,212405,276,251,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2022,212410,128,109,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2022,212415,24,20,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2022,212420,221,200,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2022,212425,1,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2022,212430,8,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2022,317105,12,5,Programadores
+PA,2022,317110,125,107,Programadores
+PA,2022,317120,15,13,Programadores
+PA,2023,142505,20,25,Gerência de TI
+PA,2023,142510,2,7,Gerência de TI
+PA,2023,142515,8,9,Gerência de TI
+PA,2023,142520,31,26,Gerência de TI
+PA,2023,142525,1,4,Gerência de TI
+PA,2023,142530,10,21,Gerência de TI
+PA,2023,142535,12,11,Gerência de TI
+PA,2023,211205,2,6,Estatística e ciência de dados
+PA,2023,211210,1,1,Estatística e ciência de dados
+PA,2023,212205,9,1,Engenharia de computação
+PA,2023,212215,1,1,Engenharia de computação
+PA,2023,212305,20,24,"Administração de TI (banco de dados, redes, segurança)"
+PA,2023,212310,35,29,"Administração de TI (banco de dados, redes, segurança)"
+PA,2023,212315,15,29,"Administração de TI (banco de dados, redes, segurança)"
+PA,2023,212320,8,3,"Administração de TI (banco de dados, redes, segurança)"
+PA,2023,212405,261,246,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2023,212410,154,131,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2023,212415,28,16,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2023,212420,272,220,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2023,212425,0,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2023,212430,5,5,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2023,317105,6,8,Programadores
+PA,2023,317110,108,97,Programadores
+PA,2023,317120,18,17,Programadores
+PA,2024,142505,31,29,Gerência de TI
+PA,2024,142510,5,4,Gerência de TI
+PA,2024,142515,3,7,Gerência de TI
+PA,2024,142520,10,21,Gerência de TI
+PA,2024,142525,0,1,Gerência de TI
+PA,2024,142530,11,12,Gerência de TI
+PA,2024,142535,11,14,Gerência de TI
+PA,2024,211205,4,3,Estatística e ciência de dados
+PA,2024,211220,4,0,Estatística e ciência de dados
+PA,2024,212205,10,3,Engenharia de computação
+PA,2024,212215,2,1,Engenharia de computação
+PA,2024,212305,20,19,"Administração de TI (banco de dados, redes, segurança)"
+PA,2024,212310,27,32,"Administração de TI (banco de dados, redes, segurança)"
+PA,2024,212315,13,17,"Administração de TI (banco de dados, redes, segurança)"
+PA,2024,212320,7,5,"Administração de TI (banco de dados, redes, segurança)"
+PA,2024,212405,275,209,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2024,212410,161,146,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2024,212415,31,26,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2024,212420,230,239,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2024,212425,7,2,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2024,212430,10,5,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2024,317105,3,4,Programadores
+PA,2024,317110,148,121,Programadores
+PA,2024,317120,18,17,Programadores
+PA,2025,142505,18,27,Gerência de TI
+PA,2025,142510,3,14,Gerência de TI
+PA,2025,142515,6,15,Gerência de TI
+PA,2025,142520,17,22,Gerência de TI
+PA,2025,142525,0,2,Gerência de TI
+PA,2025,142530,14,24,Gerência de TI
+PA,2025,142535,13,11,Gerência de TI
+PA,2025,211205,5,1,Estatística e ciência de dados
+PA,2025,211210,1,1,Estatística e ciência de dados
+PA,2025,211220,4,4,Estatística e ciência de dados
+PA,2025,212205,1,1,Engenharia de computação
+PA,2025,212210,2,0,Engenharia de computação
+PA,2025,212215,0,2,Engenharia de computação
+PA,2025,212305,22,23,"Administração de TI (banco de dados, redes, segurança)"
+PA,2025,212310,22,26,"Administração de TI (banco de dados, redes, segurança)"
+PA,2025,212315,13,10,"Administração de TI (banco de dados, redes, segurança)"
+PA,2025,212320,9,9,"Administração de TI (banco de dados, redes, segurança)"
+PA,2025,212405,258,264,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2025,212410,130,149,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2025,212415,22,20,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2025,212420,324,291,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2025,212425,7,3,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2025,212430,12,14,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PA,2025,317105,2,8,Programadores
+PA,2025,317110,175,144,Programadores
+PA,2025,317120,12,12,Programadores
+PB,2021,142505,2,7,Gerência de TI
+PB,2021,142510,8,7,Gerência de TI
+PB,2021,142515,3,8,Gerência de TI
+PB,2021,142520,26,17,Gerência de TI
+PB,2021,142525,1,2,Gerência de TI
+PB,2021,142530,12,10,Gerência de TI
+PB,2021,142535,3,4,Gerência de TI
+PB,2021,211205,1,0,Estatística e ciência de dados
+PB,2021,212205,32,13,Engenharia de computação
+PB,2021,212215,32,8,Engenharia de computação
+PB,2021,212305,15,10,"Administração de TI (banco de dados, redes, segurança)"
+PB,2021,212310,13,13,"Administração de TI (banco de dados, redes, segurança)"
+PB,2021,212315,17,19,"Administração de TI (banco de dados, redes, segurança)"
+PB,2021,212320,8,3,"Administração de TI (banco de dados, redes, segurança)"
+PB,2021,212405,585,426,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2021,212410,74,59,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2021,212415,52,49,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2021,212420,150,115,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2021,212425,1,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2021,212430,2,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2021,317105,11,11,Programadores
+PB,2021,317110,281,231,Programadores
+PB,2021,317120,3,2,Programadores
+PB,2022,142505,4,4,Gerência de TI
+PB,2022,142510,14,7,Gerência de TI
+PB,2022,142515,7,0,Gerência de TI
+PB,2022,142520,17,17,Gerência de TI
+PB,2022,142525,0,1,Gerência de TI
+PB,2022,142530,5,10,Gerência de TI
+PB,2022,142535,5,2,Gerência de TI
+PB,2022,211205,2,2,Estatística e ciência de dados
+PB,2022,212205,5,13,Engenharia de computação
+PB,2022,212210,1,0,Engenharia de computação
+PB,2022,212215,15,16,Engenharia de computação
+PB,2022,212305,9,17,"Administração de TI (banco de dados, redes, segurança)"
+PB,2022,212310,17,18,"Administração de TI (banco de dados, redes, segurança)"
+PB,2022,212315,27,15,"Administração de TI (banco de dados, redes, segurança)"
+PB,2022,212320,5,4,"Administração de TI (banco de dados, redes, segurança)"
+PB,2022,212405,314,324,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2022,212410,52,47,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2022,212415,30,42,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2022,212420,116,103,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2022,212425,1,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2022,212430,24,8,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2022,317105,10,13,Programadores
+PB,2022,317110,147,119,Programadores
+PB,2022,317120,4,1,Programadores
+PB,2023,142505,5,8,Gerência de TI
+PB,2023,142510,7,8,Gerência de TI
+PB,2023,142515,0,8,Gerência de TI
+PB,2023,142520,15,19,Gerência de TI
+PB,2023,142525,1,0,Gerência de TI
+PB,2023,142530,7,9,Gerência de TI
+PB,2023,142535,3,3,Gerência de TI
+PB,2023,212205,4,8,Engenharia de computação
+PB,2023,212215,10,13,Engenharia de computação
+PB,2023,212305,25,6,"Administração de TI (banco de dados, redes, segurança)"
+PB,2023,212310,19,11,"Administração de TI (banco de dados, redes, segurança)"
+PB,2023,212315,43,28,"Administração de TI (banco de dados, redes, segurança)"
+PB,2023,212320,5,3,"Administração de TI (banco de dados, redes, segurança)"
+PB,2023,212405,189,192,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2023,212410,51,57,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2023,212415,15,19,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2023,212420,115,100,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2023,212425,1,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2023,212430,14,10,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2023,317105,12,6,Programadores
+PB,2023,317110,141,97,Programadores
+PB,2023,317120,2,3,Programadores
+PB,2024,142505,2,7,Gerência de TI
+PB,2024,142510,7,21,Gerência de TI
+PB,2024,142515,4,5,Gerência de TI
+PB,2024,142520,18,22,Gerência de TI
+PB,2024,142525,2,0,Gerência de TI
+PB,2024,142530,13,8,Gerência de TI
+PB,2024,142535,5,7,Gerência de TI
+PB,2024,211205,2,1,Estatística e ciência de dados
+PB,2024,211220,1,2,Estatística e ciência de dados
+PB,2024,212205,3,7,Engenharia de computação
+PB,2024,212215,12,7,Engenharia de computação
+PB,2024,212305,26,18,"Administração de TI (banco de dados, redes, segurança)"
+PB,2024,212310,8,13,"Administração de TI (banco de dados, redes, segurança)"
+PB,2024,212315,40,32,"Administração de TI (banco de dados, redes, segurança)"
+PB,2024,212320,4,6,"Administração de TI (banco de dados, redes, segurança)"
+PB,2024,212405,321,248,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2024,212410,83,61,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2024,212415,25,31,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2024,212420,188,126,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2024,212425,1,4,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2024,212430,27,26,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2024,317105,8,6,Programadores
+PB,2024,317110,212,149,Programadores
+PB,2024,317120,0,2,Programadores
+PB,2025,142505,6,4,Gerência de TI
+PB,2025,142510,4,13,Gerência de TI
+PB,2025,142515,3,5,Gerência de TI
+PB,2025,142520,22,28,Gerência de TI
+PB,2025,142530,10,14,Gerência de TI
+PB,2025,142535,3,2,Gerência de TI
+PB,2025,211205,11,1,Estatística e ciência de dados
+PB,2025,211210,0,1,Estatística e ciência de dados
+PB,2025,211220,1,0,Estatística e ciência de dados
+PB,2025,212205,5,13,Engenharia de computação
+PB,2025,212215,4,6,Engenharia de computação
+PB,2025,212305,22,30,"Administração de TI (banco de dados, redes, segurança)"
+PB,2025,212310,19,18,"Administração de TI (banco de dados, redes, segurança)"
+PB,2025,212315,11,32,"Administração de TI (banco de dados, redes, segurança)"
+PB,2025,212320,9,9,"Administração de TI (banco de dados, redes, segurança)"
+PB,2025,212405,242,290,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2025,212410,78,52,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2025,212415,49,20,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2025,212420,218,149,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2025,212425,6,5,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2025,212430,23,36,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PB,2025,317105,4,5,Programadores
+PB,2025,317110,254,173,Programadores
+PB,2025,317120,2,2,Programadores
+PE,2021,142505,44,30,Gerência de TI
+PE,2021,142510,25,30,Gerência de TI
+PE,2021,142515,16,22,Gerência de TI
+PE,2021,142520,131,111,Gerência de TI
+PE,2021,142525,10,6,Gerência de TI
+PE,2021,142530,55,35,Gerência de TI
+PE,2021,142535,18,18,Gerência de TI
+PE,2021,211205,3,8,Estatística e ciência de dados
+PE,2021,211215,0,1,Estatística e ciência de dados
+PE,2021,212205,485,198,Engenharia de computação
+PE,2021,212210,5,14,Engenharia de computação
+PE,2021,212215,142,83,Engenharia de computação
+PE,2021,212305,26,15,"Administração de TI (banco de dados, redes, segurança)"
+PE,2021,212310,38,41,"Administração de TI (banco de dados, redes, segurança)"
+PE,2021,212315,38,67,"Administração de TI (banco de dados, redes, segurança)"
+PE,2021,212320,66,41,"Administração de TI (banco de dados, redes, segurança)"
+PE,2021,212405,1673,1168,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2021,212410,207,161,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2021,212415,71,45,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2021,212420,654,429,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2021,212425,7,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2021,212430,14,7,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2021,317105,39,30,Programadores
+PE,2021,317110,898,838,Programadores
+PE,2021,317120,31,21,Programadores
+PE,2022,142505,28,22,Gerência de TI
+PE,2022,142510,21,24,Gerência de TI
+PE,2022,142515,26,20,Gerência de TI
+PE,2022,142520,82,65,Gerência de TI
+PE,2022,142525,5,5,Gerência de TI
+PE,2022,142530,24,35,Gerência de TI
+PE,2022,142535,17,17,Gerência de TI
+PE,2022,211205,3,7,Estatística e ciência de dados
+PE,2022,211210,1,0,Estatística e ciência de dados
+PE,2022,212205,356,204,Engenharia de computação
+PE,2022,212210,3,6,Engenharia de computação
+PE,2022,212215,133,82,Engenharia de computação
+PE,2022,212305,19,17,"Administração de TI (banco de dados, redes, segurança)"
+PE,2022,212310,21,29,"Administração de TI (banco de dados, redes, segurança)"
+PE,2022,212315,27,37,"Administração de TI (banco de dados, redes, segurança)"
+PE,2022,212320,59,52,"Administração de TI (banco de dados, redes, segurança)"
+PE,2022,212405,1224,1079,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2022,212410,216,163,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2022,212415,41,57,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2022,212420,508,476,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2022,212425,13,9,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2022,212430,43,11,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2022,317105,21,23,Programadores
+PE,2022,317110,641,571,Programadores
+PE,2022,317120,19,44,Programadores
+PE,2023,142505,18,29,Gerência de TI
+PE,2023,142510,16,24,Gerência de TI
+PE,2023,142515,14,15,Gerência de TI
+PE,2023,142520,76,106,Gerência de TI
+PE,2023,142525,3,5,Gerência de TI
+PE,2023,142530,38,44,Gerência de TI
+PE,2023,142535,12,19,Gerência de TI
+PE,2023,211205,3,5,Estatística e ciência de dados
+PE,2023,211210,2,0,Estatística e ciência de dados
+PE,2023,211220,3,1,Estatística e ciência de dados
+PE,2023,212205,146,266,Engenharia de computação
+PE,2023,212210,4,3,Engenharia de computação
+PE,2023,212215,78,83,Engenharia de computação
+PE,2023,212305,20,18,"Administração de TI (banco de dados, redes, segurança)"
+PE,2023,212310,16,19,"Administração de TI (banco de dados, redes, segurança)"
+PE,2023,212315,27,18,"Administração de TI (banco de dados, redes, segurança)"
+PE,2023,212320,55,47,"Administração de TI (banco de dados, redes, segurança)"
+PE,2023,212405,959,990,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2023,212410,174,191,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2023,212415,53,37,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2023,212420,414,407,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2023,212425,8,13,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2023,212430,80,43,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2023,317105,29,23,Programadores
+PE,2023,317110,460,486,Programadores
+PE,2023,317120,33,15,Programadores
+PE,2024,142505,30,38,Gerência de TI
+PE,2024,142510,23,34,Gerência de TI
+PE,2024,142515,14,19,Gerência de TI
+PE,2024,142520,77,86,Gerência de TI
+PE,2024,142525,9,9,Gerência de TI
+PE,2024,142530,38,56,Gerência de TI
+PE,2024,142535,12,16,Gerência de TI
+PE,2024,211205,4,3,Estatística e ciência de dados
+PE,2024,211210,4,1,Estatística e ciência de dados
+PE,2024,211220,26,9,Estatística e ciência de dados
+PE,2024,212205,223,173,Engenharia de computação
+PE,2024,212210,1,4,Engenharia de computação
+PE,2024,212215,99,70,Engenharia de computação
+PE,2024,212305,25,21,"Administração de TI (banco de dados, redes, segurança)"
+PE,2024,212310,44,28,"Administração de TI (banco de dados, redes, segurança)"
+PE,2024,212315,55,32,"Administração de TI (banco de dados, redes, segurança)"
+PE,2024,212320,90,59,"Administração de TI (banco de dados, redes, segurança)"
+PE,2024,212405,1250,1068,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2024,212410,247,192,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2024,212415,48,47,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2024,212420,451,378,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2024,212425,12,13,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2024,212430,27,76,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2024,317105,34,24,Programadores
+PE,2024,317110,540,440,Programadores
+PE,2024,317120,27,26,Programadores
+PE,2025,142505,46,37,Gerência de TI
+PE,2025,142510,37,36,Gerência de TI
+PE,2025,142515,15,24,Gerência de TI
+PE,2025,142520,124,125,Gerência de TI
+PE,2025,142525,5,23,Gerência de TI
+PE,2025,142530,73,78,Gerência de TI
+PE,2025,142535,30,19,Gerência de TI
+PE,2025,211205,6,6,Estatística e ciência de dados
+PE,2025,211210,1,0,Estatística e ciência de dados
+PE,2025,211220,27,20,Estatística e ciência de dados
+PE,2025,212205,195,161,Engenharia de computação
+PE,2025,212210,16,7,Engenharia de computação
+PE,2025,212215,70,74,Engenharia de computação
+PE,2025,212305,22,23,"Administração de TI (banco de dados, redes, segurança)"
+PE,2025,212310,43,27,"Administração de TI (banco de dados, redes, segurança)"
+PE,2025,212315,84,55,"Administração de TI (banco de dados, redes, segurança)"
+PE,2025,212320,93,63,"Administração de TI (banco de dados, redes, segurança)"
+PE,2025,212405,1671,1291,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2025,212410,310,242,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2025,212415,46,44,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2025,212420,630,518,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2025,212425,64,44,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2025,212430,112,126,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PE,2025,317105,52,26,Programadores
+PE,2025,317110,675,546,Programadores
+PE,2025,317120,27,27,Programadores
+PI,2021,142505,3,3,Gerência de TI
+PI,2021,142510,1,2,Gerência de TI
+PI,2021,142515,1,3,Gerência de TI
+PI,2021,142520,4,2,Gerência de TI
+PI,2021,142525,1,1,Gerência de TI
+PI,2021,142530,9,5,Gerência de TI
+PI,2021,142535,3,0,Gerência de TI
+PI,2021,212210,2,0,Engenharia de computação
+PI,2021,212305,1,0,"Administração de TI (banco de dados, redes, segurança)"
+PI,2021,212310,21,3,"Administração de TI (banco de dados, redes, segurança)"
+PI,2021,212315,3,3,"Administração de TI (banco de dados, redes, segurança)"
+PI,2021,212320,2,1,"Administração de TI (banco de dados, redes, segurança)"
+PI,2021,212405,53,69,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PI,2021,212410,59,54,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PI,2021,212415,6,8,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PI,2021,212420,101,74,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PI,2021,317105,10,5,Programadores
+PI,2021,317110,86,96,Programadores
+PI,2021,317120,2,2,Programadores
+PI,2022,142505,1,2,Gerência de TI
+PI,2022,142510,2,0,Gerência de TI
+PI,2022,142515,3,4,Gerência de TI
+PI,2022,142520,3,1,Gerência de TI
+PI,2022,142525,2,0,Gerência de TI
+PI,2022,142530,3,6,Gerência de TI
+PI,2022,142535,1,1,Gerência de TI
+PI,2022,211205,2,4,Estatística e ciência de dados
+PI,2022,212205,1,1,Engenharia de computação
+PI,2022,212305,3,0,"Administração de TI (banco de dados, redes, segurança)"
+PI,2022,212310,44,6,"Administração de TI (banco de dados, redes, segurança)"
+PI,2022,212315,4,7,"Administração de TI (banco de dados, redes, segurança)"
+PI,2022,212320,3,3,"Administração de TI (banco de dados, redes, segurança)"
+PI,2022,212405,44,48,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PI,2022,212410,48,37,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PI,2022,212415,4,4,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PI,2022,212420,104,90,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PI,2022,317105,4,4,Programadores
+PI,2022,317110,149,82,Programadores
+PI,2022,317120,0,1,Programadores
+PI,2023,142505,2,5,Gerência de TI
+PI,2023,142510,3,1,Gerência de TI
+PI,2023,142515,2,5,Gerência de TI
+PI,2023,142520,3,3,Gerência de TI
+PI,2023,142525,1,2,Gerência de TI
+PI,2023,142530,15,12,Gerência de TI
+PI,2023,142535,4,3,Gerência de TI
+PI,2023,211205,3,1,Estatística e ciência de dados
+PI,2023,212305,9,1,"Administração de TI (banco de dados, redes, segurança)"
+PI,2023,212310,77,34,"Administração de TI (banco de dados, redes, segurança)"
+PI,2023,212315,5,6,"Administração de TI (banco de dados, redes, segurança)"
+PI,2023,212320,3,2,"Administração de TI (banco de dados, redes, segurança)"
+PI,2023,212405,62,58,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PI,2023,212410,38,44,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PI,2023,212415,3,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PI,2023,212420,92,84,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PI,2023,212425,5,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PI,2023,212430,2,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PI,2023,317105,5,4,Programadores
+PI,2023,317110,153,153,Programadores
+PI,2023,317120,2,3,Programadores
+PI,2024,142505,5,5,Gerência de TI
+PI,2024,142510,20,9,Gerência de TI
+PI,2024,142515,3,6,Gerência de TI
+PI,2024,142520,9,13,Gerência de TI
+PI,2024,142525,3,2,Gerência de TI
+PI,2024,142530,5,13,Gerência de TI
+PI,2024,142535,2,4,Gerência de TI
+PI,2024,211205,6,3,Estatística e ciência de dados
+PI,2024,212205,1,0,Engenharia de computação
+PI,2024,212215,2,3,Engenharia de computação
+PI,2024,212305,7,7,"Administração de TI (banco de dados, redes, segurança)"
+PI,2024,212310,40,17,"Administração de TI (banco de dados, redes, segurança)"
+PI,2024,212315,0,4,"Administração de TI (banco de dados, redes, segurança)"
+PI,2024,212320,11,6,"Administração de TI (banco de dados, redes, segurança)"
+PI,2024,212405,108,56,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PI,2024,212410,43,49,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PI,2024,212415,1,3,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PI,2024,212420,89,81,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PI,2024,212425,1,5,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PI,2024,212430,1,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PI,2024,317105,4,10,Programadores
+PI,2024,317110,162,105,Programadores
+PI,2024,317120,1,1,Programadores
+PI,2025,142505,1,3,Gerência de TI
+PI,2025,142510,10,11,Gerência de TI
+PI,2025,142515,4,5,Gerência de TI
+PI,2025,142520,3,6,Gerência de TI
+PI,2025,142525,1,0,Gerência de TI
+PI,2025,142530,7,11,Gerência de TI
+PI,2025,142535,1,0,Gerência de TI
+PI,2025,211205,9,9,Estatística e ciência de dados
+PI,2025,211210,1,1,Estatística e ciência de dados
+PI,2025,211220,5,2,Estatística e ciência de dados
+PI,2025,212205,13,7,Engenharia de computação
+PI,2025,212215,0,2,Engenharia de computação
+PI,2025,212305,6,5,"Administração de TI (banco de dados, redes, segurança)"
+PI,2025,212310,45,64,"Administração de TI (banco de dados, redes, segurança)"
+PI,2025,212315,4,7,"Administração de TI (banco de dados, redes, segurança)"
+PI,2025,212320,3,2,"Administração de TI (banco de dados, redes, segurança)"
+PI,2025,212405,62,72,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PI,2025,212410,42,52,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PI,2025,212415,0,3,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PI,2025,212420,106,84,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PI,2025,212425,2,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PI,2025,212430,8,3,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PI,2025,317105,9,6,Programadores
+PI,2025,317110,188,177,Programadores
+PI,2025,317120,10,6,Programadores
+PR,2021,142505,53,43,Gerência de TI
+PR,2021,142510,140,107,Gerência de TI
+PR,2021,142515,87,64,Gerência de TI
+PR,2021,142520,332,231,Gerência de TI
+PR,2021,142525,8,7,Gerência de TI
+PR,2021,142530,97,103,Gerência de TI
+PR,2021,142535,52,37,Gerência de TI
+PR,2021,211205,18,21,Estatística e ciência de dados
+PR,2021,211210,1,1,Estatística e ciência de dados
+PR,2021,211215,14,1,Estatística e ciência de dados
+PR,2021,212205,159,69,Engenharia de computação
+PR,2021,212210,12,5,Engenharia de computação
+PR,2021,212215,121,40,Engenharia de computação
+PR,2021,212305,108,73,"Administração de TI (banco de dados, redes, segurança)"
+PR,2021,212310,216,171,"Administração de TI (banco de dados, redes, segurança)"
+PR,2021,212315,174,161,"Administração de TI (banco de dados, redes, segurança)"
+PR,2021,212320,134,71,"Administração de TI (banco de dados, redes, segurança)"
+PR,2021,212405,5348,4393,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2021,212410,775,566,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2021,212415,267,193,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2021,212420,3134,2293,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2021,212425,17,2,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2021,212430,57,10,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2021,317105,578,428,Programadores
+PR,2021,317110,3455,2864,Programadores
+PR,2021,317120,60,56,Programadores
+PR,2022,142505,52,63,Gerência de TI
+PR,2022,142510,121,122,Gerência de TI
+PR,2022,142515,77,92,Gerência de TI
+PR,2022,142520,278,283,Gerência de TI
+PR,2022,142525,15,15,Gerência de TI
+PR,2022,142530,73,85,Gerência de TI
+PR,2022,142535,55,52,Gerência de TI
+PR,2022,211205,38,29,Estatística e ciência de dados
+PR,2022,211210,2,0,Estatística e ciência de dados
+PR,2022,211215,11,2,Estatística e ciência de dados
+PR,2022,212205,70,114,Engenharia de computação
+PR,2022,212210,6,10,Engenharia de computação
+PR,2022,212215,125,84,Engenharia de computação
+PR,2022,212305,114,98,"Administração de TI (banco de dados, redes, segurança)"
+PR,2022,212310,105,166,"Administração de TI (banco de dados, redes, segurança)"
+PR,2022,212315,124,157,"Administração de TI (banco de dados, redes, segurança)"
+PR,2022,212320,122,90,"Administração de TI (banco de dados, redes, segurança)"
+PR,2022,212405,4566,4142,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2022,212410,811,703,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2022,212415,257,207,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2022,212420,2838,2492,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2022,212425,25,11,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2022,212430,146,52,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2022,317105,710,365,Programadores
+PR,2022,317110,2814,2663,Programadores
+PR,2022,317120,65,51,Programadores
+PR,2023,142505,44,84,Gerência de TI
+PR,2023,142510,126,132,Gerência de TI
+PR,2023,142515,55,94,Gerência de TI
+PR,2023,142520,188,303,Gerência de TI
+PR,2023,142525,12,11,Gerência de TI
+PR,2023,142530,74,132,Gerência de TI
+PR,2023,142535,38,45,Gerência de TI
+PR,2023,211205,26,29,Estatística e ciência de dados
+PR,2023,211210,4,2,Estatística e ciência de dados
+PR,2023,211215,7,2,Estatística e ciência de dados
+PR,2023,211220,6,3,Estatística e ciência de dados
+PR,2023,212205,32,37,Engenharia de computação
+PR,2023,212210,3,8,Engenharia de computação
+PR,2023,212215,80,106,Engenharia de computação
+PR,2023,212305,75,100,"Administração de TI (banco de dados, redes, segurança)"
+PR,2023,212310,194,116,"Administração de TI (banco de dados, redes, segurança)"
+PR,2023,212315,99,128,"Administração de TI (banco de dados, redes, segurança)"
+PR,2023,212320,103,86,"Administração de TI (banco de dados, redes, segurança)"
+PR,2023,212405,3416,3362,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2023,212410,848,817,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2023,212415,193,214,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2023,212420,2335,2029,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2023,212425,19,21,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2023,212430,139,123,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2023,317105,253,283,Programadores
+PR,2023,317110,2086,1995,Programadores
+PR,2023,317120,29,28,Programadores
+PR,2024,142505,54,75,Gerência de TI
+PR,2024,142510,150,198,Gerência de TI
+PR,2024,142515,56,83,Gerência de TI
+PR,2024,142520,286,276,Gerência de TI
+PR,2024,142525,11,14,Gerência de TI
+PR,2024,142530,97,138,Gerência de TI
+PR,2024,142535,67,53,Gerência de TI
+PR,2024,211205,34,25,Estatística e ciência de dados
+PR,2024,211210,6,9,Estatística e ciência de dados
+PR,2024,211215,0,2,Estatística e ciência de dados
+PR,2024,211220,38,16,Estatística e ciência de dados
+PR,2024,212205,74,51,Engenharia de computação
+PR,2024,212210,5,8,Engenharia de computação
+PR,2024,212215,87,73,Engenharia de computação
+PR,2024,212305,70,88,"Administração de TI (banco de dados, redes, segurança)"
+PR,2024,212310,111,105,"Administração de TI (banco de dados, redes, segurança)"
+PR,2024,212315,86,108,"Administração de TI (banco de dados, redes, segurança)"
+PR,2024,212320,142,124,"Administração de TI (banco de dados, redes, segurança)"
+PR,2024,212405,3835,3488,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2024,212410,896,873,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2024,212415,178,183,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2024,212420,2334,2157,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2024,212425,34,35,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2024,212430,168,134,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2024,317105,230,193,Programadores
+PR,2024,317110,2287,2257,Programadores
+PR,2024,317120,43,36,Programadores
+PR,2025,142505,59,74,Gerência de TI
+PR,2025,142510,126,235,Gerência de TI
+PR,2025,142515,56,98,Gerência de TI
+PR,2025,142520,239,319,Gerência de TI
+PR,2025,142525,19,16,Gerência de TI
+PR,2025,142530,94,144,Gerência de TI
+PR,2025,142535,76,58,Gerência de TI
+PR,2025,211205,39,32,Estatística e ciência de dados
+PR,2025,211210,9,5,Estatística e ciência de dados
+PR,2025,211220,65,40,Estatística e ciência de dados
+PR,2025,212205,55,39,Engenharia de computação
+PR,2025,212210,11,6,Engenharia de computação
+PR,2025,212215,110,87,Engenharia de computação
+PR,2025,212305,78,79,"Administração de TI (banco de dados, redes, segurança)"
+PR,2025,212310,129,147,"Administração de TI (banco de dados, redes, segurança)"
+PR,2025,212315,96,112,"Administração de TI (banco de dados, redes, segurança)"
+PR,2025,212320,157,164,"Administração de TI (banco de dados, redes, segurança)"
+PR,2025,212405,3832,4050,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2025,212410,819,841,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2025,212415,233,200,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2025,212420,2555,2162,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2025,212425,37,53,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2025,212430,208,155,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+PR,2025,317105,208,212,Programadores
+PR,2025,317110,2365,2279,Programadores
+PR,2025,317120,28,39,Programadores
+RJ,2021,142505,81,93,Gerência de TI
+RJ,2021,142510,164,136,Gerência de TI
+RJ,2021,142515,103,99,Gerência de TI
+RJ,2021,142520,482,380,Gerência de TI
+RJ,2021,142525,27,18,Gerência de TI
+RJ,2021,142530,94,81,Gerência de TI
+RJ,2021,142535,89,61,Gerência de TI
+RJ,2021,211205,55,35,Estatística e ciência de dados
+RJ,2021,211210,4,5,Estatística e ciência de dados
+RJ,2021,212205,144,89,Engenharia de computação
+RJ,2021,212210,13,11,Engenharia de computação
+RJ,2021,212215,186,64,Engenharia de computação
+RJ,2021,212305,180,156,"Administração de TI (banco de dados, redes, segurança)"
+RJ,2021,212310,178,166,"Administração de TI (banco de dados, redes, segurança)"
+RJ,2021,212315,255,198,"Administração de TI (banco de dados, redes, segurança)"
+RJ,2021,212320,363,151,"Administração de TI (banco de dados, redes, segurança)"
+RJ,2021,212405,7560,5936,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2021,212410,901,872,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2021,212415,225,212,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2021,212420,1857,1865,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2021,212425,9,4,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2021,212430,43,7,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2021,317105,138,110,Programadores
+RJ,2021,317110,2415,1918,Programadores
+RJ,2021,317120,54,54,Programadores
+RJ,2022,142505,112,104,Gerência de TI
+RJ,2022,142510,116,131,Gerência de TI
+RJ,2022,142515,71,90,Gerência de TI
+RJ,2022,142520,418,391,Gerência de TI
+RJ,2022,142525,19,17,Gerência de TI
+RJ,2022,142530,64,83,Gerência de TI
+RJ,2022,142535,89,66,Gerência de TI
+RJ,2022,211205,89,45,Estatística e ciência de dados
+RJ,2022,211210,7,5,Estatística e ciência de dados
+RJ,2022,212205,133,122,Engenharia de computação
+RJ,2022,212210,13,12,Engenharia de computação
+RJ,2022,212215,152,107,Engenharia de computação
+RJ,2022,212305,223,213,"Administração de TI (banco de dados, redes, segurança)"
+RJ,2022,212310,177,172,"Administração de TI (banco de dados, redes, segurança)"
+RJ,2022,212315,245,203,"Administração de TI (banco de dados, redes, segurança)"
+RJ,2022,212320,319,212,"Administração de TI (banco de dados, redes, segurança)"
+RJ,2022,212405,6037,5377,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2022,212410,1039,959,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2022,212415,248,177,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2022,212420,1915,1782,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2022,212425,57,10,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2022,212430,113,61,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2022,317105,148,109,Programadores
+RJ,2022,317110,2232,1732,Programadores
+RJ,2022,317120,49,45,Programadores
+RJ,2023,142505,85,109,Gerência de TI
+RJ,2023,142510,114,174,Gerência de TI
+RJ,2023,142515,63,118,Gerência de TI
+RJ,2023,142520,337,404,Gerência de TI
+RJ,2023,142525,33,25,Gerência de TI
+RJ,2023,142530,73,98,Gerência de TI
+RJ,2023,142535,73,97,Gerência de TI
+RJ,2023,211205,80,37,Estatística e ciência de dados
+RJ,2023,211210,4,3,Estatística e ciência de dados
+RJ,2023,211215,1,0,Estatística e ciência de dados
+RJ,2023,211220,32,6,Estatística e ciência de dados
+RJ,2023,212205,105,104,Engenharia de computação
+RJ,2023,212210,7,8,Engenharia de computação
+RJ,2023,212215,123,120,Engenharia de computação
+RJ,2023,212305,149,135,"Administração de TI (banco de dados, redes, segurança)"
+RJ,2023,212310,108,105,"Administração de TI (banco de dados, redes, segurança)"
+RJ,2023,212315,152,202,"Administração de TI (banco de dados, redes, segurança)"
+RJ,2023,212320,261,204,"Administração de TI (banco de dados, redes, segurança)"
+RJ,2023,212405,4310,4458,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2023,212410,1244,948,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2023,212415,202,175,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2023,212420,1966,1676,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2023,212425,109,68,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2023,212430,114,78,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2023,317105,101,90,Programadores
+RJ,2023,317110,1429,1484,Programadores
+RJ,2023,317120,41,36,Programadores
+RJ,2024,142505,102,148,Gerência de TI
+RJ,2024,142510,124,168,Gerência de TI
+RJ,2024,142515,61,127,Gerência de TI
+RJ,2024,142520,329,421,Gerência de TI
+RJ,2024,142525,13,27,Gerência de TI
+RJ,2024,142530,65,81,Gerência de TI
+RJ,2024,142535,60,91,Gerência de TI
+RJ,2024,211205,102,38,Estatística e ciência de dados
+RJ,2024,211210,6,2,Estatística e ciência de dados
+RJ,2024,211215,1,1,Estatística e ciência de dados
+RJ,2024,211220,92,48,Estatística e ciência de dados
+RJ,2024,212205,83,82,Engenharia de computação
+RJ,2024,212210,13,5,Engenharia de computação
+RJ,2024,212215,121,112,Engenharia de computação
+RJ,2024,212305,173,139,"Administração de TI (banco de dados, redes, segurança)"
+RJ,2024,212310,108,113,"Administração de TI (banco de dados, redes, segurança)"
+RJ,2024,212315,94,105,"Administração de TI (banco de dados, redes, segurança)"
+RJ,2024,212320,246,197,"Administração de TI (banco de dados, redes, segurança)"
+RJ,2024,212405,4237,3928,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2024,212410,1206,1087,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2024,212415,267,190,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2024,212420,1457,1509,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2024,212425,185,127,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2024,212430,122,104,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2024,317105,139,100,Programadores
+RJ,2024,317110,1358,1327,Programadores
+RJ,2024,317120,30,36,Programadores
+RJ,2025,142505,99,134,Gerência de TI
+RJ,2025,142510,93,206,Gerência de TI
+RJ,2025,142515,63,111,Gerência de TI
+RJ,2025,142520,294,387,Gerência de TI
+RJ,2025,142525,22,44,Gerência de TI
+RJ,2025,142530,85,103,Gerência de TI
+RJ,2025,142535,64,96,Gerência de TI
+RJ,2025,211205,50,59,Estatística e ciência de dados
+RJ,2025,211210,2,5,Estatística e ciência de dados
+RJ,2025,211215,0,1,Estatística e ciência de dados
+RJ,2025,211220,103,67,Estatística e ciência de dados
+RJ,2025,212205,129,94,Engenharia de computação
+RJ,2025,212210,2,5,Engenharia de computação
+RJ,2025,212215,128,112,Engenharia de computação
+RJ,2025,212305,128,154,"Administração de TI (banco de dados, redes, segurança)"
+RJ,2025,212310,111,107,"Administração de TI (banco de dados, redes, segurança)"
+RJ,2025,212315,102,120,"Administração de TI (banco de dados, redes, segurança)"
+RJ,2025,212320,259,233,"Administração de TI (banco de dados, redes, segurança)"
+RJ,2025,212405,4356,4184,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2025,212410,1169,1366,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2025,212415,284,251,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2025,212420,1467,1659,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2025,212425,118,82,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2025,212430,197,170,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RJ,2025,317105,190,120,Programadores
+RJ,2025,317110,1560,1389,Programadores
+RJ,2025,317120,32,30,Programadores
+RN,2021,142505,4,5,Gerência de TI
+RN,2021,142510,22,22,Gerência de TI
+RN,2021,142515,3,4,Gerência de TI
+RN,2021,142520,8,12,Gerência de TI
+RN,2021,142530,4,5,Gerência de TI
+RN,2021,211205,1,2,Estatística e ciência de dados
+RN,2021,211210,2,1,Estatística e ciência de dados
+RN,2021,212205,1,0,Engenharia de computação
+RN,2021,212215,1,7,Engenharia de computação
+RN,2021,212305,6,3,"Administração de TI (banco de dados, redes, segurança)"
+RN,2021,212310,5,13,"Administração de TI (banco de dados, redes, segurança)"
+RN,2021,212315,13,10,"Administração de TI (banco de dados, redes, segurança)"
+RN,2021,212320,2,2,"Administração de TI (banco de dados, redes, segurança)"
+RN,2021,212405,182,164,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RN,2021,212410,51,30,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RN,2021,212415,8,10,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RN,2021,212420,119,97,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RN,2021,317105,10,20,Programadores
+RN,2021,317110,276,258,Programadores
+RN,2021,317120,11,10,Programadores
+RN,2022,142505,4,4,Gerência de TI
+RN,2022,142510,24,22,Gerência de TI
+RN,2022,142515,1,4,Gerência de TI
+RN,2022,142520,11,17,Gerência de TI
+RN,2022,142525,1,1,Gerência de TI
+RN,2022,142530,12,12,Gerência de TI
+RN,2022,142535,2,1,Gerência de TI
+RN,2022,211205,3,2,Estatística e ciência de dados
+RN,2022,212205,1,1,Engenharia de computação
+RN,2022,212215,2,2,Engenharia de computação
+RN,2022,212305,5,3,"Administração de TI (banco de dados, redes, segurança)"
+RN,2022,212310,4,12,"Administração de TI (banco de dados, redes, segurança)"
+RN,2022,212315,2,6,"Administração de TI (banco de dados, redes, segurança)"
+RN,2022,212320,1,0,"Administração de TI (banco de dados, redes, segurança)"
+RN,2022,212405,189,141,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RN,2022,212410,63,53,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RN,2022,212415,1,8,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RN,2022,212420,148,112,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RN,2022,212425,0,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RN,2022,317105,24,14,Programadores
+RN,2022,317110,251,242,Programadores
+RN,2022,317120,7,15,Programadores
+RN,2023,142505,1,1,Gerência de TI
+RN,2023,142510,4,24,Gerência de TI
+RN,2023,142515,3,2,Gerência de TI
+RN,2023,142520,8,8,Gerência de TI
+RN,2023,142530,6,15,Gerência de TI
+RN,2023,142535,0,1,Gerência de TI
+RN,2023,211205,1,0,Estatística e ciência de dados
+RN,2023,211220,1,0,Estatística e ciência de dados
+RN,2023,212205,0,1,Engenharia de computação
+RN,2023,212210,0,1,Engenharia de computação
+RN,2023,212215,2,4,Engenharia de computação
+RN,2023,212305,4,4,"Administração de TI (banco de dados, redes, segurança)"
+RN,2023,212310,5,7,"Administração de TI (banco de dados, redes, segurança)"
+RN,2023,212315,10,5,"Administração de TI (banco de dados, redes, segurança)"
+RN,2023,212320,5,4,"Administração de TI (banco de dados, redes, segurança)"
+RN,2023,212405,149,129,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RN,2023,212410,46,55,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RN,2023,212415,8,7,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RN,2023,212420,84,101,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RN,2023,212425,2,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RN,2023,212430,1,2,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RN,2023,317105,15,16,Programadores
+RN,2023,317110,181,180,Programadores
+RN,2023,317120,4,3,Programadores
+RN,2024,142505,4,3,Gerência de TI
+RN,2024,142510,3,6,Gerência de TI
+RN,2024,142515,1,9,Gerência de TI
+RN,2024,142520,7,11,Gerência de TI
+RN,2024,142525,1,0,Gerência de TI
+RN,2024,142530,4,16,Gerência de TI
+RN,2024,142535,2,2,Gerência de TI
+RN,2024,211205,3,5,Estatística e ciência de dados
+RN,2024,211210,1,0,Estatística e ciência de dados
+RN,2024,211220,7,3,Estatística e ciência de dados
+RN,2024,212205,2,1,Engenharia de computação
+RN,2024,212215,1,2,Engenharia de computação
+RN,2024,212305,9,6,"Administração de TI (banco de dados, redes, segurança)"
+RN,2024,212310,9,7,"Administração de TI (banco de dados, redes, segurança)"
+RN,2024,212315,5,8,"Administração de TI (banco de dados, redes, segurança)"
+RN,2024,212320,4,2,"Administração de TI (banco de dados, redes, segurança)"
+RN,2024,212405,200,151,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RN,2024,212410,66,60,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RN,2024,212415,11,14,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RN,2024,212420,140,93,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RN,2024,212425,1,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RN,2024,212430,4,3,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RN,2024,317105,13,19,Programadores
+RN,2024,317110,172,180,Programadores
+RN,2024,317120,10,5,Programadores
+RN,2025,142505,6,4,Gerência de TI
+RN,2025,142510,2,6,Gerência de TI
+RN,2025,142515,2,9,Gerência de TI
+RN,2025,142520,11,15,Gerência de TI
+RN,2025,142525,0,1,Gerência de TI
+RN,2025,142530,11,10,Gerência de TI
+RN,2025,142535,4,2,Gerência de TI
+RN,2025,211205,7,3,Estatística e ciência de dados
+RN,2025,211220,6,7,Estatística e ciência de dados
+RN,2025,212205,1,1,Engenharia de computação
+RN,2025,212210,1,0,Engenharia de computação
+RN,2025,212215,2,6,Engenharia de computação
+RN,2025,212305,6,12,"Administração de TI (banco de dados, redes, segurança)"
+RN,2025,212310,8,11,"Administração de TI (banco de dados, redes, segurança)"
+RN,2025,212315,6,8,"Administração de TI (banco de dados, redes, segurança)"
+RN,2025,212320,6,9,"Administração de TI (banco de dados, redes, segurança)"
+RN,2025,212405,178,200,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RN,2025,212410,79,81,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RN,2025,212415,11,10,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RN,2025,212420,149,141,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RN,2025,212425,2,3,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RN,2025,212430,6,9,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RN,2025,317105,16,17,Programadores
+RN,2025,317110,237,197,Programadores
+RN,2025,317120,10,19,Programadores
+RO,2021,142505,5,3,Gerência de TI
+RO,2021,142510,5,6,Gerência de TI
+RO,2021,142515,0,4,Gerência de TI
+RO,2021,142520,3,2,Gerência de TI
+RO,2021,142530,10,6,Gerência de TI
+RO,2021,142535,1,2,Gerência de TI
+RO,2021,212205,0,1,Engenharia de computação
+RO,2021,212210,1,0,Engenharia de computação
+RO,2021,212305,2,3,"Administração de TI (banco de dados, redes, segurança)"
+RO,2021,212310,2,2,"Administração de TI (banco de dados, redes, segurança)"
+RO,2021,212315,6,4,"Administração de TI (banco de dados, redes, segurança)"
+RO,2021,212320,2,0,"Administração de TI (banco de dados, redes, segurança)"
+RO,2021,212405,35,39,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RO,2021,212410,37,23,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RO,2021,212415,0,2,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RO,2021,212420,149,113,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RO,2021,317105,19,11,Programadores
+RO,2021,317110,47,52,Programadores
+RO,2021,317120,1,4,Programadores
+RO,2022,142505,8,8,Gerência de TI
+RO,2022,142510,1,6,Gerência de TI
+RO,2022,142515,2,5,Gerência de TI
+RO,2022,142520,4,2,Gerência de TI
+RO,2022,142530,3,9,Gerência de TI
+RO,2022,142535,3,3,Gerência de TI
+RO,2022,212205,0,2,Engenharia de computação
+RO,2022,212210,1,2,Engenharia de computação
+RO,2022,212215,5,0,Engenharia de computação
+RO,2022,212305,1,2,"Administração de TI (banco de dados, redes, segurança)"
+RO,2022,212310,3,3,"Administração de TI (banco de dados, redes, segurança)"
+RO,2022,212315,3,6,"Administração de TI (banco de dados, redes, segurança)"
+RO,2022,212320,6,1,"Administração de TI (banco de dados, redes, segurança)"
+RO,2022,212405,44,38,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RO,2022,212410,50,34,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RO,2022,212415,4,2,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RO,2022,212420,136,140,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RO,2022,212425,1,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RO,2022,317105,13,15,Programadores
+RO,2022,317110,45,37,Programadores
+RO,2022,317120,0,1,Programadores
+RO,2023,142505,6,8,Gerência de TI
+RO,2023,142510,2,4,Gerência de TI
+RO,2023,142515,2,4,Gerência de TI
+RO,2023,142520,4,9,Gerência de TI
+RO,2023,142530,12,4,Gerência de TI
+RO,2023,142535,1,1,Gerência de TI
+RO,2023,211205,0,1,Estatística e ciência de dados
+RO,2023,212215,2,1,Engenharia de computação
+RO,2023,212305,2,0,"Administração de TI (banco de dados, redes, segurança)"
+RO,2023,212310,4,8,"Administração de TI (banco de dados, redes, segurança)"
+RO,2023,212315,1,3,"Administração de TI (banco de dados, redes, segurança)"
+RO,2023,212320,10,3,"Administração de TI (banco de dados, redes, segurança)"
+RO,2023,212405,32,23,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RO,2023,212410,39,35,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RO,2023,212415,9,7,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RO,2023,212420,150,130,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RO,2023,317105,2,7,Programadores
+RO,2023,317110,58,44,Programadores
+RO,2023,317120,0,1,Programadores
+RO,2024,142505,4,10,Gerência de TI
+RO,2024,142510,2,3,Gerência de TI
+RO,2024,142515,2,4,Gerência de TI
+RO,2024,142520,5,7,Gerência de TI
+RO,2024,142525,0,1,Gerência de TI
+RO,2024,142530,9,15,Gerência de TI
+RO,2024,142535,1,2,Gerência de TI
+RO,2024,212210,1,0,Engenharia de computação
+RO,2024,212215,0,1,Engenharia de computação
+RO,2024,212305,5,5,"Administração de TI (banco de dados, redes, segurança)"
+RO,2024,212310,3,3,"Administração de TI (banco de dados, redes, segurança)"
+RO,2024,212315,6,2,"Administração de TI (banco de dados, redes, segurança)"
+RO,2024,212320,10,3,"Administração de TI (banco de dados, redes, segurança)"
+RO,2024,212405,35,46,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RO,2024,212410,44,35,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RO,2024,212415,11,6,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RO,2024,212420,148,118,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RO,2024,212430,2,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RO,2024,317105,15,10,Programadores
+RO,2024,317110,66,60,Programadores
+RO,2025,142505,6,8,Gerência de TI
+RO,2025,142510,3,1,Gerência de TI
+RO,2025,142515,2,1,Gerência de TI
+RO,2025,142520,7,4,Gerência de TI
+RO,2025,142525,0,1,Gerência de TI
+RO,2025,142530,8,17,Gerência de TI
+RO,2025,142535,1,1,Gerência de TI
+RO,2025,211205,1,0,Estatística e ciência de dados
+RO,2025,211220,1,1,Estatística e ciência de dados
+RO,2025,212210,1,2,Engenharia de computação
+RO,2025,212215,1,1,Engenharia de computação
+RO,2025,212305,11,8,"Administração de TI (banco de dados, redes, segurança)"
+RO,2025,212310,2,3,"Administração de TI (banco de dados, redes, segurança)"
+RO,2025,212315,2,3,"Administração de TI (banco de dados, redes, segurança)"
+RO,2025,212320,14,6,"Administração de TI (banco de dados, redes, segurança)"
+RO,2025,212405,45,33,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RO,2025,212410,42,43,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RO,2025,212415,7,12,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RO,2025,212420,128,107,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RO,2025,212425,1,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RO,2025,212430,4,4,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RO,2025,317105,9,17,Programadores
+RO,2025,317110,89,74,Programadores
+RR,2021,142520,4,1,Gerência de TI
+RR,2021,142530,2,0,Gerência de TI
+RR,2021,212305,2,1,"Administração de TI (banco de dados, redes, segurança)"
+RR,2021,212310,0,2,"Administração de TI (banco de dados, redes, segurança)"
+RR,2021,212315,7,1,"Administração de TI (banco de dados, redes, segurança)"
+RR,2021,212320,1,1,"Administração de TI (banco de dados, redes, segurança)"
+RR,2021,212405,19,19,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RR,2021,212410,5,8,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RR,2021,212415,1,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RR,2021,212420,3,5,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RR,2021,317105,4,1,Programadores
+RR,2021,317110,8,8,Programadores
+RR,2022,142505,2,3,Gerência de TI
+RR,2022,142510,1,1,Gerência de TI
+RR,2022,142515,0,1,Gerência de TI
+RR,2022,142520,0,1,Gerência de TI
+RR,2022,142530,0,2,Gerência de TI
+RR,2022,142535,1,0,Gerência de TI
+RR,2022,211205,4,2,Estatística e ciência de dados
+RR,2022,212305,1,1,"Administração de TI (banco de dados, redes, segurança)"
+RR,2022,212310,4,2,"Administração de TI (banco de dados, redes, segurança)"
+RR,2022,212315,0,5,"Administração de TI (banco de dados, redes, segurança)"
+RR,2022,212405,21,17,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RR,2022,212410,3,3,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RR,2022,212420,9,12,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RR,2022,212430,0,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RR,2022,317105,0,1,Programadores
+RR,2022,317110,13,4,Programadores
+RR,2023,142505,1,1,Gerência de TI
+RR,2023,142510,0,1,Gerência de TI
+RR,2023,142515,0,3,Gerência de TI
+RR,2023,142520,0,1,Gerência de TI
+RR,2023,142530,1,0,Gerência de TI
+RR,2023,142535,0,1,Gerência de TI
+RR,2023,211205,2,5,Estatística e ciência de dados
+RR,2023,212305,2,1,"Administração de TI (banco de dados, redes, segurança)"
+RR,2023,212310,2,4,"Administração de TI (banco de dados, redes, segurança)"
+RR,2023,212315,1,2,"Administração de TI (banco de dados, redes, segurança)"
+RR,2023,212405,24,14,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RR,2023,212410,2,6,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RR,2023,212415,2,2,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RR,2023,212420,16,9,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RR,2023,212425,1,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RR,2023,317105,1,1,Programadores
+RR,2023,317110,9,14,Programadores
+RR,2023,317120,0,2,Programadores
+RR,2024,142505,0,2,Gerência de TI
+RR,2024,211205,2,1,Estatística e ciência de dados
+RR,2024,211220,1,1,Estatística e ciência de dados
+RR,2024,212305,0,1,"Administração de TI (banco de dados, redes, segurança)"
+RR,2024,212310,1,0,"Administração de TI (banco de dados, redes, segurança)"
+RR,2024,212315,1,0,"Administração de TI (banco de dados, redes, segurança)"
+RR,2024,212320,0,1,"Administração de TI (banco de dados, redes, segurança)"
+RR,2024,212405,35,36,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RR,2024,212410,5,8,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RR,2024,212420,15,17,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RR,2024,212425,1,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RR,2024,317105,1,2,Programadores
+RR,2024,317110,6,6,Programadores
+RR,2025,142505,0,3,Gerência de TI
+RR,2025,142510,0,1,Gerência de TI
+RR,2025,142515,1,0,Gerência de TI
+RR,2025,142520,3,1,Gerência de TI
+RR,2025,142530,3,2,Gerência de TI
+RR,2025,211205,3,1,Estatística e ciência de dados
+RR,2025,212205,1,0,Engenharia de computação
+RR,2025,212305,0,1,"Administração de TI (banco de dados, redes, segurança)"
+RR,2025,212310,0,1,"Administração de TI (banco de dados, redes, segurança)"
+RR,2025,212315,1,0,"Administração de TI (banco de dados, redes, segurança)"
+RR,2025,212405,44,35,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RR,2025,212410,5,4,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RR,2025,212420,18,18,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RR,2025,317105,1,1,Programadores
+RR,2025,317110,9,8,Programadores
+RS,2021,142505,39,42,Gerência de TI
+RS,2021,142510,103,77,Gerência de TI
+RS,2021,142515,50,43,Gerência de TI
+RS,2021,142520,360,232,Gerência de TI
+RS,2021,142525,17,9,Gerência de TI
+RS,2021,142530,98,93,Gerência de TI
+RS,2021,142535,41,32,Gerência de TI
+RS,2021,211205,31,21,Estatística e ciência de dados
+RS,2021,211210,6,3,Estatística e ciência de dados
+RS,2021,211215,1,1,Estatística e ciência de dados
+RS,2021,212205,65,33,Engenharia de computação
+RS,2021,212210,8,6,Engenharia de computação
+RS,2021,212215,358,172,Engenharia de computação
+RS,2021,212305,110,61,"Administração de TI (banco de dados, redes, segurança)"
+RS,2021,212310,72,76,"Administração de TI (banco de dados, redes, segurança)"
+RS,2021,212315,220,129,"Administração de TI (banco de dados, redes, segurança)"
+RS,2021,212320,135,53,"Administração de TI (banco de dados, redes, segurança)"
+RS,2021,212405,3734,2660,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2021,212410,733,473,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2021,212415,268,164,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2021,212420,2450,1671,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2021,212425,21,6,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2021,212430,116,33,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2021,317105,317,254,Programadores
+RS,2021,317110,4956,3605,Programadores
+RS,2021,317120,60,48,Programadores
+RS,2022,142505,39,45,Gerência de TI
+RS,2022,142510,98,98,Gerência de TI
+RS,2022,142515,55,47,Gerência de TI
+RS,2022,142520,324,245,Gerência de TI
+RS,2022,142525,5,10,Gerência de TI
+RS,2022,142530,112,114,Gerência de TI
+RS,2022,142535,43,38,Gerência de TI
+RS,2022,211205,50,18,Estatística e ciência de dados
+RS,2022,211210,3,2,Estatística e ciência de dados
+RS,2022,212205,93,56,Engenharia de computação
+RS,2022,212210,15,5,Engenharia de computação
+RS,2022,212215,196,176,Engenharia de computação
+RS,2022,212305,109,87,"Administração de TI (banco de dados, redes, segurança)"
+RS,2022,212310,68,88,"Administração de TI (banco de dados, redes, segurança)"
+RS,2022,212315,213,130,"Administração de TI (banco de dados, redes, segurança)"
+RS,2022,212320,184,87,"Administração de TI (banco de dados, redes, segurança)"
+RS,2022,212405,3566,2427,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2022,212410,701,502,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2022,212415,251,159,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2022,212420,2217,1735,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2022,212425,37,20,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2022,212430,232,64,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2022,317105,311,246,Programadores
+RS,2022,317110,3991,3321,Programadores
+RS,2022,317120,57,51,Programadores
+RS,2023,142505,41,61,Gerência de TI
+RS,2023,142510,59,77,Gerência de TI
+RS,2023,142515,34,63,Gerência de TI
+RS,2023,142520,206,240,Gerência de TI
+RS,2023,142525,1,9,Gerência de TI
+RS,2023,142530,79,123,Gerência de TI
+RS,2023,142535,31,57,Gerência de TI
+RS,2023,211205,62,46,Estatística e ciência de dados
+RS,2023,211210,5,0,Estatística e ciência de dados
+RS,2023,211215,1,0,Estatística e ciência de dados
+RS,2023,211220,7,0,Estatística e ciência de dados
+RS,2023,212205,61,59,Engenharia de computação
+RS,2023,212210,8,6,Engenharia de computação
+RS,2023,212215,73,107,Engenharia de computação
+RS,2023,212305,88,79,"Administração de TI (banco de dados, redes, segurança)"
+RS,2023,212310,54,46,"Administração de TI (banco de dados, redes, segurança)"
+RS,2023,212315,150,143,"Administração de TI (banco de dados, redes, segurança)"
+RS,2023,212320,162,127,"Administração de TI (banco de dados, redes, segurança)"
+RS,2023,212405,2777,2104,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2023,212410,643,525,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2023,212415,148,160,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2023,212420,1910,1573,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2023,212425,24,28,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2023,212430,244,185,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2023,317105,169,199,Programadores
+RS,2023,317110,2648,2607,Programadores
+RS,2023,317120,44,52,Programadores
+RS,2024,142505,46,65,Gerência de TI
+RS,2024,142510,95,118,Gerência de TI
+RS,2024,142515,42,69,Gerência de TI
+RS,2024,142520,281,317,Gerência de TI
+RS,2024,142525,6,12,Gerência de TI
+RS,2024,142530,105,150,Gerência de TI
+RS,2024,142535,37,56,Gerência de TI
+RS,2024,211205,65,53,Estatística e ciência de dados
+RS,2024,211210,4,8,Estatística e ciência de dados
+RS,2024,211215,4,1,Estatística e ciência de dados
+RS,2024,211220,27,10,Estatística e ciência de dados
+RS,2024,212205,90,85,Engenharia de computação
+RS,2024,212210,4,5,Engenharia de computação
+RS,2024,212215,113,85,Engenharia de computação
+RS,2024,212305,92,72,"Administração de TI (banco de dados, redes, segurança)"
+RS,2024,212310,49,69,"Administração de TI (banco de dados, redes, segurança)"
+RS,2024,212315,127,129,"Administração de TI (banco de dados, redes, segurança)"
+RS,2024,212320,214,115,"Administração de TI (banco de dados, redes, segurança)"
+RS,2024,212405,3075,2404,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2024,212410,712,580,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2024,212415,266,157,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2024,212420,1870,1566,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2024,212425,52,41,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2024,212430,244,220,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2024,317105,149,198,Programadores
+RS,2024,317110,3920,2785,Programadores
+RS,2024,317120,55,58,Programadores
+RS,2025,142505,50,80,Gerência de TI
+RS,2025,142510,110,125,Gerência de TI
+RS,2025,142515,37,67,Gerência de TI
+RS,2025,142520,267,345,Gerência de TI
+RS,2025,142525,14,13,Gerência de TI
+RS,2025,142530,123,162,Gerência de TI
+RS,2025,142535,38,75,Gerência de TI
+RS,2025,211205,112,74,Estatística e ciência de dados
+RS,2025,211210,4,4,Estatística e ciência de dados
+RS,2025,211215,6,4,Estatística e ciência de dados
+RS,2025,211220,37,34,Estatística e ciência de dados
+RS,2025,212205,87,84,Engenharia de computação
+RS,2025,212210,6,9,Engenharia de computação
+RS,2025,212215,145,139,Engenharia de computação
+RS,2025,212305,124,104,"Administração de TI (banco de dados, redes, segurança)"
+RS,2025,212310,60,78,"Administração de TI (banco de dados, redes, segurança)"
+RS,2025,212315,123,155,"Administração de TI (banco de dados, redes, segurança)"
+RS,2025,212320,236,192,"Administração de TI (banco de dados, redes, segurança)"
+RS,2025,212405,3342,2924,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2025,212410,696,661,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2025,212415,189,213,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2025,212420,2026,1811,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2025,212425,57,66,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2025,212430,382,273,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+RS,2025,317105,188,193,Programadores
+RS,2025,317110,3616,3827,Programadores
+RS,2025,317120,58,82,Programadores
+SC,2021,142505,48,50,Gerência de TI
+SC,2021,142510,102,107,Gerência de TI
+SC,2021,142515,42,45,Gerência de TI
+SC,2021,142520,326,194,Gerência de TI
+SC,2021,142525,11,4,Gerência de TI
+SC,2021,142530,97,90,Gerência de TI
+SC,2021,142535,41,31,Gerência de TI
+SC,2021,211205,26,14,Estatística e ciência de dados
+SC,2021,211210,2,1,Estatística e ciência de dados
+SC,2021,212205,100,58,Engenharia de computação
+SC,2021,212210,7,4,Engenharia de computação
+SC,2021,212215,97,48,Engenharia de computação
+SC,2021,212305,105,72,"Administração de TI (banco de dados, redes, segurança)"
+SC,2021,212310,48,46,"Administração de TI (banco de dados, redes, segurança)"
+SC,2021,212315,147,126,"Administração de TI (banco de dados, redes, segurança)"
+SC,2021,212320,111,31,"Administração de TI (banco de dados, redes, segurança)"
+SC,2021,212405,3395,2712,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2021,212410,738,559,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2021,212415,181,150,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2021,212420,2726,2037,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2021,212425,23,6,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2021,212430,59,9,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2021,317105,262,161,Programadores
+SC,2021,317110,4524,3632,Programadores
+SC,2021,317120,146,85,Programadores
+SC,2022,142505,69,53,Gerência de TI
+SC,2022,142510,86,75,Gerência de TI
+SC,2022,142515,50,45,Gerência de TI
+SC,2022,142520,314,244,Gerência de TI
+SC,2022,142525,8,10,Gerência de TI
+SC,2022,142530,87,76,Gerência de TI
+SC,2022,142535,74,58,Gerência de TI
+SC,2022,211205,16,15,Estatística e ciência de dados
+SC,2022,211210,1,2,Estatística e ciência de dados
+SC,2022,211215,1,1,Estatística e ciência de dados
+SC,2022,212205,105,58,Engenharia de computação
+SC,2022,212210,8,9,Engenharia de computação
+SC,2022,212215,90,60,Engenharia de computação
+SC,2022,212305,90,77,"Administração de TI (banco de dados, redes, segurança)"
+SC,2022,212310,44,48,"Administração de TI (banco de dados, redes, segurança)"
+SC,2022,212315,105,105,"Administração de TI (banco de dados, redes, segurança)"
+SC,2022,212320,107,92,"Administração de TI (banco de dados, redes, segurança)"
+SC,2022,212405,2776,2319,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2022,212410,600,507,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2022,212415,176,143,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2022,212420,2684,2013,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2022,212425,65,31,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2022,212430,172,52,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2022,317105,248,188,Programadores
+SC,2022,317110,3807,3064,Programadores
+SC,2022,317120,154,117,Programadores
+SC,2023,142505,38,58,Gerência de TI
+SC,2023,142510,62,95,Gerência de TI
+SC,2023,142515,51,50,Gerência de TI
+SC,2023,142520,201,247,Gerência de TI
+SC,2023,142525,2,7,Gerência de TI
+SC,2023,142530,73,118,Gerência de TI
+SC,2023,142535,115,61,Gerência de TI
+SC,2023,211205,20,13,Estatística e ciência de dados
+SC,2023,211210,2,1,Estatística e ciência de dados
+SC,2023,211215,0,1,Estatística e ciência de dados
+SC,2023,211220,4,1,Estatística e ciência de dados
+SC,2023,212205,52,48,Engenharia de computação
+SC,2023,212210,11,7,Engenharia de computação
+SC,2023,212215,68,54,Engenharia de computação
+SC,2023,212305,68,63,"Administração de TI (banco de dados, redes, segurança)"
+SC,2023,212310,31,34,"Administração de TI (banco de dados, redes, segurança)"
+SC,2023,212315,112,87,"Administração de TI (banco de dados, redes, segurança)"
+SC,2023,212320,99,83,"Administração de TI (banco de dados, redes, segurança)"
+SC,2023,212405,1939,1972,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2023,212410,632,527,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2023,212415,129,147,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2023,212420,2377,1958,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2023,212425,56,52,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2023,212430,198,143,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2023,317105,168,175,Programadores
+SC,2023,317110,2599,2412,Programadores
+SC,2023,317120,84,115,Programadores
+SC,2024,142505,40,51,Gerência de TI
+SC,2024,142510,79,145,Gerência de TI
+SC,2024,142515,41,69,Gerência de TI
+SC,2024,142520,208,264,Gerência de TI
+SC,2024,142525,7,7,Gerência de TI
+SC,2024,142530,97,145,Gerência de TI
+SC,2024,142535,60,77,Gerência de TI
+SC,2024,211205,43,28,Estatística e ciência de dados
+SC,2024,211220,47,13,Estatística e ciência de dados
+SC,2024,212205,83,96,Engenharia de computação
+SC,2024,212210,8,10,Engenharia de computação
+SC,2024,212215,55,70,Engenharia de computação
+SC,2024,212305,92,80,"Administração de TI (banco de dados, redes, segurança)"
+SC,2024,212310,52,45,"Administração de TI (banco de dados, redes, segurança)"
+SC,2024,212315,91,92,"Administração de TI (banco de dados, redes, segurança)"
+SC,2024,212320,226,138,"Administração de TI (banco de dados, redes, segurança)"
+SC,2024,212405,3209,2393,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2024,212410,665,605,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2024,212415,204,150,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2024,212420,2751,2484,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2024,212425,61,79,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2024,212430,259,209,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2024,317105,139,164,Programadores
+SC,2024,317110,2931,2606,Programadores
+SC,2024,317120,84,87,Programadores
+SC,2025,142505,42,63,Gerência de TI
+SC,2025,142510,111,170,Gerência de TI
+SC,2025,142515,48,63,Gerência de TI
+SC,2025,142520,282,309,Gerência de TI
+SC,2025,142525,8,10,Gerência de TI
+SC,2025,142530,70,153,Gerência de TI
+SC,2025,142535,70,81,Gerência de TI
+SC,2025,211205,58,42,Estatística e ciência de dados
+SC,2025,211210,3,1,Estatística e ciência de dados
+SC,2025,211215,1,0,Estatística e ciência de dados
+SC,2025,211220,37,20,Estatística e ciência de dados
+SC,2025,212205,116,77,Engenharia de computação
+SC,2025,212210,13,8,Engenharia de computação
+SC,2025,212215,71,76,Engenharia de computação
+SC,2025,212305,99,107,"Administração de TI (banco de dados, redes, segurança)"
+SC,2025,212310,55,55,"Administração de TI (banco de dados, redes, segurança)"
+SC,2025,212315,127,87,"Administração de TI (banco de dados, redes, segurança)"
+SC,2025,212320,244,175,"Administração de TI (banco de dados, redes, segurança)"
+SC,2025,212405,3529,2727,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2025,212410,603,701,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2025,212415,247,203,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2025,212420,2654,2307,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2025,212425,64,82,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2025,212430,301,249,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SC,2025,317105,214,124,Programadores
+SC,2025,317110,3298,2947,Programadores
+SC,2025,317120,70,73,Programadores
+SE,2021,142505,5,7,Gerência de TI
+SE,2021,142510,6,4,Gerência de TI
+SE,2021,142515,3,1,Gerência de TI
+SE,2021,142520,15,9,Gerência de TI
+SE,2021,142530,10,10,Gerência de TI
+SE,2021,142535,0,1,Gerência de TI
+SE,2021,211205,2,3,Estatística e ciência de dados
+SE,2021,212210,0,3,Engenharia de computação
+SE,2021,212215,3,3,Engenharia de computação
+SE,2021,212305,3,1,"Administração de TI (banco de dados, redes, segurança)"
+SE,2021,212310,14,14,"Administração de TI (banco de dados, redes, segurança)"
+SE,2021,212315,27,24,"Administração de TI (banco de dados, redes, segurança)"
+SE,2021,212320,4,2,"Administração de TI (banco de dados, redes, segurança)"
+SE,2021,212405,247,195,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2021,212410,39,30,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2021,212415,6,2,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2021,212420,147,88,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2021,212425,1,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2021,212430,0,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2021,317105,14,13,Programadores
+SE,2021,317110,166,191,Programadores
+SE,2021,317120,2,5,Programadores
+SE,2022,142505,5,1,Gerência de TI
+SE,2022,142510,4,6,Gerência de TI
+SE,2022,142515,1,4,Gerência de TI
+SE,2022,142520,20,14,Gerência de TI
+SE,2022,142525,0,1,Gerência de TI
+SE,2022,142530,8,7,Gerência de TI
+SE,2022,142535,4,3,Gerência de TI
+SE,2022,211205,0,1,Estatística e ciência de dados
+SE,2022,212205,1,1,Engenharia de computação
+SE,2022,212305,6,2,"Administração de TI (banco de dados, redes, segurança)"
+SE,2022,212310,9,11,"Administração de TI (banco de dados, redes, segurança)"
+SE,2022,212315,22,14,"Administração de TI (banco de dados, redes, segurança)"
+SE,2022,212320,3,6,"Administração de TI (banco de dados, redes, segurança)"
+SE,2022,212405,180,162,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2022,212410,25,34,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2022,212415,5,10,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2022,212420,119,110,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2022,212425,4,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2022,212430,8,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2022,317105,11,8,Programadores
+SE,2022,317110,196,122,Programadores
+SE,2022,317120,1,2,Programadores
+SE,2023,142505,2,6,Gerência de TI
+SE,2023,142510,2,8,Gerência de TI
+SE,2023,142515,1,4,Gerência de TI
+SE,2023,142520,14,14,Gerência de TI
+SE,2023,142530,5,9,Gerência de TI
+SE,2023,142535,4,7,Gerência de TI
+SE,2023,211210,1,0,Estatística e ciência de dados
+SE,2023,212205,0,1,Engenharia de computação
+SE,2023,212215,6,1,Engenharia de computação
+SE,2023,212305,14,5,"Administração de TI (banco de dados, redes, segurança)"
+SE,2023,212310,8,9,"Administração de TI (banco de dados, redes, segurança)"
+SE,2023,212315,8,20,"Administração de TI (banco de dados, redes, segurança)"
+SE,2023,212320,7,1,"Administração de TI (banco de dados, redes, segurança)"
+SE,2023,212405,173,98,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2023,212410,30,34,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2023,212415,10,3,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2023,212420,146,96,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2023,212425,4,3,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2023,212430,6,7,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2023,317105,5,7,Programadores
+SE,2023,317110,150,124,Programadores
+SE,2023,317120,6,2,Programadores
+SE,2024,142505,3,9,Gerência de TI
+SE,2024,142510,5,3,Gerência de TI
+SE,2024,142515,3,1,Gerência de TI
+SE,2024,142520,6,15,Gerência de TI
+SE,2024,142525,1,0,Gerência de TI
+SE,2024,142530,14,10,Gerência de TI
+SE,2024,142535,3,3,Gerência de TI
+SE,2024,211205,2,1,Estatística e ciência de dados
+SE,2024,212210,0,1,Engenharia de computação
+SE,2024,212215,5,3,Engenharia de computação
+SE,2024,212305,35,13,"Administração de TI (banco de dados, redes, segurança)"
+SE,2024,212310,10,5,"Administração de TI (banco de dados, redes, segurança)"
+SE,2024,212315,12,8,"Administração de TI (banco de dados, redes, segurança)"
+SE,2024,212320,2,2,"Administração de TI (banco de dados, redes, segurança)"
+SE,2024,212405,157,150,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2024,212410,36,27,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2024,212415,8,5,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2024,212420,194,108,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2024,212425,1,3,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2024,212430,15,8,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2024,317105,5,10,Programadores
+SE,2024,317110,236,121,Programadores
+SE,2024,317120,7,1,Programadores
+SE,2025,142505,7,7,Gerência de TI
+SE,2025,142510,4,4,Gerência de TI
+SE,2025,142515,5,4,Gerência de TI
+SE,2025,142520,16,21,Gerência de TI
+SE,2025,142530,9,18,Gerência de TI
+SE,2025,142535,2,1,Gerência de TI
+SE,2025,211205,4,4,Estatística e ciência de dados
+SE,2025,211210,0,1,Estatística e ciência de dados
+SE,2025,211220,1,0,Estatística e ciência de dados
+SE,2025,212205,4,0,Engenharia de computação
+SE,2025,212215,10,12,Engenharia de computação
+SE,2025,212305,9,29,"Administração de TI (banco de dados, redes, segurança)"
+SE,2025,212310,10,8,"Administração de TI (banco de dados, redes, segurança)"
+SE,2025,212315,6,15,"Administração de TI (banco de dados, redes, segurança)"
+SE,2025,212320,1,1,"Administração de TI (banco de dados, redes, segurança)"
+SE,2025,212405,163,170,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2025,212410,45,42,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2025,212415,5,7,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2025,212420,126,141,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2025,212425,2,2,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2025,212430,18,10,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SE,2025,317105,40,8,Programadores
+SE,2025,317110,245,215,Programadores
+SE,2025,317120,1,0,Programadores
+SP,2021,142505,679,508,Gerência de TI
+SP,2021,142510,2411,1324,Gerência de TI
+SP,2021,142515,752,622,Gerência de TI
+SP,2021,142520,4841,3029,Gerência de TI
+SP,2021,142525,260,169,Gerência de TI
+SP,2021,142530,846,691,Gerência de TI
+SP,2021,142535,508,405,Gerência de TI
+SP,2021,211205,653,357,Estatística e ciência de dados
+SP,2021,211210,62,24,Estatística e ciência de dados
+SP,2021,211215,12,6,Estatística e ciência de dados
+SP,2021,212205,3089,1289,Engenharia de computação
+SP,2021,212210,177,256,Engenharia de computação
+SP,2021,212215,2532,960,Engenharia de computação
+SP,2021,212305,1976,1154,"Administração de TI (banco de dados, redes, segurança)"
+SP,2021,212310,1047,1073,"Administração de TI (banco de dados, redes, segurança)"
+SP,2021,212315,2063,1407,"Administração de TI (banco de dados, redes, segurança)"
+SP,2021,212320,2528,1328,"Administração de TI (banco de dados, redes, segurança)"
+SP,2021,212405,60582,37955,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2021,212410,7996,5865,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2021,212415,1941,1367,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2021,212420,20514,16830,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2021,212425,233,66,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2021,212430,349,88,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2021,317105,1205,992,Programadores
+SP,2021,317110,18951,13340,Programadores
+SP,2021,317120,505,415,Programadores
+SP,2022,142505,665,625,Gerência de TI
+SP,2022,142510,2564,1602,Gerência de TI
+SP,2022,142515,738,694,Gerência de TI
+SP,2022,142520,4565,3426,Gerência de TI
+SP,2022,142525,308,191,Gerência de TI
+SP,2022,142530,783,709,Gerência de TI
+SP,2022,142535,725,453,Gerência de TI
+SP,2022,211205,634,422,Estatística e ciência de dados
+SP,2022,211210,74,55,Estatística e ciência de dados
+SP,2022,211215,27,4,Estatística e ciência de dados
+SP,2022,212205,2936,1838,Engenharia de computação
+SP,2022,212210,292,197,Engenharia de computação
+SP,2022,212215,2848,1902,Engenharia de computação
+SP,2022,212305,2090,1344,"Administração de TI (banco de dados, redes, segurança)"
+SP,2022,212310,944,996,"Administração de TI (banco de dados, redes, segurança)"
+SP,2022,212315,1791,1392,"Administração de TI (banco de dados, redes, segurança)"
+SP,2022,212320,2851,1827,"Administração de TI (banco de dados, redes, segurança)"
+SP,2022,212405,52711,38692,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2022,212410,7453,6032,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2022,212415,1377,1375,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2022,212420,19593,16732,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2022,212425,766,253,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2022,212430,1320,403,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2022,317105,1172,1010,Programadores
+SP,2022,317110,16407,12940,Programadores
+SP,2022,317120,384,373,Programadores
+SP,2023,142505,562,672,Gerência de TI
+SP,2023,142510,1332,2077,Gerência de TI
+SP,2023,142515,479,693,Gerência de TI
+SP,2023,142520,3116,4079,Gerência de TI
+SP,2023,142525,236,305,Gerência de TI
+SP,2023,142530,571,806,Gerência de TI
+SP,2023,142535,557,744,Gerência de TI
+SP,2023,211205,404,388,Estatística e ciência de dados
+SP,2023,211210,63,50,Estatística e ciência de dados
+SP,2023,211215,5,8,Estatística e ciência de dados
+SP,2023,211220,96,31,Estatística e ciência de dados
+SP,2023,212205,1403,1708,Engenharia de computação
+SP,2023,212210,172,96,Engenharia de computação
+SP,2023,212215,2010,1770,Engenharia de computação
+SP,2023,212305,1578,1425,"Administração de TI (banco de dados, redes, segurança)"
+SP,2023,212310,661,691,"Administração de TI (banco de dados, redes, segurança)"
+SP,2023,212315,1224,1615,"Administração de TI (banco de dados, redes, segurança)"
+SP,2023,212320,2100,1844,"Administração de TI (banco de dados, redes, segurança)"
+SP,2023,212405,34092,33011,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2023,212410,6071,5696,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2023,212415,1095,1149,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2023,212420,16411,14732,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2023,212425,687,581,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2023,212430,1252,1338,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2023,317105,714,748,Programadores
+SP,2023,317110,10663,10111,Programadores
+SP,2023,317120,454,312,Programadores
+SP,2024,142505,686,731,Gerência de TI
+SP,2024,142510,1705,2208,Gerência de TI
+SP,2024,142515,589,747,Gerência de TI
+SP,2024,142520,3322,4212,Gerência de TI
+SP,2024,142525,230,261,Gerência de TI
+SP,2024,142530,615,913,Gerência de TI
+SP,2024,142535,540,907,Gerência de TI
+SP,2024,211205,462,421,Estatística e ciência de dados
+SP,2024,211210,76,64,Estatística e ciência de dados
+SP,2024,211215,4,4,Estatística e ciência de dados
+SP,2024,211220,397,237,Estatística e ciência de dados
+SP,2024,212205,1937,1443,Engenharia de computação
+SP,2024,212210,141,138,Engenharia de computação
+SP,2024,212215,2389,2045,Engenharia de computação
+SP,2024,212305,1882,1549,"Administração de TI (banco de dados, redes, segurança)"
+SP,2024,212310,583,712,"Administração de TI (banco de dados, redes, segurança)"
+SP,2024,212315,1105,1078,"Administração de TI (banco de dados, redes, segurança)"
+SP,2024,212320,2373,1991,"Administração de TI (banco de dados, redes, segurança)"
+SP,2024,212405,37695,33880,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2024,212410,6206,6069,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2024,212415,1130,1088,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2024,212420,15331,14429,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2024,212425,982,815,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2024,212430,1673,1522,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2024,317105,740,680,Programadores
+SP,2024,317110,11525,10307,Programadores
+SP,2024,317120,337,298,Programadores
+SP,2025,142505,752,867,Gerência de TI
+SP,2025,142510,1754,2416,Gerência de TI
+SP,2025,142515,589,900,Gerência de TI
+SP,2025,142520,3703,4464,Gerência de TI
+SP,2025,142525,263,339,Gerência de TI
+SP,2025,142530,630,953,Gerência de TI
+SP,2025,142535,593,691,Gerência de TI
+SP,2025,211205,464,445,Estatística e ciência de dados
+SP,2025,211210,63,68,Estatística e ciência de dados
+SP,2025,211215,17,8,Estatística e ciência de dados
+SP,2025,211220,688,474,Estatística e ciência de dados
+SP,2025,212205,2590,1703,Engenharia de computação
+SP,2025,212210,115,121,Engenharia de computação
+SP,2025,212215,2578,2181,Engenharia de computação
+SP,2025,212305,1946,1921,"Administração de TI (banco de dados, redes, segurança)"
+SP,2025,212310,561,691,"Administração de TI (banco de dados, redes, segurança)"
+SP,2025,212315,1230,1259,"Administração de TI (banco de dados, redes, segurança)"
+SP,2025,212320,2401,2332,"Administração de TI (banco de dados, redes, segurança)"
+SP,2025,212405,40714,36541,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2025,212410,7119,6559,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2025,212415,1337,1205,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2025,212420,16406,15630,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2025,212425,1076,1078,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2025,212430,1791,1937,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+SP,2025,317105,739,748,Programadores
+SP,2025,317110,12310,11245,Programadores
+SP,2025,317120,357,284,Programadores
+TO,2021,142505,0,1,Gerência de TI
+TO,2021,142515,1,1,Gerência de TI
+TO,2021,142520,9,6,Gerência de TI
+TO,2021,142530,4,11,Gerência de TI
+TO,2021,142535,3,6,Gerência de TI
+TO,2021,212215,0,1,Engenharia de computação
+TO,2021,212305,0,2,"Administração de TI (banco de dados, redes, segurança)"
+TO,2021,212310,1,3,"Administração de TI (banco de dados, redes, segurança)"
+TO,2021,212315,5,8,"Administração de TI (banco de dados, redes, segurança)"
+TO,2021,212405,39,41,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+TO,2021,212410,45,45,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+TO,2021,212415,7,12,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+TO,2021,212420,118,101,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+TO,2021,317105,11,7,Programadores
+TO,2021,317110,69,66,Programadores
+TO,2021,317120,2,1,Programadores
+TO,2022,142505,2,3,Gerência de TI
+TO,2022,142510,3,1,Gerência de TI
+TO,2022,142515,0,1,Gerência de TI
+TO,2022,142520,5,4,Gerência de TI
+TO,2022,142525,1,0,Gerência de TI
+TO,2022,142530,1,4,Gerência de TI
+TO,2022,142535,1,2,Gerência de TI
+TO,2022,212205,1,1,Engenharia de computação
+TO,2022,212305,0,1,"Administração de TI (banco de dados, redes, segurança)"
+TO,2022,212310,1,4,"Administração de TI (banco de dados, redes, segurança)"
+TO,2022,212315,6,6,"Administração de TI (banco de dados, redes, segurança)"
+TO,2022,212405,45,30,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+TO,2022,212410,50,41,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+TO,2022,212415,5,6,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+TO,2022,212420,92,91,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+TO,2022,212430,9,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+TO,2022,317105,11,13,Programadores
+TO,2022,317110,45,38,Programadores
+TO,2022,317120,1,1,Programadores
+TO,2023,142505,3,2,Gerência de TI
+TO,2023,142510,6,6,Gerência de TI
+TO,2023,142515,0,3,Gerência de TI
+TO,2023,142520,3,1,Gerência de TI
+TO,2023,142530,4,13,Gerência de TI
+TO,2023,142535,5,2,Gerência de TI
+TO,2023,212310,1,0,"Administração de TI (banco de dados, redes, segurança)"
+TO,2023,212315,5,2,"Administração de TI (banco de dados, redes, segurança)"
+TO,2023,212405,25,28,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+TO,2023,212410,73,48,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+TO,2023,212415,9,4,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+TO,2023,212420,107,97,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+TO,2023,212430,28,23,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+TO,2023,317105,16,11,Programadores
+TO,2023,317110,61,50,Programadores
+TO,2024,142505,4,7,Gerência de TI
+TO,2024,142510,4,3,Gerência de TI
+TO,2024,142515,2,1,Gerência de TI
+TO,2024,142520,1,4,Gerência de TI
+TO,2024,142525,0,1,Gerência de TI
+TO,2024,142530,3,10,Gerência de TI
+TO,2024,142535,0,2,Gerência de TI
+TO,2024,212305,2,3,"Administração de TI (banco de dados, redes, segurança)"
+TO,2024,212310,9,8,"Administração de TI (banco de dados, redes, segurança)"
+TO,2024,212315,7,8,"Administração de TI (banco de dados, redes, segurança)"
+TO,2024,212320,2,2,"Administração de TI (banco de dados, redes, segurança)"
+TO,2024,212405,36,34,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+TO,2024,212410,80,57,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+TO,2024,212415,10,14,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+TO,2024,212420,98,114,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+TO,2024,212425,1,0,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+TO,2024,212430,14,14,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+TO,2024,317105,7,9,Programadores
+TO,2024,317110,44,53,Programadores
+TO,2024,317120,18,17,Programadores
+TO,2025,142505,4,1,Gerência de TI
+TO,2025,142510,3,5,Gerência de TI
+TO,2025,142515,0,1,Gerência de TI
+TO,2025,142520,2,5,Gerência de TI
+TO,2025,142530,7,5,Gerência de TI
+TO,2025,142535,1,1,Gerência de TI
+TO,2025,211220,2,0,Estatística e ciência de dados
+TO,2025,212305,1,0,"Administração de TI (banco de dados, redes, segurança)"
+TO,2025,212310,2,4,"Administração de TI (banco de dados, redes, segurança)"
+TO,2025,212315,15,9,"Administração de TI (banco de dados, redes, segurança)"
+TO,2025,212320,1,3,"Administração de TI (banco de dados, redes, segurança)"
+TO,2025,212405,51,50,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+TO,2025,212410,85,77,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+TO,2025,212415,11,9,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+TO,2025,212420,138,128,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+TO,2025,212425,0,1,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+TO,2025,212430,13,9,"Analistas de TI (sistemas, testes, arquitetura, suporte)"
+TO,2025,317105,9,6,Programadores
+TO,2025,317110,75,44,Programadores
+TO,2025,317120,40,9,Programadores

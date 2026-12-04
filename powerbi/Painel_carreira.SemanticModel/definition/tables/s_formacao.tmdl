@@ -1,0 +1,153 @@
+table s_formacao
+	lineageTag: ebd89bc7-b2b8-441d-a62d-6db9e9f318c4
+
+	measure 'Júnior de dados (State of Data)' = AVERAGE('s_formacao'[salario_junior_sod])
+		formatString: #,##0
+		lineageTag: 311a292a-a6e0-4876-8c36-8fb185f4204a
+
+	measure 'Dev até 2 anos (Stack Overflow)' = AVERAGE('s_formacao'[salario_dev_so])
+		formatString: #,##0
+		lineageTag: 5a857570-ff65-466f-b391-53adc87bfb01
+
+	measure 'Admitido até 29 anos (CAGED)' = AVERAGE('s_formacao'[salario_admissao_jovens_caged])
+		formatString: #,##0
+		lineageTag: 866cddd4-40ec-4122-9393-486d58ddcc01
+
+	measure 'S Júnior com graduação' = CALCULATE(AVERAGE('s_formacao'[salario_junior_sod]), 's_formacao'[escolaridade] = "Graduação")
+		formatString: #,##0
+		lineageTag: 463f9a51-a432-4da9-8ae7-d55e68fae7a3
+
+	measure 'S Estudantes nas contratações' = CALCULATE(AVERAGE('s_formacao'[pct_admissoes_jovens_caged]), 's_formacao'[escolaridade] = "Estudante de graduação")
+		formatString: 0%
+		lineageTag: 34a3b825-a2d3-4bab-88c8-930c7c7ac17d
+
+	column escolaridade
+		dataType: string
+		lineageTag: 1417f0c0-9731-46b9-a812-149253f57ed2
+		summarizeBy: none
+		sourceColumn: escolaridade
+		sortByColumn: ordem
+
+		annotation SummarizationSetBy = User
+
+	column n_junior_sod
+		dataType: int64
+		formatString: 0
+		lineageTag: abe7f92f-e467-47ca-842b-35fdca4edc78
+		summarizeBy: none
+		sourceColumn: n_junior_sod
+
+		annotation SummarizationSetBy = User
+
+	column salario_junior_sod
+		dataType: double
+		lineageTag: e5c8fec1-cc7d-4663-b4c2-35f11e119377
+		summarizeBy: none
+		sourceColumn: salario_junior_sod
+
+		annotation SummarizationSetBy = User
+
+	column n_dev_so
+		dataType: int64
+		formatString: 0
+		lineageTag: 64d0e6c1-b3f0-4748-97c8-e26b462d0ce9
+		summarizeBy: none
+		sourceColumn: n_dev_so
+
+		annotation SummarizationSetBy = User
+
+	column salario_dev_so
+		dataType: double
+		lineageTag: a0e9f30c-e535-4df5-a91b-630155a4117d
+		summarizeBy: none
+		sourceColumn: salario_dev_so
+
+		annotation SummarizationSetBy = User
+
+	column admissoes_jovens_caged
+		dataType: int64
+		formatString: 0
+		lineageTag: 4a3049c8-d304-43f7-a597-76aa407d15af
+		summarizeBy: none
+		sourceColumn: admissoes_jovens_caged
+
+		annotation SummarizationSetBy = User
+
+	column salario_admissao_jovens_caged
+		dataType: double
+		lineageTag: 206ba171-595a-45cc-9c7c-2defebf6bef8
+		summarizeBy: none
+		sourceColumn: salario_admissao_jovens_caged
+
+		annotation SummarizationSetBy = User
+
+	column amostra_confiavel
+		dataType: string
+		lineageTag: 4ecab362-0775-4eba-a05d-9556dad8bd8b
+		summarizeBy: none
+		sourceColumn: amostra_confiavel
+
+		annotation SummarizationSetBy = User
+
+	column premio_dados_vs_dev
+		dataType: double
+		lineageTag: 5c89a702-42a7-40ed-b951-3318e10c42b9
+		summarizeBy: none
+		sourceColumn: premio_dados_vs_dev
+
+		annotation SummarizationSetBy = User
+
+	column pct_admissoes_jovens_caged
+		dataType: double
+		lineageTag: c48b891f-b39f-49fb-98c5-a2d3d94008d6
+		summarizeBy: none
+		sourceColumn: pct_admissoes_jovens_caged
+
+		annotation SummarizationSetBy = User
+
+	column junior_sod_vs_graduacao
+		dataType: double
+		lineageTag: 81439084-44f0-420d-b94b-b4f2462b056a
+		summarizeBy: none
+		sourceColumn: junior_sod_vs_graduacao
+
+		annotation SummarizationSetBy = User
+
+	column dev_so_vs_graduacao
+		dataType: double
+		lineageTag: ce54057b-c1d9-4b11-82c6-77f5ead712d0
+		summarizeBy: none
+		sourceColumn: dev_so_vs_graduacao
+
+		annotation SummarizationSetBy = User
+
+	column caged_vs_graduacao
+		dataType: double
+		lineageTag: 892dc05c-45bd-4e18-8c0b-72106efa908a
+		summarizeBy: none
+		sourceColumn: caged_vs_graduacao
+
+		annotation SummarizationSetBy = User
+
+	column ordem
+		dataType: int64
+		formatString: 0
+		lineageTag: dd736f58-6470-4719-821a-3d1592ebd2ff
+		summarizeBy: none
+		sourceColumn: ordem
+
+		annotation SummarizationSetBy = User
+
+	partition s_formacao = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaPainel & "s_formacao.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    Vazios = Table.ReplaceValue(Cabecalho, "", null, Replacer.ReplaceValue, Table.ColumnNames(Cabecalho)),
+				    Tipos = Table.TransformColumnTypes(Vazios, {{"escolaridade", type text}, {"n_junior_sod", Int64.Type}, {"salario_junior_sod", type number}, {"n_dev_so", Int64.Type}, {"salario_dev_so", type number}, {"admissoes_jovens_caged", Int64.Type}, {"salario_admissao_jovens_caged", type number}, {"amostra_confiavel", type text}, {"premio_dados_vs_dev", type number}, {"pct_admissoes_jovens_caged", type number}, {"junior_sod_vs_graduacao", type number}, {"dev_so_vs_graduacao", type number}, {"caged_vs_graduacao", type number}, {"ordem", Int64.Type}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

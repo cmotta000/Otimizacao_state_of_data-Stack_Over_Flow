@@ -221,7 +221,8 @@ __marimo__/
 
 # ---- Projeto State of Data x Stack Overflow ----
 .DS_Store
-.claude/settings.local.json
+.claude/
+.claude-plugin/
 data/_golden/
 data/scratch/
 # venv local
@@ -233,6 +234,8 @@ data/raw/stack_overflow/**/*.zip
 data/raw/stack_overflow/*.csv
 data/raw/stack_overflow/*.zip
 
-# Base limpa intermediária: gerada pela ETL 10 do Regex.ipynb e lida pelo Enriquecimento.ipynb (não versionar)
-data/clean/state_of_data_trends/state_of_data_trends_limpo.csv
-data/clean/state_of_data_trends/schema_limpo.json
+# Base limpa intermediária: gerada pela ETL 10 do Transform.ipynb e lida pelo Enriquecimento.ipynb (não versionar)
+data/clean/state_of_data/state_of_data_limpo.csv
+
+# Novo CAGED: bruto mensal (~50 MB .7z / ~400 MB .txt) é apagado depois de agregado
+data/raw/caged/_tmp/

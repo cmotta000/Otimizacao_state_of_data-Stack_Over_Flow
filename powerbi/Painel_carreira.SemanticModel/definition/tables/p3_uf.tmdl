@@ -1,0 +1,142 @@
+table p3_uf
+	lineageTag: 437d6689-443a-4dd7-b54e-5fa9a5ab861d
+
+	measure 'Crescimento das admissões' = AVERAGE('p3_uf'[crescimento_admissoes_2021_2025])
+		formatString: +0%;-0%;0%
+		lineageTag: df65a226-e73e-4a68-a319-88dbc3057942
+
+	measure 'Índice de oportunidade' = AVERAGE('p3_uf'[indice_oportunidade])
+		formatString: 0.00
+		lineageTag: c3518c01-20c4-4bf4-9239-9f429ca7d6b4
+
+	measure 'Índice 2025' = AVERAGE('p3_uf'[indice_oportunidade_2025])
+		formatString: 0.00
+		lineageTag: 0950acec-cf28-4758-8c0c-31c9ef499c66
+
+	measure 'Admissões de dados 2025' = SUM('p3_uf'[admissoes_dados_2025])
+		formatString: #,##0
+		lineageTag: 20624a99-93b2-447d-bac3-4d6a61287534
+
+	measure 'Profissionais (State of Data)' = SUM('p3_uf'[profissionais_dados])
+		formatString: #,##0
+		lineageTag: 028c9a6a-a454-4102-ba8a-8d564a1ecac2
+
+	column uf
+		dataType: string
+		lineageTag: 651c8fc7-d8eb-4fcc-97b2-d1d2c6a4351d
+		summarizeBy: none
+		sourceColumn: uf
+
+		annotation SummarizationSetBy = User
+
+	column regiao
+		dataType: string
+		lineageTag: a610a999-6615-4f95-8178-b2782ee990ae
+		summarizeBy: none
+		sourceColumn: regiao
+
+		annotation SummarizationSetBy = User
+
+	column crescimento_admissoes_2021_2025
+		dataType: double
+		lineageTag: 38f35823-8fc6-42d5-921a-5a1abdc0c104
+		summarizeBy: none
+		sourceColumn: crescimento_admissoes_2021_2025
+
+		annotation SummarizationSetBy = User
+
+	column crescimento_admissoes_ti_2021_2025
+		dataType: double
+		lineageTag: 84dac846-f99c-4b33-9104-9f225c0a7a18
+		summarizeBy: none
+		sourceColumn: crescimento_admissoes_ti_2021_2025
+
+		annotation SummarizationSetBy = User
+
+	column admissoes_dados_2025
+		dataType: int64
+		formatString: 0
+		lineageTag: 8930649e-cd33-466c-8b4e-0a95f85a8cff
+		summarizeBy: none
+		sourceColumn: admissoes_dados_2025
+
+		annotation SummarizationSetBy = User
+
+	column profissionais_dados
+		dataType: int64
+		formatString: 0
+		lineageTag: 779f9d06-dc37-4ba5-8b2c-be6965cf3256
+		summarizeBy: none
+		sourceColumn: profissionais_dados
+
+		annotation SummarizationSetBy = User
+
+	column participacao_admissoes
+		dataType: double
+		lineageTag: 830b5871-8dfd-4821-818f-6f51d3dd8cfa
+		summarizeBy: none
+		sourceColumn: participacao_admissoes
+
+		annotation SummarizationSetBy = User
+
+	column participacao_profissionais
+		dataType: double
+		lineageTag: ccd8c06f-f4ee-4c4f-85ed-a2638062ee63
+		summarizeBy: none
+		sourceColumn: participacao_profissionais
+
+		annotation SummarizationSetBy = User
+
+	column indice_oportunidade
+		dataType: double
+		lineageTag: e0a68b90-c592-4eab-9922-ef716e788a7b
+		summarizeBy: none
+		sourceColumn: indice_oportunidade
+
+		annotation SummarizationSetBy = User
+
+	column indice_oportunidade_2025
+		dataType: double
+		lineageTag: b7104a92-d275-4cf1-9424-04b0e1bb51da
+		summarizeBy: none
+		sourceColumn: indice_oportunidade_2025
+
+		annotation SummarizationSetBy = User
+
+	column salario_admissao_ti_2025
+		dataType: double
+		lineageTag: 1808fbd6-3092-4b00-9226-845ffc6ea24d
+		summarizeBy: none
+		sourceColumn: salario_admissao_ti_2025
+
+		annotation SummarizationSetBy = User
+
+	column fora
+		dataType: string
+		lineageTag: 0acfd8c0-e3ce-49c7-b10f-646b4f589407
+		summarizeBy: none
+		sourceColumn: fora
+
+		annotation SummarizationSetBy = User
+
+	column quadrante
+		dataType: string
+		lineageTag: d207e4b9-0a3d-41e2-8bf9-534b8735c246
+		summarizeBy: none
+		sourceColumn: quadrante
+
+		annotation SummarizationSetBy = User
+
+	partition p3_uf = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaPainel & "p3_uf.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    Vazios = Table.ReplaceValue(Cabecalho, "", null, Replacer.ReplaceValue, Table.ColumnNames(Cabecalho)),
+				    Tipos = Table.TransformColumnTypes(Vazios, {{"uf", type text}, {"regiao", type text}, {"crescimento_admissoes_2021_2025", type number}, {"crescimento_admissoes_ti_2021_2025", type number}, {"admissoes_dados_2025", Int64.Type}, {"profissionais_dados", Int64.Type}, {"participacao_admissoes", type number}, {"participacao_profissionais", type number}, {"indice_oportunidade", type number}, {"indice_oportunidade_2025", type number}, {"salario_admissao_ti_2025", type number}, {"fora", type text}, {"quadrante", type text}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+
