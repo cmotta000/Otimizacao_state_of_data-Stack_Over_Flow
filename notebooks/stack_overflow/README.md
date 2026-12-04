@@ -54,7 +54,7 @@ Regras para a P2:
 2. **Mesmo público:** no State of Data, filtre `salario_valido == True` (sem empreendedores). Aqui o salário é só de assalariados (`Employed`) **pagos em reais**: quem mora no Brasil e recebe em dólar ou euro fica fora.
 3. **Mesma experiência:** o dev do SO tem cerca do dobro da experiência do profissional do State of Data. Use `premio_ajustado_experiencia` ou a tabela por faixa de experiência, nunca só o prêmio bruto.
 4. **Amostra:** use `so_salario_confiavel`.
-5. **Dependência:** o notebook lê o `deflator_ipca` de `data/clean/state_of_data_trends/state_of_data_trends_enriquecido.csv`. Rode o `Enriquecimento.ipynb` antes.
+5. **Dependência:** o notebook lê o `deflator_ipca` de `data/clean/state_of_data/state_of_data_enriquecido.csv`. Rode o `Enriquecimento.ipynb` antes.
 
 O Stack Overflow não tem UF nem senioridade. O cruzamento é nacional, por ano + escolaridade, e a senioridade é aproximada pela faixa de anos de experiência.
 

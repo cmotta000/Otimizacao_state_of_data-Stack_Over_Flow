@@ -1,0 +1,77 @@
+table s_remoto
+	lineageTag: 7f876719-a239-4f13-8466-b74d61723430
+
+	measure 'Júnior presencial ou híbrido' = AVERAGE('s_remoto'[presencial ou híbrido])
+		formatString: #,##0
+		lineageTag: 589613d0-7e9c-4681-b17b-6f5a7b6aa4c8
+
+	measure 'Júnior 100% remoto' = AVERAGE('s_remoto'[100% remoto])
+		formatString: #,##0
+		lineageTag: b4c960ac-e10c-4e4b-9fbb-dc9ce1c718a9
+
+	measure 'Prêmio do Júnior remoto' = AVERAGE('s_remoto'[prêmio do remoto])
+		formatString: +0%;-0%;0%
+		lineageTag: 6ceb6c2c-3a7d-4937-832f-5b0b3828f417
+
+	column grupo
+		dataType: string
+		lineageTag: e5044f64-1ff0-4331-a7a0-dc88b5417faa
+		summarizeBy: none
+		sourceColumn: grupo
+
+		annotation SummarizationSetBy = User
+
+	column 'presencial ou híbrido'
+		dataType: double
+		lineageTag: bc1c9ff9-0007-4ea3-813c-b7962c130793
+		summarizeBy: none
+		sourceColumn: presencial ou híbrido
+
+		annotation SummarizationSetBy = User
+
+	column '100% remoto'
+		dataType: double
+		lineageTag: 7d1a3da2-8501-4221-9280-445b138c7281
+		summarizeBy: none
+		sourceColumn: 100% remoto
+
+		annotation SummarizationSetBy = User
+
+	column n_remoto
+		dataType: int64
+		formatString: 0
+		lineageTag: d836021a-455f-4146-8a1f-9b20f258f772
+		summarizeBy: none
+		sourceColumn: n_remoto
+
+		annotation SummarizationSetBy = User
+
+	column '% remoto'
+		dataType: double
+		lineageTag: 708c983c-7109-4304-8ea8-8a313315507a
+		summarizeBy: none
+		sourceColumn: % remoto
+
+		annotation SummarizationSetBy = User
+
+	column 'prêmio do remoto'
+		dataType: double
+		lineageTag: 00bbee2b-139e-45f2-8ee3-db60912a5e24
+		summarizeBy: none
+		sourceColumn: prêmio do remoto
+
+		annotation SummarizationSetBy = User
+
+	partition s_remoto = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaPainel & "s_remoto.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    Vazios = Table.ReplaceValue(Cabecalho, "", null, Replacer.ReplaceValue, Table.ColumnNames(Cabecalho)),
+				    Tipos = Table.TransformColumnTypes(Vazios, {{"grupo", type text}, {"presencial ou híbrido", type number}, {"100% remoto", type number}, {"n_remoto", Int64.Type}, {"% remoto", type number}, {"prêmio do remoto", type number}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

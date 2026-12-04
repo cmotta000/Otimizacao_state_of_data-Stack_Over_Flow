@@ -1,0 +1,61 @@
+table s_cargo_junior
+	lineageTag: 3a4de9cc-8414-4a10-9463-be1735f16c8d
+
+	measure 'Salário do Júnior' = AVERAGE('s_cargo_junior'[salario_mediano])
+		formatString: #,##0
+		lineageTag: 7902f9ee-3576-4435-9f68-f3d74d11090c
+
+	column cargo
+		dataType: string
+		lineageTag: 71c6c633-a5e5-43cd-8b31-964ec0ebb0a6
+		summarizeBy: none
+		sourceColumn: cargo
+
+		annotation SummarizationSetBy = User
+
+	column pessoas
+		dataType: int64
+		formatString: 0
+		lineageTag: 2982bae2-eda8-443d-a99b-8ffea98b4097
+		summarizeBy: none
+		sourceColumn: pessoas
+
+		annotation SummarizationSetBy = User
+
+	column salario_mediano
+		dataType: double
+		lineageTag: d968bec7-4af0-4734-947b-0dfea522480a
+		summarizeBy: none
+		sourceColumn: salario_mediano
+
+		annotation SummarizationSetBy = User
+
+	column premio_junior_vs_dev
+		dataType: double
+		lineageTag: ae3011dd-08e6-4352-8b7b-d60d0c0cc55f
+		summarizeBy: none
+		sourceColumn: premio_junior_vs_dev
+
+		annotation SummarizationSetBy = User
+
+	column grupo
+		dataType: string
+		lineageTag: 91b4de88-e169-4dd7-abed-d9ff5f6e70b7
+		summarizeBy: none
+		sourceColumn: grupo
+
+		annotation SummarizationSetBy = User
+
+	partition s_cargo_junior = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaPainel & "s_cargo_junior.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    Vazios = Table.ReplaceValue(Cabecalho, "", null, Replacer.ReplaceValue, Table.ColumnNames(Cabecalho)),
+				    Tipos = Table.TransformColumnTypes(Vazios, {{"cargo", type text}, {"pessoas", Int64.Type}, {"salario_mediano", type number}, {"premio_junior_vs_dev", type number}, {"grupo", type text}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

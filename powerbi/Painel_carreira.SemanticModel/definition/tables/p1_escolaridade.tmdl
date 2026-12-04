@@ -1,0 +1,152 @@
+table p1_escolaridade
+	lineageTag: 8b9bee46-6c60-491a-906a-6488f9301f2c
+
+	measure 'P1 Salário mediano' = SUM('p1_escolaridade'[salario_mediano])
+		formatString: #,##0
+		lineageTag: 1681a40a-8b6f-4248-87ae-47e337b289be
+
+	measure 'P1 vs graduação' = SUM('p1_escolaridade'[vs_graduacao])
+		formatString: +0%;-0%;0%
+		lineageTag: a978825d-628d-4657-9b06-b3c81f22f11c
+
+	measure 'P1 Salário da graduação' = CALCULATE(SUM('p1_escolaridade'[salario_mediano]), 'p1_escolaridade'[ensino] = "Graduação")
+		formatString: #,##0
+		lineageTag: 8fdbe051-e4d9-4d18-8924-23565a9534fa
+
+	measure 'P1 Mestrado vs graduação' = CALCULATE(SUM('p1_escolaridade'[vs_graduacao]), 'p1_escolaridade'[ensino] = "Mestrado")
+		formatString: +0%;-0%;0%
+		lineageTag: e9805ce4-fb69-48fb-b927-47e1db06fc9d
+
+	measure 'P1 Doutorado vs graduação' = CALCULATE(SUM('p1_escolaridade'[vs_graduacao]), 'p1_escolaridade'[ensino] = "Doutorado")
+		formatString: +0%;-0%;0%
+		lineageTag: 4f1e3fa0-92b6-4e93-841b-b3967cf7dfc4
+
+	measure 'P1 Profissionais' = SUM('p1_escolaridade'[pessoas])
+		formatString: #,##0
+		lineageTag: cac4771d-e1a2-4ab4-96bd-f60707b4d90c
+
+	measure Júnior = SUM('p1_escolaridade'[pct_Júnior]) / 100
+		formatString: 0%
+		lineageTag: 568d2b93-6ccd-41f5-8da3-0b74fbac2014
+
+	measure Pleno = SUM('p1_escolaridade'[pct_Pleno]) / 100
+		formatString: 0%
+		lineageTag: 3c91cfb8-767e-4473-9144-3d526baa4f84
+
+	measure Sênior = SUM('p1_escolaridade'[pct_Sênior]) / 100
+		formatString: 0%
+		lineageTag: 7b4d607e-a404-45b8-9cbc-873479a49d31
+
+	measure Especialista = SUM('p1_escolaridade'[pct_Especialista/Staff+]) / 100
+		formatString: 0%
+		lineageTag: dd2f16ea-1738-4a85-8f1a-0844614162df
+
+	measure Gestor = SUM('p1_escolaridade'[pct_Gestor]) / 100
+		formatString: 0%
+		lineageTag: 0098c1d3-ce33-4be6-a2a7-c1b1bdc30a10
+
+	column ensino
+		dataType: string
+		lineageTag: 9a26408e-46f7-47dc-88d0-0ecf3ba6db25
+		summarizeBy: none
+		sourceColumn: ensino
+		sortByColumn: ordem
+
+		annotation SummarizationSetBy = User
+
+	column pessoas
+		dataType: int64
+		formatString: 0
+		lineageTag: 2d6967c7-7f8e-4017-beac-3c31536b3b83
+		summarizeBy: none
+		sourceColumn: pessoas
+
+		annotation SummarizationSetBy = User
+
+	column salario_mediano
+		dataType: int64
+		formatString: 0
+		lineageTag: 8c8681cf-0d22-4e3f-a8a0-8d156d1d65c7
+		summarizeBy: none
+		sourceColumn: salario_mediano
+
+		annotation SummarizationSetBy = User
+
+	column anos_exp_dados_mediana
+		dataType: double
+		lineageTag: a8053687-8b53-4732-b147-567dc2bacc01
+		summarizeBy: none
+		sourceColumn: anos_exp_dados_mediana
+
+		annotation SummarizationSetBy = User
+
+	column pct_Júnior
+		dataType: double
+		lineageTag: 4e4878c5-6b91-4130-8019-7f97ab7c86b7
+		summarizeBy: none
+		sourceColumn: pct_Júnior
+
+		annotation SummarizationSetBy = User
+
+	column pct_Pleno
+		dataType: double
+		lineageTag: 0e6b03aa-797d-46d5-920b-a13adff56fd0
+		summarizeBy: none
+		sourceColumn: pct_Pleno
+
+		annotation SummarizationSetBy = User
+
+	column pct_Sênior
+		dataType: double
+		lineageTag: e98a6869-4e1d-4f6a-bc6e-059e99fadcc8
+		summarizeBy: none
+		sourceColumn: pct_Sênior
+
+		annotation SummarizationSetBy = User
+
+	column pct_Especialista/Staff+
+		dataType: double
+		lineageTag: 10cc3c6c-014d-4e54-9738-12dbed135057
+		summarizeBy: none
+		sourceColumn: pct_Especialista/Staff+
+
+		annotation SummarizationSetBy = User
+
+	column pct_Gestor
+		dataType: double
+		lineageTag: 6ac212be-27b3-4b84-9ae4-c89430976d30
+		summarizeBy: none
+		sourceColumn: pct_Gestor
+
+		annotation SummarizationSetBy = User
+
+	column ordem
+		dataType: int64
+		formatString: 0
+		lineageTag: 62adeea8-ff11-4b72-a5ee-566e4f26d67c
+		summarizeBy: none
+		sourceColumn: ordem
+
+		annotation SummarizationSetBy = User
+
+	column vs_graduacao
+		dataType: double
+		lineageTag: dc2febd2-2f4e-4fa6-b1ff-61654e8c3bd7
+		summarizeBy: none
+		sourceColumn: vs_graduacao
+
+		annotation SummarizationSetBy = User
+
+	partition p1_escolaridade = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaPainel & "p1_escolaridade.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    Vazios = Table.ReplaceValue(Cabecalho, "", null, Replacer.ReplaceValue, Table.ColumnNames(Cabecalho)),
+				    Tipos = Table.TransformColumnTypes(Vazios, {{"ensino", type text}, {"pessoas", Int64.Type}, {"salario_mediano", Int64.Type}, {"anos_exp_dados_mediana", type number}, {"pct_Júnior", type number}, {"pct_Pleno", type number}, {"pct_Sênior", type number}, {"pct_Especialista/Staff+", type number}, {"pct_Gestor", type number}, {"ordem", Int64.Type}, {"vs_graduacao", type number}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

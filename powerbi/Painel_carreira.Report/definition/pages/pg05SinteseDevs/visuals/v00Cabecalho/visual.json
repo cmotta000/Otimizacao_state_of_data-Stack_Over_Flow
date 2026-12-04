@@ -1,0 +1,49 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "v00Cabecalho",
+  "position": {
+    "x": 20,
+    "y": 8,
+    "z": 1000,
+    "width": 1240,
+    "height": 68,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Síntese · Caminho 2: mercado tech (devs)",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "20pt",
+                      "color": "#1f2937"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Melhor UF: SC (jovens devs +10%, maior salário de admissão) · Volume: SP (55% do país) · Alternativa: RS · Evitar: RJ, MG e PR. Fonte: CAGED, analista de desenvolvimento de sistemas até 29 anos.",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#4b5563"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

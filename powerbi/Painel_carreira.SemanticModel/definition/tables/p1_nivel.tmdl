@@ -1,0 +1,80 @@
+table p1_nivel
+	lineageTag: ecc3fef8-96f9-4a1e-9d5d-a829d89214b0
+
+	measure 'P1 Prêmio no mesmo nível' = AVERAGE('p1_nivel'[premio_vs_graduacao])
+		formatString: +0%;-0%;0%
+		lineageTag: 13a27c29-cd81-4cd6-9fe2-b8c95517a245
+
+	measure 'P1 Salário no nível' = AVERAGE('p1_nivel'[salario_mediano])
+		formatString: #,##0
+		lineageTag: 595c2bda-467d-445d-a7ae-7c4fcaa23693
+
+	measure 'P1 Mestrado no mesmo nível' = CALCULATE(AVERAGE('p1_nivel'[premio_vs_graduacao]), 'p1_nivel'[ensino] = "Mestrado", 'p1_nivel'[nivel] = "Pleno")
+		formatString: +0%;-0%;0%
+		lineageTag: 2d055ee7-98f4-4516-84a9-eaae1f5b0099
+
+	column ensino
+		dataType: string
+		lineageTag: f931cafc-3487-4c9d-8aba-d290752bb4e9
+		summarizeBy: none
+		sourceColumn: ensino
+		sortByColumn: ordem
+
+		annotation SummarizationSetBy = User
+
+	column nivel
+		dataType: string
+		lineageTag: 9c6de6de-8fe8-4080-a496-f8bdd8b1ff20
+		summarizeBy: none
+		sourceColumn: nivel
+		sortByColumn: ordem_nivel
+
+		annotation SummarizationSetBy = User
+
+	column salario_mediano
+		dataType: double
+		lineageTag: 85fdf6fa-0134-418d-80d2-e134dbbebb47
+		summarizeBy: none
+		sourceColumn: salario_mediano
+
+		annotation SummarizationSetBy = User
+
+	column premio_vs_graduacao
+		dataType: double
+		lineageTag: a68e3896-8df9-41bb-b029-bbfd42e32e01
+		summarizeBy: none
+		sourceColumn: premio_vs_graduacao
+
+		annotation SummarizationSetBy = User
+
+	column ordem
+		dataType: int64
+		formatString: 0
+		lineageTag: cea55b9c-2e5e-44a8-be29-98d9394c480e
+		summarizeBy: none
+		sourceColumn: ordem
+
+		annotation SummarizationSetBy = User
+
+	column ordem_nivel
+		dataType: int64
+		formatString: 0
+		lineageTag: dff89a84-5fa9-482c-b70a-469eb39b57de
+		summarizeBy: none
+		sourceColumn: ordem_nivel
+
+		annotation SummarizationSetBy = User
+
+	partition p1_nivel = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaPainel & "p1_nivel.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    Vazios = Table.ReplaceValue(Cabecalho, "", null, Replacer.ReplaceValue, Table.ColumnNames(Cabecalho)),
+				    Tipos = Table.TransformColumnTypes(Vazios, {{"ensino", type text}, {"nivel", type text}, {"salario_mediano", type number}, {"premio_vs_graduacao", type number}, {"ordem", Int64.Type}, {"ordem_nivel", Int64.Type}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

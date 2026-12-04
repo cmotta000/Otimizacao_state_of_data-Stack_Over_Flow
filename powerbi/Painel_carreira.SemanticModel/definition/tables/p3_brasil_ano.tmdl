@@ -1,0 +1,50 @@
+table p3_brasil_ano
+	lineageTag: 64b1d48f-4ff8-4776-bbc7-1f5e9c35808f
+
+	measure 'P3 Admissões' = SUM('p3_brasil_ano'[admissoes_dados])
+		formatString: #,##0
+		lineageTag: 3567677d-3c5a-45b9-8671-4316be0d26b6
+
+	measure 'P3 Admissões 2021' = CALCULATE(SUM('p3_brasil_ano'[admissoes_dados]), 'p3_brasil_ano'[ano] = 2021)
+		formatString: #,##0
+		lineageTag: 89370940-3833-4d2d-9f63-cc99128fbdd2
+
+	measure 'P3 Admissões 2025' = CALCULATE(SUM('p3_brasil_ano'[admissoes_dados]), 'p3_brasil_ano'[ano] = 2025)
+		formatString: #,##0
+		lineageTag: e94faadf-9188-4d9c-bb28-abc02d5d69e2
+
+	measure 'P3 Variação 2021-2025' = DIVIDE([P3 Admissões 2025], [P3 Admissões 2021]) - 1
+		formatString: +0%;-0%;0%
+		lineageTag: bc704389-c31f-45e8-b3e6-04cb46514e3c
+
+	column ano
+		dataType: int64
+		formatString: 0
+		lineageTag: 6658c8c5-806c-4bdb-a157-c32f4a224e6d
+		summarizeBy: none
+		sourceColumn: ano
+
+		annotation SummarizationSetBy = User
+
+	column admissoes_dados
+		dataType: int64
+		formatString: 0
+		lineageTag: 4964af5b-c0d8-470d-976b-4876659f0caa
+		summarizeBy: none
+		sourceColumn: admissoes_dados
+
+		annotation SummarizationSetBy = User
+
+	partition p3_brasil_ano = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaPainel & "p3_brasil_ano.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    Vazios = Table.ReplaceValue(Cabecalho, "", null, Replacer.ReplaceValue, Table.ColumnNames(Cabecalho)),
+				    Tipos = Table.TransformColumnTypes(Vazios, {{"ano", Int64.Type}, {"admissoes_dados", Int64.Type}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

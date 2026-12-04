@@ -1,0 +1,28 @@
+model Model
+	culture: pt-BR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: pt-BR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["PastaPainel","p1_escolaridade","p1_nivel","p2_escolaridade","p2_profissao_nivel","p3_brasil_ano","p3_uf","s_cargo_junior","s_dados_uf","s_devs_uf","s_formacao","s_remoto"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+annotation PBIDesktopVersion = 2.131.1203.0 (24.07)
+
+ref table p1_escolaridade
+ref table p1_nivel
+ref table p2_escolaridade
+ref table p2_profissao_nivel
+ref table p3_brasil_ano
+ref table p3_uf
+ref table s_cargo_junior
+ref table s_dados_uf
+ref table s_devs_uf
+ref table s_formacao
+ref table s_remoto
+
+ref cultureInfo pt-BR
+

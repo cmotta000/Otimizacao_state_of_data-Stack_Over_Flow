@@ -1,0 +1,5 @@
+expression PastaPainel = "C:\Users\luism\Downloads\state-of-data-brazil-main\state-of-data-brazil-main\Otimizacao_state_of_data-Stack_Over_Flow\data\clean\painel\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: 987c0229-c004-41d8-80ba-74b6becd4988
+
+	annotation PBI_ResultType = Text
+

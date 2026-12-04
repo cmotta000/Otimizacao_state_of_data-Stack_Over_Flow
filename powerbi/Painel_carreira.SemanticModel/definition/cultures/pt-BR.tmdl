@@ -1,0 +1,807 @@
+cultureInfo pt-BR
+
+	linguisticMetadata =
+			{
+			  "Version": "2.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "p1_escolaridade.p1_salário_da_graduação": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "p1_escolaridade",
+			          "ConceptualProperty": "P1 Salário da graduação"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Salário mediano com graduação (R$ 2025)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "p1_escolaridade.p1_mestrado_vs_graduação": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "p1_escolaridade",
+			          "ConceptualProperty": "P1 Mestrado vs graduação"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Mestrado vs. graduação (bruto)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "p1_escolaridade.p1_profissionais": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "p1_escolaridade",
+			          "ConceptualProperty": "P1 Profissionais"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Profissionais de dados analisados": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "p1_escolaridade.ensino": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "p1_escolaridade",
+			          "ConceptualProperty": "ensino"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Escolaridade": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "p1_nivel.p1_mestrado_no_mesmo_nível": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "p1_nivel",
+			          "ConceptualProperty": "P1 Mestrado no mesmo nível"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Mestrado vs. graduação no Pleno": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "p1_nivel.ensino": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "p1_nivel",
+			          "ConceptualProperty": "ensino"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Escolaridade": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "p1_nivel.nivel": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "p1_nivel",
+			          "ConceptualProperty": "nivel"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Nível": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "p2_escolaridade.p2_prêmio_geral": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "p2_escolaridade",
+			          "ConceptualProperty": "P2 Prêmio geral"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Prêmio de dados sobre o dev": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "p2_escolaridade.p2_salário_de_dados": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "p2_escolaridade",
+			          "ConceptualProperty": "P2 Salário de dados"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Profissional de dados (mediana, R$)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "p2_escolaridade.p2_salário_do_dev_reponderado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "p2_escolaridade",
+			          "ConceptualProperty": "P2 Salário do dev reponderado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Dev de mesmo perfil (mediana, R$)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "p2_escolaridade.p2_prêmio_sem_devs_de_dados": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "p2_escolaridade",
+			          "ConceptualProperty": "P2 Prêmio sem devs de dados"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Prêmio sem devs de perfil de dados": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "p2_escolaridade.grupo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "p2_escolaridade",
+			          "ConceptualProperty": "grupo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Escolaridade": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "p2_profissao_nivel.profissao": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "p2_profissao_nivel",
+			          "ConceptualProperty": "profissao"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Profissão": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "p2_profissao_nivel.nivel": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "p2_profissao_nivel",
+			          "ConceptualProperty": "nivel"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Nível": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "p3_brasil_ano.p3_admissões_2021": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "p3_brasil_ano",
+			          "ConceptualProperty": "P3 Admissões 2021"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Admissões em dados no Brasil, 2021": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "p3_brasil_ano.p3_admissões_2025": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "p3_brasil_ano",
+			          "ConceptualProperty": "P3 Admissões 2025"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Admissões em dados no Brasil, 2025": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "p3_brasil_ano.p3_variação_20212025": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "p3_brasil_ano",
+			          "ConceptualProperty": "P3 Variação 2021-2025"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Variação 2021 → 2025": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "p3_brasil_ano.ano": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "p3_brasil_ano",
+			          "ConceptualProperty": "ano"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Ano": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "p3_uf.regiao": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "p3_uf",
+			          "ConceptualProperty": "regiao"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Região": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "p3_uf.uf": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "p3_uf",
+			          "ConceptualProperty": "uf"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "UF": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "s_formacao.s_júnior_com_graduação": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "s_formacao",
+			          "ConceptualProperty": "S Júnior com graduação"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Júnior de dados com graduação (R$)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "s_formacao.s_estudantes_nas_contratações": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "s_formacao",
+			          "ConceptualProperty": "S Estudantes nas contratações"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Contratações de jovens que são estudantes": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "s_formacao.escolaridade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "s_formacao",
+			          "ConceptualProperty": "escolaridade"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Escolaridade": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "s_dados_uf.jovens_admitidos_2025": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "s_dados_uf",
+			          "ConceptualProperty": "Jovens admitidos 2025"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Jovens admitidos em 2025 (UFs filtradas)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Jovens admitidos 2025": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "s_dados_uf.uf": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "s_dados_uf",
+			          "ConceptualProperty": "uf"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "UF": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "s_dados_uf.variação_jovens_20212025": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "s_dados_uf",
+			          "ConceptualProperty": "Variação jovens 2021-2025"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "2021→2025": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "s_dados_uf.admissão_de_jovens_2025": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "s_dados_uf",
+			          "ConceptualProperty": "Admissão de jovens 2025"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Admissão jovem (R$)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "s_dados_uf.júnior_de_dados_sod": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "s_dados_uf",
+			          "ConceptualProperty": "Júnior de dados (SoD)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Júnior SoD (R$)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "s_dados_uf.índice_p3": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "s_dados_uf",
+			          "ConceptualProperty": "Índice P3"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Índice P3": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "s_cargo_junior.cargo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "s_cargo_junior",
+			          "ConceptualProperty": "cargo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Cargo": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "s_devs_uf.jovens_devs_admitidos_2025": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "s_devs_uf",
+			          "ConceptualProperty": "Jovens devs admitidos 2025"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Jovens devs admitidos em 2025": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Jovens devs 2025": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "s_devs_uf.salário_de_admissão_dev_2025": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "s_devs_uf",
+			          "ConceptualProperty": "Salário de admissão dev 2025"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Salário de admissão (R$, média das UFs)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Admissão (R$)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "s_devs_uf.saldo_de_vagas_dev_2025": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "s_devs_uf",
+			          "ConceptualProperty": "Saldo de vagas dev 2025"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Saldo de vagas dev em 2025": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Saldo de vagas": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "s_devs_uf.uf": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "s_devs_uf",
+			          "ConceptualProperty": "uf"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "UF": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "s_devs_uf.variação_jovens_devs_20212025": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "s_devs_uf",
+			          "ConceptualProperty": "Variação jovens devs 2021-2025"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "2021→2025": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "s_remoto.grupo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "s_remoto",
+			          "ConceptualProperty": "grupo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Região": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+

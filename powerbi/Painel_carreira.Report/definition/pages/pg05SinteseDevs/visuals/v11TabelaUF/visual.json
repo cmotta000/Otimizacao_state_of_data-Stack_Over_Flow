@@ -1,0 +1,179 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "v11TabelaUF",
+  "position": {
+    "x": 655,
+    "y": 192,
+    "z": 1006,
+    "width": 605,
+    "height": 300,
+    "tabOrder": 6
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "s_devs_uf"
+                    }
+                  },
+                  "Property": "uf"
+                }
+              },
+              "queryRef": "s_devs_uf.uf",
+              "nativeQueryRef": "uf",
+              "displayName": "UF"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "s_devs_uf"
+                    }
+                  },
+                  "Property": "Jovens devs admitidos 2025"
+                }
+              },
+              "queryRef": "s_devs_uf.Jovens devs admitidos 2025",
+              "nativeQueryRef": "Jovens devs admitidos 2025",
+              "displayName": "Jovens devs 2025"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "s_devs_uf"
+                    }
+                  },
+                  "Property": "Variação jovens devs 2021-2025"
+                }
+              },
+              "queryRef": "s_devs_uf.Variação jovens devs 2021-2025",
+              "nativeQueryRef": "Variação jovens devs 2021-2025",
+              "displayName": "2021→2025"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "s_devs_uf"
+                    }
+                  },
+                  "Property": "Salário de admissão dev 2025"
+                }
+              },
+              "queryRef": "s_devs_uf.Salário de admissão dev 2025",
+              "nativeQueryRef": "Salário de admissão dev 2025",
+              "displayName": "Admissão (R$)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "s_devs_uf"
+                    }
+                  },
+                  "Property": "Saldo de vagas dev 2025"
+                }
+              },
+              "queryRef": "s_devs_uf.Saldo de vagas dev 2025",
+              "nativeQueryRef": "Saldo de vagas dev 2025",
+              "displayName": "Saldo de vagas"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "s_devs_uf"
+                  }
+                },
+                "Property": "Jovens devs admitidos 2025"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Mercado tech por UF'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1f2937'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

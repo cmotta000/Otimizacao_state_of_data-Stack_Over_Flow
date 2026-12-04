@@ -1,0 +1,194 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "v11TabelaUF",
+  "position": {
+    "x": 655,
+    "y": 192,
+    "z": 1006,
+    "width": 605,
+    "height": 300,
+    "tabOrder": 6
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "s_dados_uf"
+                    }
+                  },
+                  "Property": "uf"
+                }
+              },
+              "queryRef": "s_dados_uf.uf",
+              "nativeQueryRef": "uf",
+              "displayName": "UF"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "s_dados_uf"
+                    }
+                  },
+                  "Property": "Jovens admitidos 2025"
+                }
+              },
+              "queryRef": "s_dados_uf.Jovens admitidos 2025",
+              "nativeQueryRef": "Jovens admitidos 2025",
+              "displayName": "Jovens admitidos 2025"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "s_dados_uf"
+                    }
+                  },
+                  "Property": "Variação jovens 2021-2025"
+                }
+              },
+              "queryRef": "s_dados_uf.Variação jovens 2021-2025",
+              "nativeQueryRef": "Variação jovens 2021-2025",
+              "displayName": "2021→2025"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "s_dados_uf"
+                    }
+                  },
+                  "Property": "Admissão de jovens 2025"
+                }
+              },
+              "queryRef": "s_dados_uf.Admissão de jovens 2025",
+              "nativeQueryRef": "Admissão de jovens 2025",
+              "displayName": "Admissão jovem (R$)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "s_dados_uf"
+                    }
+                  },
+                  "Property": "Júnior de dados (SoD)"
+                }
+              },
+              "queryRef": "s_dados_uf.Júnior de dados (SoD)",
+              "nativeQueryRef": "Júnior de dados (SoD)",
+              "displayName": "Júnior SoD (R$)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "s_dados_uf"
+                    }
+                  },
+                  "Property": "Índice P3"
+                }
+              },
+              "queryRef": "s_dados_uf.Índice P3",
+              "nativeQueryRef": "Índice P3",
+              "displayName": "Índice P3"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "s_dados_uf"
+                  }
+                },
+                "Property": "Jovens admitidos 2025"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Mercado de dados por UF'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1f2937'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
