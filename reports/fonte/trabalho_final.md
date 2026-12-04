@@ -12,8 +12,8 @@ Este trabalho usa dados públicos para responder a uma pergunta prática: **para
 
 | Pergunta | Resposta |
 |---|---|
-| **P1** · Como salário e senioridade variam por escolaridade? | O salário sobe a cada degrau (pós +32%, mestrado +60%, doutorado +70% sobre a graduação), mas boa parte disso vem de quem estudou mais também ser mais sênior. No mesmo nível, só **mestrado e doutorado** pagam a mais (+18% a +26%); a pós lato sensu fica entre 0% e +5%. |
-| **P2** · Dados paga mais que desenvolvimento? | Sim, **+7,2%** com a mesma escolaridade e experiência. **Na entrada, empata**: engenharia, ciência de dados e ML/IA ganham o mesmo que o dev júnior; o analista ganha 24% menos. No Sênior, dados ganha de 24% a 44% a mais. |
+| **P1** · Como salário e senioridade variam por escolaridade? | O salário sobe a cada degrau (pós +32%, mestrado +60%, doutorado +70% sobre a graduação), mas boa parte disso vem de quem estudou mais também ser mais sênior. No mesmo nível, só **mestrado e doutorado** pagam a mais (+18% a +26%); a pós (especialização/MBA) fica entre 0% e +5%. |
+| **P2** · Dados paga mais que desenvolvimento? | Sim, **+7,2%** com a mesma escolaridade e experiência. **Na entrada, quase empata**: engenharia, ciência de dados e ML/IA ficam perto do dev júnior (−4% a +10%); o analista ganha 24% menos. No Sênior, dados ganha de 30% a 52% a mais. |
 | **P3** · Em quais estados a contratação em dados mais cresce e a concorrência é menor? | **DF** é o único nos dois critérios. **SP** tem a menor concorrência entre os grandes mercados, mas contratou 31% menos em 2025 do que em 2021. **SC** (+6%) e **RS** (−7%) foram os que mais sustentaram a contratação. |
 | **Síntese** · Para onde ir no começo? | Nos dois caminhos: **terminar a graduação**. **Dados:** SP (volume e pouca concorrência), DF como alternativa, SC como aposta. **Devs:** SC (contratação de jovens crescendo e maior salário de admissão), SP pelo volume, RS como alternativa. |
 
@@ -112,7 +112,7 @@ O valor de R$ 13 a 14 mil para mestres e doutores foi conferido no dado bruto: e
 
 A comparação coloca, de um lado, os 13.649 profissionais de dados com vínculo de emprego do State of Data e, do outro, os 4.894 devs brasileiros assalariados do Stack Overflow, com o salário em reais corrigido como descrito na seção 4. Os cinco anos estão juntos, em R$ de 2025, e o dev é sempre reponderado para ter a mesma escolaridade e experiência do grupo de dados comparado.
 
-**Resposta.** Sim: com a mesma escolaridade, o profissional de dados ganha em média 7,2% a mais que o dev. A vantagem depende da profissão e cresce com a carreira. No Júnior, engenheiro e cientista de dados empatam com o dev e o analista ganha menos; do Pleno em diante, engenharia e ciência de dados passam à frente.
+**Resposta.** Sim: com a mesma escolaridade, o profissional de dados ganha em média 7,2% a mais que o dev. A vantagem depende da profissão e cresce com a carreira. No Júnior, engenheiro e cientista de dados ficam perto do dev (−4% e +8%) e o analista ganha 24% menos; do Pleno em diante, engenharia e ciência de dados passam à frente.
 
 **O lado do dev.** Antes da reponderação, este é o dev brasileiro do Stack Overflow, por tempo de experiência. A diferença de experiência entre as duas pesquisas é o motivo da reponderação.
 
@@ -144,19 +144,19 @@ Dados paga mais em todas as escolaridades, de +3% (estudantes) a +21% (doutorado
 
 ### O dev contra as três profissões, por nível
 
-O Stack Overflow não pergunta senioridade. Por isso o "dev Júnior" de cada profissão é o dev reponderado para ter a escolaridade e a experiência dos juniores daquela profissão, e o mesmo vale para Pleno e Sênior. O gráfico compara os salários em R$ mil; o número em negrito é o prêmio de dados sobre o dev.
+O Stack Overflow não pergunta senioridade. Por isso, para cada nível, montamos **um único dev de referência**, com a escolaridade e a experiência de todos os profissionais de dados daquele nível: Júnior R$ 5,7 mil, Pleno R$ 8,0 mil e Sênior R$ 11,5 mil. É o mesmo dev para as três profissões; a diferença entre elas vem só do salário de cada uma. O gráfico compara os salários em R$ mil; o número em negrito é o prêmio de dados sobre o dev.
 
 ![P2 · dev × analista, engenheiro e cientista de dados, por nível](figuras/p2_dev_vs_tres_profissoes.png)
 
 | Profissão | Júnior | Pleno | Sênior | Todos os níveis |
 |---|---|---|---|---|
-| Analista de Dados/BI | −24,1% | −13,2% | −2,4% | −12,2% |
-| Engenheiro de Dados | −3,8% | +12,1% | +23,6% | +14,4% |
-| Cientista de Dados | +1,7% | +12,6% | +30,8% | +18,1% |
-| Engenheiro de ML/IA | +3,3% | +21,0% | +44,4% | +27,8% |
+| Analista de Dados/BI | −24,1% | −14,9% | −3,0% | −12,2% |
+| Engenheiro de Dados | −3,8% | +12,5% | +30,1% | +14,4% |
+| Cientista de Dados | +7,7% | +19,7% | +30,4% | +18,1% |
+| Engenheiro de ML/IA | +10,1% | +32,6% | +52,0% | +27,8% |
 
-* **Na entrada**, engenheiro de dados (R$ 5,5 mil) e cientista de dados (R$ 6,2 mil) recebem praticamente o mesmo que o dev júnior de perfil igual (R$ 5,7 mil e R$ 6,1 mil). O analista recebe R$ 4,4 mil, 24% abaixo.
-* **No Pleno**, engenharia e ciência de dados passam à frente do dev em cerca de 12%, ou R$ 1 mil por mês. **No Sênior**, a distância chega a R$ 2,9 mil (engenharia) e R$ 3,5 mil (ciência de dados).
+* **Na entrada**, engenheiro de dados (R$ 5,5 mil) e cientista de dados (R$ 6,2 mil) ficam perto do dev júnior (R$ 5,7 mil). O analista recebe R$ 4,4 mil, 24% abaixo.
+* **No Pleno**, engenharia (+13%) e ciência de dados (+20%) passam à frente do dev, entre R$ 1,0 mil e R$ 1,6 mil por mês. **No Sênior**, a distância chega a R$ 3,5 mil nas duas.
 * **O analista** fica abaixo do dev em todos os níveis e só se aproxima no Sênior. É ele que puxa a média geral de dados para baixo.
 * O gestor (+52%) não entra na comparação por nível: o Stack Overflow não pergunta se o dev é gestor. Tirando do Stack Overflow os 582 devs que se declararam de dados, o prêmio geral fica em +7,7%, quase igual.
 
@@ -286,7 +286,7 @@ O Stack Overflow não informa a UF, então o estado do dev vem do CAGED: admiss�
 
 ### Dados ou dev? E se eu não morar nesses estados?
 
-Na entrada, o salário é parecido nos dois caminhos: o Júnior técnico de dados ganha o mesmo que o dev júnior. A vantagem de dados aparece do Pleno em diante (+12% a +44%). No CAGED, as duas carreiras disputam quase sempre a mesma ocupação, então **SC e SP valem para os dois caminhos**. O que muda é a segunda opção: **DF** para dados (pouca concorrência) e **RS** para devs (contratação resiste).
+Na entrada, o salário é parecido nos dois caminhos: o Júnior técnico de dados ganha perto do dev júnior (−4% a +10%). A vantagem de dados aparece do Pleno em diante (+13% a +52%). No CAGED, as duas carreiras disputam quase sempre a mesma ocupação, então **SC e SP valem para os dois caminhos**. O que muda é a segunda opção: **DF** para dados (pouca concorrência) e **RS** para devs (contratação resiste).
 
 Para quem mora fora desses estados, a saída é a **vaga remota**. Em todos os grupos de UFs o Júnior 100% remoto ganha mais que o presencial ou híbrido: +8% em SP, +3% no DF, +15% em MG, RJ e ES, +28% no Sul e +49% nas demais UFs (de R$ 3,4 mil para R$ 5,0 mil), o que iguala o salário ao de SP. O problema é que essa saída está se fechando: o remoto entre os juniores caiu de 54% para 25% desde 2021. Parte do prêmio também é composição, porque o remoto se concentra em empresas grandes.
 
